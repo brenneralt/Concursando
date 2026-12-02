@@ -21,6 +21,55 @@ export function filtrosIniciais() {
   };
 }
 
+/** Status aceitos pelos chips. Qualquer outro valor salvo é descartado. */
+const STATUS_VALIDOS = new Set([
+  'TODAS',
+  'ACERTOS',
+  'ERROS',
+  'NAO_RESOLVIDAS',
+  'FAVORITAS',
+  'ANULADAS'
+]);
+
+const CAMPOS_LISTA = ['banca', 'disciplina', 'assunto', 'cargo', 'orgao', 'ano', 'nivel'];
+
+/**
+ * Valida um objeto vindo do localStorage e o completa com os padrões.
+ *
+ * Aceita só o que for do tipo esperado: o restante (lixo, versões antigas,
+ * JSON corrompido parcialmente) volta ao padrão em vez de quebrar a tela.
+ */
+export function sanitizarFiltros(salvo) {
+  const base = filtrosIniciais();
+  if (!salvo || typeof salvo !== 'object') return base;
+
+  const limpos = { ...base };
+
+  for (const campo of CAMPOS_LISTA) {
+    const valor = salvo[campo];
+    if (Array.isArray(valor)) {
+      limpos[campo] = Array.from(
+        new Set(valor.filter((item) => typeof item === 'string' && item.length > 0))
+      );
+    }
+  }
+
+  if (typeof salvo.status === 'string' && STATUS_VALIDOS.has(salvo.status)) {
+    limpos.status = salvo.status;
+  }
+  if (typeof salvo.ocultarAnuladas === 'boolean') {
+    limpos.ocultarAnuladas = salvo.ocultarAnuladas;
+  }
+  if (typeof salvo.somenteComGabarito === 'boolean') {
+    limpos.somenteComGabarito = salvo.somenteComGabarito;
+  }
+  if (typeof salvo.busca === 'string') {
+    limpos.busca = salvo.busca;
+  }
+
+  return limpos;
+}
+
 /** Opções dinâmicas que alimentam os dropdowns, sempre em ordem estável. */
 export function opcoesDeFiltro(questoes) {
   const bancas = new Set();
