@@ -5,6 +5,7 @@ import {
   opcoesDeFiltro,
   aplicarFiltros
 } from './filtros.js';
+import { listarConcursos, contagensDoConcurso } from './concursos.js';
 import { carregarFiltros, salvarFiltros } from './persistencia.js';
 
 export function useQuestao(progresso) {
@@ -43,12 +44,55 @@ export function useQuestao(progresso) {
 
   const opcoesFiltro = useMemo(() => opcoesDeFiltro(todasQuestoes), [todasQuestoes]);
 
+  const concursos = useMemo(() => listarConcursos(todasQuestoes), [todasQuestoes]);
+
+  const concursosPorId = useMemo(
+    () => new Map(concursos.map((c) => [c.id, c])),
+    [concursos]
+  );
+
+  // Concurso salvo que deixou de existir no catálogo (ou de outra sessão)
+  // volta para "todos os concursos" em vez de exibir lista vazia.
+  useEffect(() => {
+    if (carregando) return;
+    setFiltros((prev) =>
+      prev.concurso && !concursosPorId.has(prev.concurso)
+        ? { ...prev, concurso: '' }
+        : prev
+    );
+  }, [carregando, concursosPorId]);
+
+  // Contagens por categoria dentro do concurso escolhido (disciplinas do
+  // edital, assuntos, cargos e anos), escopando os dropdowns.
+  const contagensConcurso = useMemo(
+    () => (filtros.concurso ? contagensDoConcurso(todasQuestoes, filtros.concurso) : null),
+    [todasQuestoes, filtros.concurso]
+  );
+
   const questoesFiltradas = useMemo(
     () => aplicarFiltros(todasQuestoes, filtros, progresso),
     [todasQuestoes, filtros, progresso]
   );
 
   const atualizarFiltro = (campo, valor) => {
+    // Trocar de concurso é trocar de "edital": as seleções antigas de
+    // banca/órgão/disciplina/assunto/cargo/ano não fazem sentido no novo,
+    // então voltam ao padrão. Busca, status e exclusões são preferências
+    // do leitor e continuam valendo.
+    if (campo === 'concurso' && valor !== filtros.concurso) {
+      setFiltros((prev) => ({
+        ...prev,
+        concurso: valor,
+        banca: [],
+        orgao: [],
+        disciplina: [],
+        assunto: [],
+        cargo: [],
+        nivel: [],
+        ano: []
+      }));
+      return;
+    }
     setFiltros((prev) => ({ ...prev, [campo]: valor }));
   };
 
@@ -64,6 +108,8 @@ export function useQuestao(progresso) {
     erro,
     filtros,
     opcoesFiltro,
+    concursos,
+    contagensConcurso,
     atualizarFiltro,
     limparFiltros
   };

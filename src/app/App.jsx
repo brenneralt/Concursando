@@ -146,6 +146,8 @@ function Main() {
     erro,
     filtros,
     opcoesFiltro,
+    concursos,
+    contagensConcurso,
     atualizarFiltro,
     limparFiltros
   } = useQuestao(progresso);
@@ -183,6 +185,8 @@ function Main() {
         <Filtros
           filtros={filtros}
           opcoesFiltro={opcoesFiltro}
+          concursos={concursos}
+          contagensConcurso={contagensConcurso}
           atualizarFiltro={(campo, val) => {
             atualizarFiltro(campo, val);
             setPaginaAtual(1); // Volta para a primeira página ao alterar filtros

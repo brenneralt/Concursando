@@ -4,9 +4,12 @@
  * Tudo aqui é função pura para poder ser testado sem React nem navegador.
  */
 
+import { idDoConcurso } from './concursos.js';
+
 /** Lista vazia = "todas". Cada campo é um array de valores selecionados. */
 export function filtrosIniciais() {
   return {
+    concurso: '', // "banca|orgao" — preset do edital; vazio = todos
     banca: [],
     disciplina: [],
     assunto: [],
@@ -44,6 +47,10 @@ export function sanitizarFiltros(salvo) {
   if (!salvo || typeof salvo !== 'object') return base;
 
   const limpos = { ...base };
+
+  if (typeof salvo.concurso === 'string') {
+    limpos.concurso = salvo.concurso;
+  }
 
   for (const campo of CAMPOS_LISTA) {
     const valor = salvo[campo];
@@ -102,6 +109,10 @@ export function opcoesDeFiltro(questoes) {
 }
 
 function correspondeAosCampos(questao, filtros) {
+  // O concurso (preset banca|orgao) é um corte firme: se não bater, não adianta
+  // olhar os demais campos.
+  if (filtros.concurso && idDoConcurso(questao) !== filtros.concurso) return false;
+
   const campos = ['banca', 'disciplina', 'assunto', 'cargo', 'orgao', 'nivel'];
   for (const campo of campos) {
     const selecionados = filtros[campo];

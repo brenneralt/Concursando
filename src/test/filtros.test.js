@@ -89,6 +89,27 @@ describe('filtros', () => {
     expect(ids).toEqual(['Q4']);
   });
 
+  it('concurso restringe à dupla banca|órgão do preset', () => {
+    const filtros = { ...filtrosIniciais(), concurso: 'CESGRANRIO|Órgão X' };
+    const ids = aplicarFiltros(questoes, filtros, criarProgresso()).map((q) => q.id);
+    expect(ids).toEqual(['Q1', 'Q2', 'Q3', 'Q4']);
+  });
+
+  it('concurso e disciplina funcionam como E', () => {
+    const filtros = {
+      ...filtrosIniciais(),
+      concurso: 'CESGRANRIO|Órgão X',
+      disciplina: ['Português']
+    };
+    const ids = aplicarFiltros(questoes, filtros, criarProgresso()).map((q) => q.id);
+    expect(ids).toEqual(['Q1', 'Q3']);
+  });
+
+  it('concurso diferente da banca|órgão da questão exclui tudo', () => {
+    const filtros = { ...filtrosIniciais(), concurso: 'FGV|Órgão X' };
+    expect(aplicarFiltros(questoes, filtros, criarProgresso())).toHaveLength(0);
+  });
+
   it('monta opções ordenadas e sem repetição', () => {
     const opcoes = opcoesDeFiltro(questoes);
     expect(opcoes.disciplinas).toEqual(['Direito', 'Matemática', 'Português']);
