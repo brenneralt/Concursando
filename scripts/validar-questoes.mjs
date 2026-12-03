@@ -94,6 +94,26 @@ function validarQuestao(q, indice, contexto) {
 
   if (!texto(q.enunciado)) erros.push(`${rotulo}: "enunciado" vazio`);
 
+  if (/^CESGRANRIO_2023_TRANSPETRO_(AMBIENTAL|FAIXADUTOS|INFORMATICA|INSPECAOEQUIPAMENTOSINSTALACOES)_Q11$/u.test(q.id)) {
+    const esperadas = {
+      enunciado: 'Considerando-se os números reais 2⁷⁵, 3⁵⁰ e 4³⁷, o menor e o maior deles são, respectivamente,',
+      A: '4³⁷ e 3⁵⁰',
+      B: '4³⁷ e 2⁷⁵',
+      C: '3⁵⁰ e 2⁷⁵',
+      D: '3⁵⁰ e 4³⁷',
+      E: '2⁷⁵ e 4³⁷'
+    };
+    if (q.enunciado !== esperadas.enunciado) {
+      erros.push(`${rotulo}: expoentes do enunciado da questão não estão corretos`);
+    }
+    for (const letra of LETRAS) {
+      if (q.alternativas?.[letra] !== esperadas[letra]) {
+        erros.push(`${rotulo}: alternativa ${letra} não contém os expoentes corretos`);
+      }
+    }
+    if (q.gabarito !== 'A') erros.push(`${rotulo}: gabarito esperado é A para os expoentes originais`);
+  }
+
   if (typeof q.anulada !== 'boolean') {
     erros.push(`${rotulo}: "anulada" deve ser booleano`);
   }
