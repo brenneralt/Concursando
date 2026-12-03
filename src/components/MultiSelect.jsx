@@ -16,8 +16,11 @@ const BOTAO_CLASS =
  * - Busca por subcadeia ignorando acento.
  * - "Selecionar todos (visíveis)" e "Limpar" como ações rápidas.
  * - Fecha com clique fora ou Esc.
+ *
+ * `contagens` é opcional (valor → nº de questões) e só decora a lista;
+ * o estado de seleção continua guardando strings puras.
  */
-export function MultiSelect({ placeholder, opcoes, selecionados, onChange }) {
+export function MultiSelect({ placeholder, opcoes, selecionados, onChange, contagens }) {
   const [aberto, setAberto] = useState(false);
   const [busca, setBusca] = useState('');
   const ref = useRef(null);
@@ -138,6 +141,7 @@ export function MultiSelect({ placeholder, opcoes, selecionados, onChange }) {
             ) : (
               filtradas.map((opcao) => {
                 const marcado = selecionados.includes(opcao);
+                const contagem = contagens?.[opcao];
                 return (
                   <label
                     key={opcao}
@@ -150,6 +154,11 @@ export function MultiSelect({ placeholder, opcoes, selecionados, onChange }) {
                       className="mt-0.5 rounded border-slate-300 text-sky-600 focus:ring-sky-500"
                     />
                     <span className="flex-1 leading-snug">{opcao}</span>
+                    {contagem !== undefined && (
+                      <span className="flex-shrink-0 text-[10px] font-semibold text-slate-400 tabular-nums leading-snug">
+                        {contagem}
+                      </span>
+                    )}
                   </label>
                 );
               })

@@ -16,6 +16,8 @@ const LABEL_CLASS = 'block text-xs font-semibold text-slate-600 mb-1';
 export function Filtros({
   filtros,
   opcoesFiltro,
+  concursos,
+  contagensConcurso,
   atualizarFiltro,
   limparFiltros,
   totalQuestoes,
@@ -23,6 +25,7 @@ export function Filtros({
 }) {
   const filtrosAtivos =
     (filtros.busca.trim() ? 1 : 0) +
+    (filtros.concurso ? 1 : 0) +
     (filtros.disciplina.length > 0 ? 1 : 0) +
     (filtros.assunto.length > 0 ? 1 : 0) +
     (filtros.banca.length > 0 ? 1 : 0) +
@@ -34,13 +37,38 @@ export function Filtros({
     (filtros.ocultarAnuladas ? 1 : 0) +
     (filtros.somenteComGabarito ? 1 : 0);
 
+  const concurso = concursos?.find((c) => c.id === filtros.concurso) || null;
+  // Com um concurso escolhido, os dropdowns passam a mostrar só as categorias
+  // daquele edital, com a contagem de questões de cada uma.
+  const cont = concurso ? contagensConcurso : null;
+
   const bancas = opcoesFiltro.bancas || [];
-  const disciplinas = opcoesFiltro.disciplinas || [];
-  const assuntos = opcoesFiltro.assuntos || [];
-  const cargos = opcoesFiltro.cargos || [];
+  const disciplinas = cont
+    ? Object.keys(cont.disciplina).sort((a, b) => a.localeCompare(b, 'pt-BR'))
+    : opcoesFiltro.disciplinas || [];
+  const assuntos = cont
+    ? Object.keys(cont.assunto).sort((a, b) => a.localeCompare(b, 'pt-BR'))
+    : opcoesFiltro.assuntos || [];
+  const cargos = cont
+    ? Object.keys(cont.cargo).sort((a, b) => a.localeCompare(b, 'pt-BR'))
+    : opcoesFiltro.cargos || [];
   const orgaos = opcoesFiltro.orgaos || [];
-  const anos = opcoesFiltro.anos || [];
+  const anos = cont
+    ? Object.keys(cont.ano).sort((a, b) => b - a)
+    : opcoesFiltro.anos || [];
   const niveis = opcoesFiltro.niveis || [];
+
+  const resumoConcurso = concurso
+    ? [
+        concurso.banca ? `Banca: ${concurso.banca}` : null,
+        concurso.orgao ? `Órgão: ${concurso.orgao}` : null,
+        concurso.anos.length > 0
+          ? `Anos: ${concurso.anos[concurso.anos.length - 1]}–${concurso.anos[0]}`
+          : null
+      ]
+        .filter(Boolean)
+        .join(' · ')
+    : '';
 
   return (
     <div className="bg-white rounded-xl shadow-sm border border-slate-200 p-4 sm:p-5 mb-6">
@@ -77,8 +105,24 @@ export function Filtros({
         )}
       </div>
 
-      {/* Linha 1: Disciplina, Assunto, Banca, Instituição */}
+      {/* Concurso: preset do edital (banca + órgão + categorias) */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-3">
+        <div>
+          <label className={LABEL_CLASS}>Concurso</label>
+          <select
+            value={filtros.concurso}
+            onChange={(e) => atualizarFiltro('concurso', e.target.value)}
+            className="w-full text-xs sm:text-sm bg-slate-50 border border-slate-200 rounded-lg px-3 py-2 text-slate-700 hover:border-slate-300 focus:outline-none focus:ring-2 focus:ring-sky-500 focus:bg-white transition-all cursor-pointer"
+          >
+            <option value="">Todos os concursos</option>
+            {(concursos || []).map((c) => (
+              <option key={c.id} value={c.id}>
+                {c.rotulo} ({c.total.toLocaleString('pt-BR')})
+              </option>
+            ))}
+          </select>
+        </div>
+
         <div>
           <label className={LABEL_CLASS}>Disciplina</label>
           <MultiSelect
@@ -86,6 +130,7 @@ export function Filtros({
             opcoes={disciplinas}
             selecionados={filtros.disciplina}
             onChange={(v) => atualizarFiltro('disciplina', v)}
+            contagens={cont?.disciplina}
           />
         </div>
 
@@ -96,28 +141,43 @@ export function Filtros({
             opcoes={assuntos}
             selecionados={filtros.assunto}
             onChange={(v) => atualizarFiltro('assunto', v)}
+            contagens={cont?.assunto}
           />
         </div>
 
-        <div>
-          <label className={LABEL_CLASS}>Banca</label>
-          <MultiSelect
-            placeholder="Todas as bancas"
-            opcoes={bancas}
-            selecionados={filtros.banca}
-            onChange={(v) => atualizarFiltro('banca', v)}
-          />
-        </div>
+        {concurso ? (
+          <div className="rounded-lg bg-sky-50 border border-sky-100 px-3 py-2 self-end">
+            <p className="text-[11px] leading-snug text-slate-600">
+              <span className="font-bold text-sky-800">{concurso.rotulo}</span>{' '}
+              <span className="font-semibold text-sky-700">
+                ({concurso.total.toLocaleString('pt-BR')} questões)
+              </span>
+              {resumoConcurso && <span className="block">{resumoConcurso}</span>}
+            </p>
+          </div>
+        ) : (
+          <>
+            <div>
+              <label className={LABEL_CLASS}>Banca</label>
+              <MultiSelect
+                placeholder="Todas as bancas"
+                opcoes={bancas}
+                selecionados={filtros.banca}
+                onChange={(v) => atualizarFiltro('banca', v)}
+              />
+            </div>
 
-        <div>
-          <label className={LABEL_CLASS}>Instituição / Órgão</label>
-          <MultiSelect
-            placeholder="Todos os órgãos"
-            opcoes={orgaos}
-            selecionados={filtros.orgao}
-            onChange={(v) => atualizarFiltro('orgao', v)}
-          />
-        </div>
+            <div>
+              <label className={LABEL_CLASS}>Instituição / Órgão</label>
+              <MultiSelect
+                placeholder="Todos os órgãos"
+                opcoes={orgaos}
+                selecionados={filtros.orgao}
+                onChange={(v) => atualizarFiltro('orgao', v)}
+              />
+            </div>
+          </>
+        )}
       </div>
 
       {/* Linha 2: Ano, Cargo, Nível, Exclusões */}
@@ -129,6 +189,7 @@ export function Filtros({
             opcoes={anos}
             selecionados={filtros.ano}
             onChange={(v) => atualizarFiltro('ano', v)}
+            contagens={cont?.ano}
           />
         </div>
 
@@ -139,6 +200,7 @@ export function Filtros({
             opcoes={cargos}
             selecionados={filtros.cargo}
             onChange={(v) => atualizarFiltro('cargo', v)}
+            contagens={cont?.cargo}
           />
         </div>
 

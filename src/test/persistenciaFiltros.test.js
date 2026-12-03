@@ -46,6 +46,12 @@ describe('sanitizarFiltros', () => {
     expect(limpo.ocultarAnuladas).toBe(false);
   });
 
+  it('aceita concurso salvo e descarta o que não é string', () => {
+    expect(sanitizarFiltros({ concurso: 'CESGRANRIO|IBGE' }).concurso).toBe('CESGRANRIO|IBGE');
+    expect(sanitizarFiltros({ concurso: 99 }).concurso).toBe('');
+    expect(sanitizarFiltros({}).concurso).toBe('');
+  });
+
   it('descarta status fora da lista e itens que não são string', () => {
     const limpo = sanitizarFiltros({
       status: 'HACKED',
@@ -81,6 +87,7 @@ describe('persistência dos filtros', () => {
   it('só grava o que existe e recupera igual', () => {
     const filtros = {
       ...filtrosIniciais(),
+      concurso: 'CESGRANRIO|IBGE',
       disciplina: ['Português', 'Direito'],
       ano: ['2024'],
       status: 'ERROS',
