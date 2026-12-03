@@ -5,6 +5,7 @@ import {
   opcoesDeFiltro,
   aplicarFiltros
 } from './filtros.js';
+import { carregarFiltros, salvarFiltros } from './persistencia.js';
 
 export function useQuestao(progresso) {
   const [todasQuestoes, setTodasQuestoes] = useState([]);
@@ -12,7 +13,12 @@ export function useQuestao(progresso) {
   const [carregando, setCarregando] = useState(true);
   const [erro, setErro] = useState(null);
 
-  const [filtros, setFiltros] = useState(filtrosIniciais);
+  // Restaura os filtros da última sessão (trocar de aba/rota não zera mais).
+  const [filtros, setFiltros] = useState(() => carregarFiltros());
+
+  useEffect(() => {
+    salvarFiltros(filtros);
+  }, [filtros]);
 
   useEffect(() => {
     let ativo = true;
