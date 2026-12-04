@@ -25,6 +25,14 @@ const questoes = [
   })
 ];
 
+// Recorte do edital IBGE Recenseador 03/2026 (banca CESGRANRIO, órgão IBGE).
+const questoesIbge = [
+  criarQuestao({ id: 'Q1', banca: 'CESGRANRIO', orgao: 'IBGE', disciplina: 'Língua Portuguesa', ano: 2016 }),
+  criarQuestao({ id: 'Q2', banca: 'CESGRANRIO', orgao: 'IBGE', disciplina: 'Raciocínio Lógico', ano: 2016 }),
+  criarQuestao({ id: 'Q3', banca: 'CESGRANRIO', orgao: 'IBGE', disciplina: 'Conhecimentos Específicos', ano: 2010 }),
+  criarQuestao({ id: 'Q4', banca: 'CESGRANRIO', orgao: 'TRANSPETRO', disciplina: 'Língua Portuguesa', ano: 2023 })
+];
+
 describe('filtros', () => {
   it('sem filtros devolve o catálogo inteiro', () => {
     expect(aplicarFiltros(questoes, filtrosIniciais(), criarProgresso())).toHaveLength(4);
@@ -89,25 +97,25 @@ describe('filtros', () => {
     expect(ids).toEqual(['Q4']);
   });
 
-  it('concurso restringe à dupla banca|órgão do preset', () => {
-    const filtros = { ...filtrosIniciais(), concurso: 'CESGRANRIO|Órgão X' };
-    const ids = aplicarFiltros(questoes, filtros, criarProgresso()).map((q) => q.id);
-    expect(ids).toEqual(['Q1', 'Q2', 'Q3', 'Q4']);
+  it('edital restringe ao recorte banca+órgão dele', () => {
+    const filtros = { ...filtrosIniciais(), edital: 'ibge-recenseador-03-2026' };
+    const ids = aplicarFiltros(questoesIbge, filtros, criarProgresso()).map((q) => q.id);
+    expect(ids).toEqual(['Q1', 'Q2', 'Q3']);
   });
 
-  it('concurso e disciplina funcionam como E', () => {
+  it('categoria do edital funciona como OU dentro do recorte', () => {
     const filtros = {
       ...filtrosIniciais(),
-      concurso: 'CESGRANRIO|Órgão X',
-      disciplina: ['Português']
+      edital: 'ibge-recenseador-03-2026',
+      disciplina: ['Matemática', 'Conhecimentos Técnicos']
     };
-    const ids = aplicarFiltros(questoes, filtros, criarProgresso()).map((q) => q.id);
-    expect(ids).toEqual(['Q1', 'Q3']);
+    const ids = aplicarFiltros(questoesIbge, filtros, criarProgresso()).map((q) => q.id);
+    expect(ids).toEqual(['Q2', 'Q3']);
   });
 
-  it('concurso diferente da banca|órgão da questão exclui tudo', () => {
-    const filtros = { ...filtrosIniciais(), concurso: 'FGV|Órgão X' };
-    expect(aplicarFiltros(questoes, filtros, criarProgresso())).toHaveLength(0);
+  it('edital desconhecido (id salvo antigo) não devolve questões', () => {
+    const filtros = { ...filtrosIniciais(), edital: 'CESGRANRIO|IBGE' };
+    expect(aplicarFiltros(questoesIbge, filtros, criarProgresso())).toHaveLength(0);
   });
 
   it('monta opções ordenadas e sem repetição', () => {

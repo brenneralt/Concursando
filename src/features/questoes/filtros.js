@@ -4,12 +4,12 @@
  * Tudo aqui é função pura para poder ser testado sem React nem navegador.
  */
 
-import { idDoConcurso } from './concursos.js';
+import { buscarEdital } from './editais.js';
 
 /** Lista vazia = "todas". Cada campo é um array de valores selecionados. */
 export function filtrosIniciais() {
   return {
-    concurso: '', // "banca|orgao" — preset do edital; vazio = todos
+    edital: '', // id do edital curado; vazio = todos (ver editais.js)
     banca: [],
     disciplina: [],
     assunto: [],
@@ -48,9 +48,11 @@ export function sanitizarFiltros(salvo) {
 
   const limpos = { ...base };
 
-  if (typeof salvo.concurso === 'string') {
-    limpos.concurso = salvo.concurso;
+  if (typeof salvo.edital === 'string') {
+    limpos.edital = salvo.edital;
   }
+  // Campo "concurso" (versão intermediária) é descartado: seus ids
+  // "banca|orgao" não existem mais — o usuário volta a escolher o edital.
 
   for (const campo of CAMPOS_LISTA) {
     const valor = salvo[campo];
@@ -109,15 +111,28 @@ export function opcoesDeFiltro(questoes) {
 }
 
 function correspondeAosCampos(questao, filtros) {
-  // O concurso (preset banca|orgao) é um corte firme: se não bater, não adianta
-  // olhar os demais campos.
-  if (filtros.concurso && idDoConcurso(questao) !== filtros.concurso) return false;
+  const edital = buscarEdital(filtros.edital);
 
-  const campos = ['banca', 'disciplina', 'assunto', 'cargo', 'orgao', 'nivel'];
+  // O edital é um corte firme (banca + órgão dele): se a questão não bater,
+  // não adianta olhar os demais campos. Id salvo que não existe mais também
+  // não devolve nada (o hook zera esse id logo em seguida).
+  if (filtros.edital && !edital) return false;
+  if (edital && !edital.pertence(questao)) return false;
+
+  const campos = ['banca', 'assunto', 'cargo', 'orgao', 'nivel'];
   for (const campo of campos) {
     const selecionados = filtros[campo];
     if (selecionados.length > 0 && !selecionados.includes(questao[campo])) return false;
   }
+
+  // Com edital ativo, "disciplina" guarda as CATEGORIAS do edital
+  // (Língua Portuguesa, Matemática, Conhecimentos Técnicos...), não a
+  // disciplina original do catálogo.
+  if (filtros.disciplina.length > 0) {
+    const categoria = edital ? edital.categoriaDe(questao) : questao.disciplina;
+    if (!categoria || !filtros.disciplina.includes(categoria)) return false;
+  }
+
   if (filtros.ano.length > 0 && !filtros.ano.includes(String(questao.ano))) return false;
   return true;
 }
