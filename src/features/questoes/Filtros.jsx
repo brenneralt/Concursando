@@ -16,8 +16,8 @@ const LABEL_CLASS = 'block text-xs font-semibold text-slate-600 mb-1';
 export function Filtros({
   filtros,
   opcoesFiltro,
-  concursos,
-  contagensConcurso,
+  editais,
+  contagensEdital,
   atualizarFiltro,
   limparFiltros,
   totalQuestoes,
@@ -25,7 +25,7 @@ export function Filtros({
 }) {
   const filtrosAtivos =
     (filtros.busca.trim() ? 1 : 0) +
-    (filtros.concurso ? 1 : 0) +
+    (filtros.edital ? 1 : 0) +
     (filtros.disciplina.length > 0 ? 1 : 0) +
     (filtros.assunto.length > 0 ? 1 : 0) +
     (filtros.banca.length > 0 ? 1 : 0) +
@@ -37,15 +37,15 @@ export function Filtros({
     (filtros.ocultarAnuladas ? 1 : 0) +
     (filtros.somenteComGabarito ? 1 : 0);
 
-  const concurso = concursos?.find((c) => c.id === filtros.concurso) || null;
-  // Com um concurso escolhido, os dropdowns passam a mostrar só as categorias
-  // daquele edital, com a contagem de questões de cada uma.
-  const cont = concurso ? contagensConcurso : null;
+  const edital = editais?.find((e) => e.id === filtros.edital) || null;
+  // Com um edital escolhido, o dropdown de "Disciplina" vira o de CATEGORIAS
+  // do edital (os blocos do quadro de questões), com a contagem de cada uma,
+  // e assunto/cargo/ano são escopados ao recorte do edital.
+  const cont = edital ? contagensEdital : null;
 
   const bancas = opcoesFiltro.bancas || [];
-  const disciplinas = cont
-    ? Object.keys(cont.disciplina).sort((a, b) => a.localeCompare(b, 'pt-BR'))
-    : opcoesFiltro.disciplinas || [];
+  const categorias = cont ? Object.keys(cont.categoria) : null;
+  const disciplinas = categorias || opcoesFiltro.disciplinas || [];
   const assuntos = cont
     ? Object.keys(cont.assunto).sort((a, b) => a.localeCompare(b, 'pt-BR'))
     : opcoesFiltro.assuntos || [];
@@ -58,16 +58,11 @@ export function Filtros({
     : opcoesFiltro.anos || [];
   const niveis = opcoesFiltro.niveis || [];
 
-  const resumoConcurso = concurso
+  const resumoEdital = edital
     ? [
-        concurso.banca ? `Banca: ${concurso.banca}` : null,
-        concurso.orgao ? `Órgão: ${concurso.orgao}` : null,
-        concurso.anos.length > 0
-          ? `Anos: ${concurso.anos[concurso.anos.length - 1]}–${concurso.anos[0]}`
-          : null
-      ]
-        .filter(Boolean)
-        .join(' · ')
+        `Banca: ${edital.banca}`,
+        `Órgão: ${edital.orgao}`
+      ].join(' · ')
     : '';
 
   return (
@@ -105,32 +100,32 @@ export function Filtros({
         )}
       </div>
 
-      {/* Concurso: preset do edital (banca + órgão + categorias) */}
+      {/* Edital: preset curado (banca + órgão + categorias oficiais) */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-3">
         <div>
-          <label className={LABEL_CLASS}>Concurso</label>
+          <label className={LABEL_CLASS}>Edital</label>
           <select
-            value={filtros.concurso}
-            onChange={(e) => atualizarFiltro('concurso', e.target.value)}
+            value={filtros.edital}
+            onChange={(e) => atualizarFiltro('edital', e.target.value)}
             className="w-full text-xs sm:text-sm bg-slate-50 border border-slate-200 rounded-lg px-3 py-2 text-slate-700 hover:border-slate-300 focus:outline-none focus:ring-2 focus:ring-sky-500 focus:bg-white transition-all cursor-pointer"
           >
-            <option value="">Todos os concursos</option>
-            {(concursos || []).map((c) => (
-              <option key={c.id} value={c.id}>
-                {c.rotulo} ({c.total.toLocaleString('pt-BR')})
+            <option value="">Nenhum (todo o catálogo)</option>
+            {(editais || []).map((e) => (
+              <option key={e.id} value={e.id}>
+                {e.nome} ({e.total.toLocaleString('pt-BR')})
               </option>
             ))}
           </select>
         </div>
 
         <div>
-          <label className={LABEL_CLASS}>Disciplina</label>
+          <label className={LABEL_CLASS}>{edital ? 'Categoria' : 'Disciplina'}</label>
           <MultiSelect
-            placeholder="Todas as disciplinas"
+            placeholder={edital ? 'Todas as categorias' : 'Todas as disciplinas'}
             opcoes={disciplinas}
             selecionados={filtros.disciplina}
             onChange={(v) => atualizarFiltro('disciplina', v)}
-            contagens={cont?.disciplina}
+            contagens={cont?.categoria}
           />
         </div>
 
@@ -145,14 +140,14 @@ export function Filtros({
           />
         </div>
 
-        {concurso ? (
+        {edital ? (
           <div className="rounded-lg bg-sky-50 border border-sky-100 px-3 py-2 self-end">
             <p className="text-[11px] leading-snug text-slate-600">
-              <span className="font-bold text-sky-800">{concurso.rotulo}</span>{' '}
+              <span className="font-bold text-sky-800">{edital.nome}</span>{' '}
               <span className="font-semibold text-sky-700">
-                ({concurso.total.toLocaleString('pt-BR')} questões)
+                ({edital.total.toLocaleString('pt-BR')} questões)
               </span>
-              {resumoConcurso && <span className="block">{resumoConcurso}</span>}
+              {resumoEdital && <span className="block">{resumoEdital}</span>}
             </p>
           </div>
         ) : (

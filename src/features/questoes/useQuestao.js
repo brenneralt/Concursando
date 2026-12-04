@@ -5,7 +5,7 @@ import {
   opcoesDeFiltro,
   aplicarFiltros
 } from './filtros.js';
-import { listarConcursos, contagensDoConcurso } from './concursos.js';
+import { EDITAIS, buscarEdital, contagensDoEdital } from './editais.js';
 import { carregarFiltros, salvarFiltros } from './persistencia.js';
 
 export function useQuestao(progresso) {
@@ -44,30 +44,34 @@ export function useQuestao(progresso) {
 
   const opcoesFiltro = useMemo(() => opcoesDeFiltro(todasQuestoes), [todasQuestoes]);
 
-  const concursos = useMemo(() => listarConcursos(todasQuestoes), [todasQuestoes]);
-
-  const concursosPorId = useMemo(
-    () => new Map(concursos.map((c) => [c.id, c])),
-    [concursos]
+  // Editais curados, com o total de questões do recorte de cada um.
+  const editais = useMemo(
+    () =>
+      EDITAIS.map((edital) => ({
+        ...edital,
+        total: todasQuestoes.reduce(
+          (n, q) => n + (edital.pertence(q) ? 1 : 0),
+          0
+        )
+      })),
+    [todasQuestoes]
   );
 
-  // Concurso salvo que deixou de existir no catálogo (ou de outra sessão)
-  // volta para "todos os concursos" em vez de exibir lista vazia.
+  // Edital salvo que não existe mais (id antigo, edital removido) volta para
+  // "nenhum edital" em vez de exibir lista vazia.
   useEffect(() => {
     if (carregando) return;
     setFiltros((prev) =>
-      prev.concurso && !concursosPorId.has(prev.concurso)
-        ? { ...prev, concurso: '' }
-        : prev
+      prev.edital && !buscarEdital(prev.edital) ? { ...prev, edital: '' } : prev
     );
-  }, [carregando, concursosPorId]);
+  }, [carregando]);
 
-  // Contagens por categoria dentro do concurso escolhido (disciplinas do
-  // edital, assuntos, cargos e anos), escopando os dropdowns.
-  const contagensConcurso = useMemo(
-    () => (filtros.concurso ? contagensDoConcurso(todasQuestoes, filtros.concurso) : null),
-    [todasQuestoes, filtros.concurso]
-  );
+  // Contagens por categoria do edital escolhido (blocos do quadro de
+  // questões) e por assunto/cargo/ano dentro do recorte dele.
+  const contagensEdital = useMemo(() => {
+    const edital = buscarEdital(filtros.edital);
+    return edital ? contagensDoEdital(todasQuestoes, edital) : null;
+  }, [todasQuestoes, filtros.edital]);
 
   const questoesFiltradas = useMemo(
     () => aplicarFiltros(todasQuestoes, filtros, progresso),
@@ -75,14 +79,14 @@ export function useQuestao(progresso) {
   );
 
   const atualizarFiltro = (campo, valor) => {
-    // Trocar de concurso é trocar de "edital": as seleções antigas de
-    // banca/órgão/disciplina/assunto/cargo/ano não fazem sentido no novo,
+    // Trocar de edital é trocar de "prova": as seleções antigas de
+    // banca/órgão/categoria/assunto/cargo/ano não fazem sentido no novo,
     // então voltam ao padrão. Busca, status e exclusões são preferências
     // do leitor e continuam valendo.
-    if (campo === 'concurso' && valor !== filtros.concurso) {
+    if (campo === 'edital' && valor !== filtros.edital) {
       setFiltros((prev) => ({
         ...prev,
-        concurso: valor,
+        edital: valor,
         banca: [],
         orgao: [],
         disciplina: [],
@@ -108,8 +112,8 @@ export function useQuestao(progresso) {
     erro,
     filtros,
     opcoesFiltro,
-    concursos,
-    contagensConcurso,
+    editais,
+    contagensEdital,
     atualizarFiltro,
     limparFiltros
   };

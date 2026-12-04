@@ -46,10 +46,18 @@ describe('sanitizarFiltros', () => {
     expect(limpo.ocultarAnuladas).toBe(false);
   });
 
-  it('aceita concurso salvo e descarta o que não é string', () => {
-    expect(sanitizarFiltros({ concurso: 'CESGRANRIO|IBGE' }).concurso).toBe('CESGRANRIO|IBGE');
-    expect(sanitizarFiltros({ concurso: 99 }).concurso).toBe('');
-    expect(sanitizarFiltros({}).concurso).toBe('');
+  it('aceita edital salvo e descarta o que não é string', () => {
+    expect(sanitizarFiltros({ edital: 'ibge-recenseador-03-2026' }).edital).toBe(
+      'ibge-recenseador-03-2026'
+    );
+    expect(sanitizarFiltros({ edital: 99 }).edital).toBe('');
+    expect(sanitizarFiltros({}).edital).toBe('');
+  });
+
+  it('descarta o campo "concurso" salvo por uma versão intermediária', () => {
+    const limpo = sanitizarFiltros({ concurso: 'CESGRANRIO|IBGE' });
+    expect(limpo).not.toHaveProperty('concurso');
+    expect(limpo.edital).toBe('');
   });
 
   it('descarta status fora da lista e itens que não são string', () => {
@@ -87,7 +95,7 @@ describe('persistência dos filtros', () => {
   it('só grava o que existe e recupera igual', () => {
     const filtros = {
       ...filtrosIniciais(),
-      concurso: 'CESGRANRIO|IBGE',
+      edital: 'ibge-recenseador-03-2026',
       disciplina: ['Português', 'Direito'],
       ano: ['2024'],
       status: 'ERROS',
