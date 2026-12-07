@@ -168,7 +168,7 @@ function Main() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-slate-100/60 font-sans text-slate-800">
+    <div className="min-h-screen flex flex-col bg-slate-100/60 font-sans text-slate-800 safe-area-top safe-area-bottom">
       {/* Navbar Superior */}
       <Navbar
         stats={stats}
@@ -180,7 +180,7 @@ function Main() {
       />
 
       {/* Conteúdo Principal */}
-      <main className="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
+      <main className="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-6 pb-20">
         {/* Painel de Filtros e Busca */}
         <Filtros
           filtros={filtros}
@@ -295,7 +295,7 @@ function Main() {
       />
 
       {/* Footer */}
-      <footer className="border-t border-slate-200 bg-white py-6 mt-12 text-center text-xs text-slate-500">
+      <footer className="border-t border-slate-200 bg-white py-4 mt-12 text-center text-xs text-slate-500 safe-area-bottom">
         <div className="max-w-5xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2">
           <span>ConcursoQuestões © 2026 — Treino direcionado para concursos públicos</span>
           <span>Uma conta, todo o seu progresso.</span>
