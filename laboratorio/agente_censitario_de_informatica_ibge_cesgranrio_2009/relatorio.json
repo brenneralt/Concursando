@@ -1,0 +1,90 @@
+{
+  "entrada": {
+    "arquivo": "agente-censitario-de-informatica-ibge-cesgranrio-2009_prova.pdf",
+    "paginas": 11
+  },
+  "contagem": {
+    "antigo": 23,
+    "novo": 60,
+    "comuns": 23,
+    "so_no_antigo": [],
+    "so_no_novo": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60
+    ]
+  },
+  "enunciado": {
+    "similarity_mediana": 0.983,
+    "similarity_min": 0.031,
+    "similarity_max": 1.0,
+    "iguais_acima_0_90": 21,
+    "entre_0_60_e_0_90": 0,
+    "abaixo_0_60": 2,
+    "vazios_no_antigo": 0,
+    "vazios_no_novo": 0
+  },
+  "alternativas": {
+    "media_com_texto_antigo": 4.61,
+    "media_com_texto_novo": 4.78,
+    "completas_A_E_antigo": 21,
+    "completas_A_E_novo": 55
+  },
+  "tempos_s": {
+    "antigo": 0.167,
+    "novo": 0.185
+  },
+  "qualidade_novo": {
+    "total": 60,
+    "por_status": {
+      "APROVADA": 43,
+      "REVISAR": 16,
+      "INCOMPLETA": 1
+    },
+    "por_codigo": {
+      "elemento_visual": 14,
+      "elemento_visual_preservado": 14,
+      "alternativa_sem_texto": 6,
+      "alternativas_incompletas": 4,
+      "alternativas_graficas": 2,
+      "apoio_inferido": 1,
+      "poucas_alternativas": 1,
+      "alternativas_duplicadas": 1
+    }
+  },
+  "observacao": "Métricas de comparação estrutural na mesma entrada. Não representam precisão: precisão exige referência validada contra o PDF (ETAPA 8)."
+}

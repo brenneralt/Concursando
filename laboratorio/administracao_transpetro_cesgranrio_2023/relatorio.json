@@ -1,0 +1,54 @@
+{
+  "entrada": {
+    "arquivo": "administracao-transpetro-cesgranrio-2023_prova.pdf",
+    "paginas": 15
+  },
+  "contagem": {
+    "antigo": 65,
+    "novo": 70,
+    "comuns": 65,
+    "so_no_antigo": [],
+    "so_no_novo": [
+      66,
+      67,
+      68,
+      69,
+      70
+    ]
+  },
+  "enunciado": {
+    "similarity_mediana": 0.987,
+    "similarity_min": 0.036,
+    "similarity_max": 1.0,
+    "iguais_acima_0_90": 58,
+    "entre_0_60_e_0_90": 2,
+    "abaixo_0_60": 5,
+    "vazios_no_antigo": 0,
+    "vazios_no_novo": 0
+  },
+  "alternativas": {
+    "media_com_texto_antigo": 5.0,
+    "media_com_texto_novo": 4.91,
+    "completas_A_E_antigo": 65,
+    "completas_A_E_novo": 66
+  },
+  "tempos_s": {
+    "antigo": 0.186,
+    "novo": 0.188
+  },
+  "qualidade_novo": {
+    "total": 70,
+    "por_status": {
+      "APROVADA": 55,
+      "REVISAR": 15,
+      "INCOMPLETA": 0
+    },
+    "por_codigo": {
+      "elemento_visual": 11,
+      "elemento_visual_preservado": 11,
+      "alternativas_incompletas": 4,
+      "apoio_inferido": 1
+    }
+  },
+  "observacao": "Métricas de comparação estrutural na mesma entrada. Não representam precisão: precisão exige referência validada contra o PDF (ETAPA 8)."
+}

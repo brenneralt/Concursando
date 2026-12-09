@@ -15,6 +15,7 @@ import { useAcesso } from '../features/conta/useAcesso';
 import { estadoAcesso, podeAdministrar } from '../features/conta/permissoes';
 import Ranking from '../features/desempenho/Ranking';
 import Simulado from '../features/simulados/Simulado';
+import LaboratorioParser from '../features/laboratorio/LaboratorioParser';
 import RotaProtegida from '../components/RotaProtegida';
 import { useProgress } from '../features/desempenho/useProgress';
 import { useQuestao } from '../features/questoes/useQuestao';
@@ -29,6 +30,7 @@ export default function App() {
       <Routes>
         <Route path="/login" element={<LoginPage />} />
         {/* A conta é obrigatória: estas rotas só abrem com sessão ativa. */}
+        <Route path="/laboratorio-parser" element={<LaboratorioParser />} />
         <Route element={<RotaProtegida />}>
           <Route path="/escolher-apelido" element={<ChooseNickname />} />
           <Route path="/aguardando-aprovacao" element={<AguardandoAprovacaoRoute />} />

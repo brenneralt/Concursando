@@ -1,0 +1,245 @@
+[
+  {
+    "numero": 1,
+    "metodo": "nativo",
+    "qualidade": {
+      "score": 0.97,
+      "chars": 4288,
+      "alfa": 0.771,
+      "media_palavra": 5.91,
+      "substituicoes": 0,
+      "controle": 0,
+      "imagens": 1,
+      "motivo": null
+    },
+    "linhas": 102,
+    "imagens": [
+      {
+        "x0": 0.0,
+        "y0": 579.5,
+        "x1": 262.5,
+        "y1": 842.0
+      }
+    ],
+    "largura": 595.0,
+    "altura": 842.0
+  },
+  {
+    "numero": 2,
+    "metodo": "nativo",
+    "qualidade": {
+      "score": 1.0,
+      "chars": 773,
+      "alfa": 0.833,
+      "media_palavra": 6.05,
+      "substituicoes": 0,
+      "controle": 0,
+      "imagens": 1,
+      "motivo": null
+    },
+    "linhas": 14,
+    "imagens": [
+      {
+        "x0": 0.0,
+        "y0": 579.5,
+        "x1": 262.5,
+        "y1": 842.0
+      }
+    ],
+    "largura": 595.0,
+    "altura": 842.0
+  },
+  {
+    "numero": 3,
+    "metodo": "nativo",
+    "qualidade": {
+      "score": 0.917,
+      "chars": 4098,
+      "alfa": 0.755,
+      "media_palavra": 5.43,
+      "substituicoes": 0,
+      "controle": 0,
+      "imagens": 2,
+      "motivo": null
+    },
+    "linhas": 109,
+    "imagens": [
+      {
+        "x0": 0.0,
+        "y0": 579.5,
+        "x1": 262.5,
+        "y1": 842.0
+      },
+      {
+        "x0": 354.15,
+        "y0": 471.4,
+        "x1": 508.47,
+        "y1": 626.2
+      }
+    ],
+    "largura": 595.0,
+    "altura": 842.0
+  },
+  {
+    "numero": 4,
+    "metodo": "nativo",
+    "qualidade": {
+      "score": 0.896,
+      "chars": 2454,
+      "alfa": 0.735,
+      "media_palavra": 5.35,
+      "substituicoes": 0,
+      "controle": 0,
+      "imagens": 2,
+      "motivo": null
+    },
+    "linhas": 93,
+    "imagens": [
+      {
+        "x0": 0.0,
+        "y0": 579.5,
+        "x1": 262.5,
+        "y1": 842.0
+      },
+      {
+        "x0": 320.17,
+        "y0": 512.56,
+        "x1": 556.27,
+        "y1": 668.08
+      }
+    ],
+    "largura": 595.0,
+    "altura": 842.0
+  },
+  {
+    "numero": 5,
+    "metodo": "nativo",
+    "qualidade": {
+      "score": 0.878,
+      "chars": 2802,
+      "alfa": 0.743,
+      "media_palavra": 5.07,
+      "substituicoes": 0,
+      "controle": 0,
+      "imagens": 1,
+      "motivo": null
+    },
+    "linhas": 92,
+    "imagens": [
+      {
+        "x0": 0.0,
+        "y0": 579.5,
+        "x1": 262.5,
+        "y1": 842.0
+      }
+    ],
+    "largura": 595.0,
+    "altura": 842.0
+  },
+  {
+    "numero": 6,
+    "metodo": "nativo",
+    "qualidade": {
+      "score": 0.97,
+      "chars": 3300,
+      "alfa": 0.775,
+      "media_palavra": 5.87,
+      "substituicoes": 0,
+      "controle": 0,
+      "imagens": 1,
+      "motivo": null
+    },
+    "linhas": 101,
+    "imagens": [
+      {
+        "x0": 0.0,
+        "y0": 579.5,
+        "x1": 262.5,
+        "y1": 842.0
+      }
+    ],
+    "largura": 595.0,
+    "altura": 842.0
+  },
+  {
+    "numero": 7,
+    "metodo": "nativo",
+    "qualidade": {
+      "score": 0.99,
+      "chars": 3724,
+      "alfa": 0.787,
+      "media_palavra": 6.73,
+      "substituicoes": 0,
+      "controle": 0,
+      "imagens": 1,
+      "motivo": null
+    },
+    "linhas": 108,
+    "imagens": [
+      {
+        "x0": 0.0,
+        "y0": 579.5,
+        "x1": 262.5,
+        "y1": 842.0
+      }
+    ],
+    "largura": 595.0,
+    "altura": 842.0
+  },
+  {
+    "numero": 8,
+    "metodo": "nativo",
+    "qualidade": {
+      "score": 0.973,
+      "chars": 3080,
+      "alfa": 0.766,
+      "media_palavra": 6.08,
+      "substituicoes": 0,
+      "controle": 0,
+      "imagens": 2,
+      "motivo": null
+    },
+    "linhas": 107,
+    "imagens": [
+      {
+        "x0": 0.0,
+        "y0": 579.5,
+        "x1": 262.5,
+        "y1": 842.0
+      },
+      {
+        "x0": 38.95,
+        "y0": 564.34,
+        "x1": 239.95,
+        "y1": 642.34
+      }
+    ],
+    "largura": 595.0,
+    "altura": 842.0
+  },
+  {
+    "numero": 9,
+    "metodo": "nativo",
+    "qualidade": {
+      "score": 0.999,
+      "chars": 4319,
+      "alfa": 0.798,
+      "media_palavra": 6.45,
+      "substituicoes": 0,
+      "controle": 0,
+      "imagens": 1,
+      "motivo": null
+    },
+    "linhas": 129,
+    "imagens": [
+      {
+        "x0": 0.0,
+        "y0": 579.5,
+        "x1": 262.5,
+        "y1": 842.0
+      }
+    ],
+    "largura": 595.0,
+    "altura": 842.0
+  }
+]

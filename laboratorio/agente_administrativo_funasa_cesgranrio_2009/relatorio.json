@@ -1,0 +1,56 @@
+{
+  "entrada": {
+    "arquivo": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+    "paginas": 9
+  },
+  "contagem": {
+    "antigo": 35,
+    "novo": 40,
+    "comuns": 35,
+    "so_no_antigo": [],
+    "so_no_novo": [
+      36,
+      37,
+      38,
+      39,
+      40
+    ]
+  },
+  "enunciado": {
+    "similarity_mediana": 0.98,
+    "similarity_min": 0.029,
+    "similarity_max": 0.99,
+    "iguais_acima_0_90": 21,
+    "entre_0_60_e_0_90": 1,
+    "abaixo_0_60": 13,
+    "vazios_no_antigo": 0,
+    "vazios_no_novo": 0
+  },
+  "alternativas": {
+    "media_com_texto_antigo": 4.71,
+    "media_com_texto_novo": 4.71,
+    "completas_A_E_antigo": 33,
+    "completas_A_E_novo": 39
+  },
+  "tempos_s": {
+    "antigo": 0.156,
+    "novo": 0.101
+  },
+  "qualidade_novo": {
+    "total": 40,
+    "por_status": {
+      "APROVADA": 29,
+      "REVISAR": 10,
+      "INCOMPLETA": 1
+    },
+    "por_codigo": {
+      "elemento_visual": 7,
+      "elemento_visual_preservado": 7,
+      "alternativa_sem_texto": 5,
+      "apoio_inferido": 3,
+      "alternativas_graficas": 1,
+      "poucas_alternativas": 1
+    }
+  },
+  "observacao": "Métricas de comparação estrutural na mesma entrada. Não representam precisão: precisão exige referência validada contra o PDF (ETAPA 8)."
+}

@@ -28,7 +28,7 @@ const CAMPOS_OBRIGATORIOS = [
   'gabarito',
   'anulada'
 ];
-const CAMPOS_OPCIONAIS = ['material_id'];
+const CAMPOS_OPCIONAIS = ['material_id', 'tag'];
 const LETRAS = ['A', 'B', 'C', 'D', 'E'];
 const ASSUNTO_GENERICOS = [
   'a definir',

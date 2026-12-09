@@ -1,0 +1,4852 @@
+{
+  "fonte": "/home/brenneralt/.gemini/antigravity/scratch/concurso-questoes/data/raw_pdfs/agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+  "info": {
+    "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+    "paginas": 9,
+    "linhas_lidas": 855,
+    "candidatos": 63,
+    "candidatos_descartados": 23,
+    "questoes": 40,
+    "secoes": [
+      {
+        "nome": "Conhecimentos Específicos",
+        "pagina": 7,
+        "bbox": [
+          335.07,
+          485.85,
+          541.97,
+          500.36
+        ]
+      },
+      {
+        "nome": "Conhecimentos Específicos",
+        "pagina": 7,
+        "bbox": [
+          335.07,
+          485.85,
+          541.97,
+          500.36
+        ]
+      }
+    ],
+    "eventos": [
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 3,
+        "texto": "4",
+        "detalhe": ""
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 3,
+        "texto": "(A) compara a luta contra a dengue a uma situação de",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 3,
+        "texto": "(B) coloca em situação de oposição o homem e a sociedade.",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 3,
+        "texto": "(C) suaviza a gravidade da questão a partir do humor.",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 3,
+        "texto": "(D) dá características humanas ao mosquito.",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 3,
+        "texto": "(E) propõe que forças bélicas sejam usadas na prevenção",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 3,
+        "texto": "3",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 3,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 3,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 3,
+        "texto": "ão importantes mecanismos para estabele- / cer a coesão dos textos, indicando a rel",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 3,
+        "texto": " relação de sentido com a oração imedia- / tamente anterior, expressando uma ideia ",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 3,
+        "texto": "3",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 3,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 3,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 4,
+        "texto": "5",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:pontuacao",
+        "pagina": 4,
+        "texto": "Texto III O MENINO DOENTE O menino dorme. Para que o menino Durma sossegado, Sentada ao seu lado A mãezinha canta: — “Do",
+        "detalhe": "pontuação repetida colada pela diagramação"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 4,
+        "texto": "10",
+        "detalhe": ""
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 4,
+        "texto": "(A) vida.",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 4,
+        "texto": "(B) corpo.",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 4,
+        "texto": "(C) jeito.",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 4,
+        "texto": "(D) história.",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 4,
+        "texto": "(E) postura.",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 4,
+        "texto": "4",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 4,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 4,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:pontuacao",
+        "pagina": 4,
+        "texto": "— “Dodói, vai-te embora! “Deixa o meu filhinho, “Dorme... dorme... meu...” Essa estrofe do poema é construída como um di",
+        "detalhe": "pontuação repetida colada pela diagramação"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 4,
+        "texto": "odem ser usadas com diferentes finalida- / des. No trecho “Dorme... dorme... meu...",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:pontuacao",
+        "pagina": 4,
+        "texto": "As reticências podem ser usadas com diferentes finalidades. No trecho “Dorme... dorme... meu...”, encontrado no Texto II",
+        "detalhe": "pontuação repetida colada pela diagramação"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 4,
+        "texto": "4",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 4,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 4,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 5,
+        "texto": "ições simples que compõem a tal proposi- / ção composta.",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 5,
+        "texto": "2",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 5,
+        "texto": "3",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 5,
+        "texto": "1",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 5,
+        "texto": "2",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 5,
+        "texto": "4",
+        "detalhe": ""
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 5,
+        "texto": "(A) Ana está de frente para Lúcio.",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 5,
+        "texto": "(B) Ana está de frente para Márcia.",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 5,
+        "texto": "(C) João está à direita de Ana.",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 5,
+        "texto": "(D) João está à esquerda de Lúcio.",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 5,
+        "texto": "(E) Lúcio está à esquerda de Ana.",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 5,
+        "texto": "5",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 5,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 5,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 5,
+        "texto": " há 6 lenços brancos, 8 azuis e 9 verme- / lhos. Lenços serão retirados, ao acaso, ",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 5,
+        "texto": "5",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 5,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 5,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 6,
+        "texto": "22",
+        "detalhe": ""
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 6,
+        "texto": "(A) Tribunal de Justiça",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 6,
+        "texto": "(B) Tribunal de Contas da União",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 6,
+        "texto": "(C) Tribunal Regional Eleitoral",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 6,
+        "texto": "(D) Tribunal Regional do Trabalho",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 6,
+        "texto": "(E) Conselho Nacional de Justiça",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 6,
+        "texto": "23",
+        "detalhe": ""
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 6,
+        "texto": "(A) lei ordinária e medida provisória.",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 6,
+        "texto": "(B) lei ordinária, lei delegada e decreto legislativo.",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 6,
+        "texto": "(C) lei complementar e emenda constitucional.",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 6,
+        "texto": "(D) medida provisória e decreto presidencial.",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 6,
+        "texto": "(E) decreto legislativo e decreto presidencial.",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 6,
+        "texto": "6",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 6,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 6,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 6,
+        "texto": "C. OESTE",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 6,
+        "texto": "6",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 6,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 6,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": "es, resíduos tóxicos, desinfetantes, me- / tais pesados e outros que envolvam risco",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(A) I.",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(B) III.",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(C) I e III.",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(D) I e IV.",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(E) I, II e III.",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "secao",
+        "pagina": 7,
+        "texto": "CONHECIMENTOS ESPECÍFICOS",
+        "detalhe": "Conhecimentos Específicos"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 7,
+        "texto": "31",
+        "detalhe": ""
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(A) conjunto de pessoas que compartilham propósitos,",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(B) local onde se encontram compradores e vendedores",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": "tudaram o conceito de Estado, e concluí- / ram, corretamente, que se refere a",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(C) instituição organizada política, social e juridicamente,",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(D) organização que é a autoridade governante de uma",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(E) órgãos, serviços e agentes públicos, associados às",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 7,
+        "texto": "7",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 7,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 7,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": "soas coletivas, que asseguram a satisfa- / ção das necessidades políticas.",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": "es, resíduos tóxicos, desinfetantes, me- / tais pesados e outros que envolvam risco",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "secao",
+        "pagina": 7,
+        "texto": "CONHECIMENTOS ESPECÍFICOS",
+        "detalhe": "Conhecimentos Específicos"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": "tudaram o conceito de Estado, e concluí- / ram, corretamente, que se refere a",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 7,
+        "texto": "7",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 7,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 7,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": "soas coletivas, que asseguram a satisfa- / ção das necessidades políticas.",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 8,
+        "texto": "38",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": "e de ferramentas. Relacione as ferramen- / tas apresentadas na coluna da esquerda c",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(A) I – Q, II – R",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(B) I – Q, III – R",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(C) I – R, II – Q",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(D) II – Q, III – R",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(E) II – R, III – Q",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 8,
+        "texto": "39",
+        "detalhe": ""
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(A) Um programa semelhante aos programas demo com a",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": "que as demais colunas não possuem fórmu- / las, a fórmula digitada na primeira colu",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(B) Um programa de computador disponibilizado gratuita-",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(C) Qualquer material promocional que é uma fração de",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(D) Qualquer programa de computador que pode ser",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(E) Qualquer programa de computador cuja utilização não",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 8,
+        "texto": "40",
+        "detalhe": ""
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(A) anexo.",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(B) hotmail.",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(C) mime.",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(D) spam.",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(E) vírus.",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 8,
+        "texto": "8",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 8,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 8,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": "paçamento entre linhas de um texto sele- / cionado em uma página específica, um usu",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": "e de ferramentas. Relacione as ferramen- / tas apresentadas na coluna da esquerda c",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 8,
+        "texto": "8",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 8,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 8,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      }
+    ],
+    "metodos_por_pagina": {
+      "1": "nativo",
+      "2": "nativo",
+      "3": "nativo",
+      "4": "nativo",
+      "5": "nativo",
+      "6": "nativo",
+      "7": "nativo",
+      "8": "nativo",
+      "9": "nativo"
+    },
+    "qualidade_por_pagina": {
+      "1": {
+        "score": 0.97,
+        "chars": 4288,
+        "alfa": 0.771,
+        "media_palavra": 5.91,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "2": {
+        "score": 1.0,
+        "chars": 773,
+        "alfa": 0.833,
+        "media_palavra": 6.05,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "3": {
+        "score": 0.917,
+        "chars": 4098,
+        "alfa": 0.755,
+        "media_palavra": 5.43,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 2,
+        "motivo": null
+      },
+      "4": {
+        "score": 0.896,
+        "chars": 2454,
+        "alfa": 0.735,
+        "media_palavra": 5.35,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 2,
+        "motivo": null
+      },
+      "5": {
+        "score": 0.878,
+        "chars": 2802,
+        "alfa": 0.743,
+        "media_palavra": 5.07,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "6": {
+        "score": 0.97,
+        "chars": 3300,
+        "alfa": 0.775,
+        "media_palavra": 5.87,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "7": {
+        "score": 0.99,
+        "chars": 3724,
+        "alfa": 0.787,
+        "media_palavra": 6.73,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "8": {
+        "score": 0.973,
+        "chars": 3080,
+        "alfa": 0.766,
+        "media_palavra": 6.08,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 2,
+        "motivo": null
+      },
+      "9": {
+        "score": 0.999,
+        "chars": 4319,
+        "alfa": 0.798,
+        "media_palavra": 6.45,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      }
+    },
+    "tempo_s": 0.101,
+    "resumo": {
+      "total": 40,
+      "por_status": {
+        "APROVADA": 29,
+        "REVISAR": 10,
+        "INCOMPLETA": 1
+      },
+      "por_codigo": {
+        "elemento_visual": 7,
+        "elemento_visual_preservado": 7,
+        "alternativa_sem_texto": 5,
+        "apoio_inferido": 3,
+        "alternativas_graficas": 1,
+        "poucas_alternativas": 1
+      }
+    }
+  },
+  "questoes": [
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q01",
+      "numero": 1,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 3,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A ideia central do Texto I baseia-se na visão de que é preciso combater a má nutrição no mundo. Qual dos trechos da matéria transcritos a seguir apresenta o argumento de consistência compatível com essa tese?",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            535.19,
+            284.77,
+            578.45
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "“Aproximadamente 170 milhões de crianças em todo o mundo têm peso abaixo do normal, enquanto cerca de 300 milhões de adultos são obesos,” (A. 1-4)",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            577.97,
+            284.69,
+            589.13
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "...“é necessário lutar com urgência contra a má nutri- ção no mundo, tanto causada pelo excesso quanto pela falta –” (A. 14-16)",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            610.07,
+            284.71,
+            621.23
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "“calcula-se que há no mundo cerca de 1 bilhão de pessoas com excesso de peso, das quais 300 milhões são obesas.” (A. 20-23)",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            642.41,
+            284.71,
+            653.57
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "“Todos eles estão mais expostos que os demais a sofrer cardiopatias, acidentes cardiovasculares, cânceres e diabetes, entre outras doenças ligadas ao excesso de peso.” (A. 24-27)",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            674.51,
+            284.78,
+            685.67
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "“A OMS adverte que esse problema duplo não é sim- plesmente de países ricos ou pobres, mas está ligado ao grau de desenvolvimento de cada nação.” (A. 28-30) GABARITO 1 - PROVA AZUL IQUE. Jornal do Brasil, 25 mar. 2008. Essa charge guerra. da doença. AGENTE ADMINISTRATIVO",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            717.29,
+            284.72,
+            728.45
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 3,
+          "bbox": [
+            0.0,
+            579.5,
+            262.5,
+            842.0
+          ],
+          "imagem_id": "p3-img1"
+        },
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 3,
+          "bbox": [
+            354.15,
+            471.4,
+            508.47,
+            626.2
+          ],
+          "imagem_id": "p3-img2"
+        }
+      ],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [
+        "elemento_visual_preservado"
+      ],
+      "bbox": [
+        28.17,
+        523.6,
+        566.79,
+        834.42
+      ],
+      "qualidade_pagina": 0.917
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q02",
+      "numero": 2,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 3,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Conjunções são importantes mecanismos para estabelecer a coesão dos textos, indicando a relação de sentido entre duas orações, por exemplo. No último período do Texto I, a conjunção “mas” (A. 29) estabelece uma relação de sentido com a oração imediatamente anterior, expressando uma ideia de",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            102.77,
+            566.79,
+            176.93
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "adição.",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            178.37,
+            359.67,
+            189.53
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "causa.",
+          "pagina": 3,
+          "bbox": [
+            452.01,
+            178.37,
+            498.6,
+            189.53
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "finalidade.",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            190.97,
+            373.07,
+            202.13
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "proporção.",
+          "pagina": 3,
+          "bbox": [
+            452.09,
+            190.97,
+            517.08,
+            202.13
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "consequência.",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            203.57,
+            392.15,
+            214.73
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        310.23,
+        89.02,
+        566.79,
+        214.73
+      ],
+      "qualidade_pagina": 0.917
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q03",
+      "numero": 3,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 3,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "No Texto I, em “e controlar a epidemia crescente das doenças crônicas,” (A. 13-14), o termo destacado está ligado sintaticamente ao substantivo “epidemia”. O termo que desempenha função sintática idêntica ao destacado acima está no trecho:",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            241.37,
+            566.79,
+            302.93
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "“enquanto cerca de 300 milhões de adultos são obesos,” (A. 3-4)",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            304.37,
+            566.76,
+            315.53
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "“...que ajude as autoridades nacionais a enfrentar os problemas.” (A. 10-11)",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            329.57,
+            566.79,
+            340.73
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "“– Para alcançar as Metas do Milênio estabelecidas pela ONU,” (A. 12-13)",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            354.77,
+            566.75,
+            365.93
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "“Todos eles estão mais expostos...” (A. 24)",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            379.97,
+            516.27,
+            391.13
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "“entre outras doenças ligadas ao excesso de peso.” (A. 26-27)",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            392.57,
+            566.79,
+            403.73
+          ]
+        }
+      ],
+      "textos_apoio": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Texto II A charge a seguir trata da situação crítica a que está submetido o país em relação à dengue. O Globo,14 mar. 2006.",
+          "pagina": 3,
+          "bbox": [
+            202.41,
+            430.37,
+            566.77,
+            513.83
+          ]
+        }
+      ],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [
+        "apoio_inferido"
+      ],
+      "bbox": [
+        202.41,
+        227.87,
+        566.79,
+        513.83
+      ],
+      "qualidade_pagina": 0.917
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q04",
+      "numero": 4,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 3,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Essa charge",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            657.77,
+            366.14,
+            668.93
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "compara a luta contra a dengue a uma situação de guerra.",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            669.77,
+            566.76,
+            680.93
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "coloca em situação de oposição o homem e a sociedade.",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            693.77,
+            566.78,
+            704.93
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "suaviza a gravidade da questão a partir do humor.",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            705.77,
+            550.22,
+            716.93
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "dá características humanas ao mosquito.",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            717.77,
+            510.36,
+            728.93
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "propõe que forças bélicas sejam usadas na prevenção da doença. AGENTE ADMINISTRATIVO",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            729.77,
+            566.77,
+            740.93
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        229.62,
+        644.51,
+        566.78,
+        834.42
+      ],
+      "qualidade_pagina": 0.917
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q05",
+      "numero": 5,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 4,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Uma charge tem como objetivo, por meio de seu tom caricatural, provocar, no leitor, uma dada reação acerca de um fato específico. De acordo com a situação em que foi produzida, a charge de Ique, aqui apresentada, visa a provocar, no leitor, uma reação de",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            102.65,
+            284.77,
+            167.39
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "consternação.",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            169.67,
+            108.33,
+            180.83
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "revolta.",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            183.05,
+            77.88,
+            194.21
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "alerta.",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            196.43,
+            72.9,
+            207.59
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "complacência.",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            209.87,
+            109.42,
+            221.03
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "belicosidade.",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            223.25,
+            103.78,
+            234.41
+          ]
+        }
+      ],
+      "textos_apoio": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Texto III O MENINO DOENTE O menino dorme. Para que o menino Durma sossegado, Sentada ao seu lado A mãezinha canta: — “Dodói, vai-te embora! “Deixa o meu filhinho, “Dorme. dorme. meu.” Morta de fadiga,",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            250.07,
+            228.39,
+            448.79
+          ]
+        }
+      ],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [
+        "apoio_inferido"
+      ],
+      "bbox": [
+        28.21,
+        88.43,
+        284.77,
+        448.79
+      ],
+      "qualidade_pagina": 0.896
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q06",
+      "numero": 6,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 4,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Em dois versos do poema há a ocorrência do sufixo –inho. Nos dois casos, esse elemento assume um valor de",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            657.71,
+            284.72,
+            682.25
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "intensidade.",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            684.47,
+            99.29,
+            695.63
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "tamanho.",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            697.91,
+            86.87,
+            709.07
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "ironia.",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            711.29,
+            72.48,
+            722.45
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "afeto.",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            724.67,
+            70.21,
+            735.83
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "desrespeito. AGENTE ADMINISTRATIVO Disponível em: http:// www.ccsp.com.br. A palavra “embalagem”, presente no slogan da campanha, é altamente expressiva e substitui a palavra GABARITO 1 - PROVA AZUL",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            738.11,
+            99.89,
+            749.27
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 4,
+          "bbox": [
+            0.0,
+            579.5,
+            262.5,
+            842.0
+          ],
+          "imagem_id": "p4-img1"
+        }
+      ],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [
+        "elemento_visual_preservado"
+      ],
+      "bbox": [
+        28.21,
+        643.36,
+        566.84,
+        834.42
+      ],
+      "qualidade_pagina": 0.896
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q07",
+      "numero": 7,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 4,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "— “Dodói, vai-te embora! “Deixa o meu filhinho, “Dorme. dorme. meu.” Essa estrofe do poema é construída como um diálogo imaginário, com o uso da segunda pessoa do singular - tu. Empregando-se a terceira pessoa (você), como devem ficar os verbos adotados na estrofe?",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            101.69,
+            566.81,
+            185.69
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "vás / deixes / durmas",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            185.99,
+            421.97,
+            197.15
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "vais / deixas / dormes",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            197.51,
+            424.19,
+            208.67
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "vá / deixe / durma",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            209.03,
+            406.86,
+            220.19
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "ide / deixai / dormi",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            220.49,
+            408.42,
+            231.65
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "vão / deixem / durmam",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            232.01,
+            429.12,
+            243.17
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        310.27,
+        89.02,
+        566.81,
+        243.17
+      ],
+      "qualidade_pagina": 0.896
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q08",
+      "numero": 8,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 4,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "As reticências podem ser usadas com diferentes finalidades. No trecho “Dorme. dorme. meu.”, encontrado no Texto III, as reticências foram usadas para",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            266.51,
+            566.83,
+            300.65
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "marcar um aumento de emoção.",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            301.01,
+            472.32,
+            312.17
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "apontar maior tensão nos fatos apresentados.",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            312.53,
+            531.82,
+            323.69
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "indicar traços que são suprimidos do texto.",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            323.99,
+            518.03,
+            335.15
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "deixar uma fala em aberto.",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            335.51,
+            446.47,
+            346.67
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "assinalar a interrupção do pensamento.",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            347.03,
+            503.71,
+            358.19
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        310.27,
+        254.08,
+        566.83,
+        358.19
+      ],
+      "qualidade_pagina": 0.896
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q09",
+      "numero": 9,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 4,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A palavra “debruça” (v. 15), presente no Texto III, pode ser substituída, sem alteração de sentido, por",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            381.53,
+            566.84,
+            404.15
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "recolhe.",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            404.51,
+            362.94,
+            415.67
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "inclina.",
+          "pagina": 4,
+          "bbox": [
+            451.92,
+            404.51,
+            500.2,
+            415.67
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "derrama.",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            415.97,
+            367.48,
+            427.13
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "descobre.",
+          "pagina": 4,
+          "bbox": [
+            452.02,
+            415.97,
+            513.22,
+            427.13
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "ajoelha.",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            427.49,
+            362.39,
+            438.65
+          ]
+        }
+      ],
+      "textos_apoio": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Texto IV O anúncio publicitário a seguir é uma campanha de um adoçante, que tem como seu slogan a frase “Mude sua embalagem”. Aguilar, 1983. Disponível em: http:// www.ccsp.com.br.",
+          "pagina": 4,
+          "bbox": [
+            235.87,
+            450.47,
+            566.84,
+            677.51
+          ]
+        }
+      ],
+      "formulas": [],
+      "imagens": [
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 4,
+          "bbox": [
+            320.17,
+            512.56,
+            556.27,
+            668.08
+          ],
+          "imagem_id": "p4-img2"
+        }
+      ],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [
+        "apoio_inferido",
+        "elemento_visual_preservado"
+      ],
+      "bbox": [
+        235.87,
+        369.11,
+        566.84,
+        677.51
+      ],
+      "qualidade_pagina": 0.896
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q10",
+      "numero": 10,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 4,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A palavra “embalagem”, presente no slogan da campanha, é altamente expressiva e substitui a palavra",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            694.55,
+            566.82,
+            717.71
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "vida.",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            718.55,
+            348.44,
+            729.71
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "corpo.",
+          "pagina": 4,
+          "bbox": [
+            452.06,
+            718.55,
+            496.97,
+            729.71
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "jeito.",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            730.55,
+            348.4,
+            741.71
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "história.",
+          "pagina": 4,
+          "bbox": [
+            452.02,
+            730.55,
+            504.13,
+            741.71
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "postura. GABARITO 1 - PROVA AZUL",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            742.55,
+            363.53,
+            753.71
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        229.62,
+        681.22,
+        566.82,
+        834.42
+      ],
+      "qualidade_pagina": 0.896
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q11",
+      "numero": 11,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 5,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Denomina-se contradição a proposição composta que é SEMPRE FALSA, independendo do valor lógico de cada uma das proposições simples que compõem a tal proposição composta. Sejam p e q duas proposições simples e vamente, suas negações. Assinale a alternativa que apresenta uma contradição.",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            132.83,
+            284.77,
+            230.99
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            234.29,
+            41.49,
+            245.45
+          ],
+          "alertas": [
+            "alternativa_sem_texto"
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            248.81,
+            41.49,
+            259.97
+          ],
+          "alertas": [
+            "alternativa_sem_texto"
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            263.33,
+            42.09,
+            274.49
+          ],
+          "alertas": [
+            "alternativa_sem_texto"
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            277.79,
+            42.09,
+            288.95
+          ],
+          "alertas": [
+            "alternativa_sem_texto"
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            292.31,
+            41.49,
+            303.47
+          ],
+          "alertas": [
+            "alternativa_sem_texto"
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        28.17,
+        117.83,
+        284.77,
+        303.47
+      ],
+      "qualidade_pagina": 0.878
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q12",
+      "numero": 12,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 5,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Em uma urna, há 3 bolas pretas e 2 bolas brancas. As bolas pretas estão numeradas de 1 a 3. Entre as bolas brancas, uma tem o número 2 e a outra, o número 4, como ilustrado na figura abaixo. É correto afirmar que, retirando-se da urna uma única bola,",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            333.41,
+            284.72,
+            480.53
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a quantidade de bolas pretas ficará igual à de bolas brancas.",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            482.99,
+            284.71,
+            494.15
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "se essa bola for branca, a quantidade de bolas pretas ficará igual à de bolas brancas.",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            510.17,
+            284.71,
+            521.33
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "se essa bola for preta, a quantidade de bolas com número par ficará igual à de bolas com número ímpar.",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            537.41,
+            284.71,
+            548.57
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "se essa bola tiver um número ímpar, a quantidade de bolas pretas ficará igual à de bolas brancas.",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            564.59,
+            284.77,
+            575.75
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "se essa bola tiver um número par, a quantidade de bolas pretas ficará igual à de bolas brancas.",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            591.77,
+            284.7,
+            602.93
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        28.17,
+        318.89,
+        284.77,
+        616.55
+      ],
+      "qualidade_pagina": 0.878
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q13",
+      "numero": 13,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 5,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Marcelo é avô paterno de Marcílio. Marcílio é filho de Marcos. Marcos é avô paterno de Mário. Com respeito a essas informações, é possível garantir que",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            646.19,
+            284.73,
+            684.53
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Marcos é neto de Marcelo.",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            686.99,
+            164.06,
+            698.15
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "Marcos é filho de Marcelo.",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            700.61,
+            162.86,
+            711.77
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "Marcílio é irmão de Mário.",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            714.17,
+            161.08,
+            725.33
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "Mário é filho de Marcílio.",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            727.79,
+            154.28,
+            738.95
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "Mário não é filho de Marcílio. GABARITO 1 - PROVA AZUL Ana, Lúcio, Márcia e João estão sentados ao redor de uma mesa circular, como ilustrado. Sabe-se que João está de frente para Márcia que, por sua vez, está à esquerda de Lúcio. É correto afirmar que AGENTE ADMINISTRATIVO",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            742.01,
+            173.85,
+            753.17
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 5,
+          "bbox": [
+            0.0,
+            579.5,
+            262.5,
+            842.0
+          ],
+          "imagem_id": "p5-img1"
+        }
+      ],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [
+        "elemento_visual_preservado"
+      ],
+      "bbox": [
+        28.17,
+        631.66,
+        566.77,
+        834.42
+      ],
+      "qualidade_pagina": 0.878
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q14",
+      "numero": 14,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 5,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A figura ilustra a planificação de um dado comum de 6 faces. e , respecti- Montando-se o dado, o número da face oposta à face que contém o 1 é",
+          "pagina": 5,
+          "bbox": [
+            219.27,
+            102.29,
+            566.76,
+            235.85
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "6",
+          "pagina": 5,
+          "bbox": [
+            310.23,
+            238.31,
+            331.97,
+            249.47
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "5",
+          "pagina": 5,
+          "bbox": [
+            366.65,
+            238.31,
+            388.39,
+            249.47
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "4",
+          "pagina": 5,
+          "bbox": [
+            423.67,
+            238.31,
+            445.96,
+            249.47
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "3",
+          "pagina": 5,
+          "bbox": [
+            480.34,
+            238.31,
+            502.63,
+            249.47
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "2",
+          "pagina": 5,
+          "bbox": [
+            536.95,
+            238.31,
+            558.7,
+            249.47
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        219.27,
+        89.27,
+        566.76,
+        249.47
+      ],
+      "qualidade_pagina": 0.878
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q15",
+      "numero": 15,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 5,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Se Marcos levanta cedo, então Júlia não perde a hora. É possível sempre garantir que",
+          "pagina": 5,
+          "bbox": [
+            310.23,
+            279.11,
+            566.75,
+            303.89
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "se Marcos não levanta cedo, então Júlia perde a hora.",
+          "pagina": 5,
+          "bbox": [
+            310.23,
+            306.29,
+            566.74,
+            317.45
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "se Marcos não levanta cedo, então Júlia não perde a hora.",
+          "pagina": 5,
+          "bbox": [
+            310.23,
+            319.91,
+            566.78,
+            331.07
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "se Júlia perde a hora, então Marcos levantou cedo.",
+          "pagina": 5,
+          "bbox": [
+            310.23,
+            347.09,
+            555.51,
+            358.25
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "se Júlia perde a hora, então Marcos não levantou cedo.",
+          "pagina": 5,
+          "bbox": [
+            310.23,
+            360.71,
+            566.78,
+            371.87
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "se Júlia não perde a hora, então Marcos levantou cedo.",
+          "pagina": 5,
+          "bbox": [
+            310.23,
+            374.33,
+            566.84,
+            385.49
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        310.23,
+        264.58,
+        566.84,
+        385.49
+      ],
+      "qualidade_pagina": 0.878
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q16",
+      "numero": 16,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 5,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Em uma gaveta, há 6 lenços brancos, 8 azuis e 9 vermelhos. Lenços serão retirados, ao acaso, de dentro dessa gaveta. Quantos lenços, no mínimo, devem ser retirados para que se possa garantir que, dentre os lenços retirados haja um de cada cor?",
+          "pagina": 5,
+          "bbox": [
+            310.23,
+            415.07,
+            566.79,
+            480.65
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "11",
+          "pagina": 5,
+          "bbox": [
+            310.23,
+            483.11,
+            337.7,
+            494.27
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "15",
+          "pagina": 5,
+          "bbox": [
+            366.94,
+            483.11,
+            394.26,
+            494.27
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "16",
+          "pagina": 5,
+          "bbox": [
+            423.66,
+            483.11,
+            451.53,
+            494.27
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "17",
+          "pagina": 5,
+          "bbox": [
+            480.33,
+            483.11,
+            508.2,
+            494.27
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "18",
+          "pagina": 5,
+          "bbox": [
+            537.0,
+            483.11,
+            564.32,
+            494.27
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        310.23,
+        400.61,
+        566.79,
+        494.27
+      ],
+      "qualidade_pagina": 0.878
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q17",
+      "numero": 17,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 5,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Ana, Lúcio, Márcia e João estão sentados ao redor de uma mesa circular, como ilustrado. Sabe-se que João está de frente para Márcia que, por sua vez, está à esquerda de Lúcio. É correto afirmar que",
+          "pagina": 5,
+          "bbox": [
+            310.23,
+            632.69,
+            566.77,
+            684.65
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Ana está de frente para Lúcio.",
+          "pagina": 5,
+          "bbox": [
+            310.23,
+            687.11,
+            461.47,
+            698.27
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "Ana está de frente para Márcia.",
+          "pagina": 5,
+          "bbox": [
+            310.23,
+            700.67,
+            467.59,
+            711.83
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "João está à direita de Ana.",
+          "pagina": 5,
+          "bbox": [
+            310.23,
+            714.29,
+            445.82,
+            725.45
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "João está à esquerda de Lúcio.",
+          "pagina": 5,
+          "bbox": [
+            310.23,
+            727.91,
+            467.48,
+            739.07
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "Lúcio está à esquerda de Ana. AGENTE ADMINISTRATIVO",
+          "pagina": 5,
+          "bbox": [
+            310.23,
+            741.47,
+            462.84,
+            752.63
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        229.62,
+        509.38,
+        566.77,
+        834.42
+      ],
+      "qualidade_pagina": 0.878
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q18",
+      "numero": 18,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 6,
+      "status": "INCOMPLETA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "“O governo federal lançou, no dia 25 de março, o programa “Minha Casa, Minha Vida”, que pretende construir um milhão de moradias nos próximos anos, no país, para reduzir o déficit habitacional das famílias que têm renda até dez salários mínimos. Veja abaixo a distribuição preliminar das moradias por estados e regiões. SUL 12% SUDESTE 37% NORDESTE 34% Disponível em: http://g1.globo.com/Noticias/Economia_Negocios/",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            103.01,
+            284.75,
+            414.41
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        28.21,
+        89.02,
+        284.75,
+        414.41
+      ],
+      "qualidade_pagina": 0.97
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q19",
+      "numero": 19,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 6,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "O Sistema Único de Saúde, conforme dispõe a Lei no 8.080/90, é constituído pelo “conjunto de ações e serviços de saúde, prestados por órgãos e instituições públicas federais, estaduais e municipais, da Administração direta e indireta e das fundações mantidas pelo Poder Público” (Art. 4o). De acordo com esta lei, as instituições privadas da área de saúde podem participar do SUS?",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            558.11,
+            284.77,
+            647.87
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Sim, em plena condição de igualdade.",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            649.79,
+            215.33,
+            660.95
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "Sim, mas apenas aquelas que forem filantrópicas.",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            662.87,
+            263.5,
+            674.03
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "Sim, mas apenas aquelas que não tiverem fins lucra- tivos.",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            676.01,
+            284.68,
+            687.17
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "Sim, mas o poder público dará prioridade às entidades filantrópicas e às sem fins lucrativos.",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            702.17,
+            284.67,
+            713.33
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "Não, os hospitais privados não podem participar do SUS. AGENTE ADMINISTRATIVO Dentre os órgãos abaixo, assinale aquele que NÃO integra o Poder Judiciário. Segundo a Constituição Federal de 1988, são atos normativos de mesma hierarquia: GABARITO 1 - PROVA AZUL",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            728.39,
+            284.72,
+            739.55
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 6,
+          "bbox": [
+            0.0,
+            579.5,
+            262.5,
+            842.0
+          ],
+          "imagem_id": "p6-img1"
+        }
+      ],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [
+        "elemento_visual_preservado"
+      ],
+      "bbox": [
+        28.21,
+        544.07,
+        566.82,
+        834.42
+      ],
+      "qualidade_pagina": 0.97
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q20",
+      "numero": 20,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 6,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Considere a afirmativa a seguir. “O Sistema Único de Saúde será financiado apenas com recursos do orçamento da seguridade social, da União, dos Estados, do Distrito Federal e dos Municípios.” Esta afirmativa é INCORRETA porque o financiamento do Sistema Único de Saúde",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            102.23,
+            566.8,
+            195.95
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "pode incluir outras fontes além destas citadas.",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            196.61,
+            533.33,
+            207.77
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "decorre apenas de recursos da União.",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            208.43,
+            498.22,
+            219.59
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "decorre apenas de recursos do orçamento da seguridade social.",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            220.19,
+            566.73,
+            231.35
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "decorre apenas de recursos do orçamento da 7% seguridade social e da União.",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            243.83,
+            566.73,
+            254.99
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "decorre dos recursos da União, dos Estados e dos Municípios, mas não do orçamento da seguridade social. NORTE 10%",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            267.41,
+            566.74,
+            278.57
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        210.19,
+        89.02,
+        566.8,
+        302.9
+      ],
+      "qualidade_pagina": 0.97
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q21",
+      "numero": 21,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 6,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A partir do que dispõe a Lei no 8.080/90, no capítulo dedicado ao Subsistema de Atenção à Saúde Indígena, as populações indígenas I – terão acesso garantido ao SUS em âmbito local, regional e de centros especializados, de acordo com suas necessidades; II – poderão participar dos organismos colegiados de formulação, acompanhamento e avaliação das (Adaptado) políticas de saúde; III – atuarão no custeio e execução das ações e serviços de saúde. Está(ão) correta(s) APENAS a(s) afirmação(ões)",
+          "pagina": 6,
+          "bbox": [
+            245.29,
+            314.63,
+            566.82,
+            479.15
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "I.",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            479.81,
+            332.77,
+            490.97
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "II.",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            491.57,
+            335.48,
+            502.73
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "I e II.",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            503.39,
+            349.33,
+            514.55
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "I e III.",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            515.21,
+            352.1,
+            526.37
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "II e III.",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            526.97,
+            354.86,
+            538.13
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        245.29,
+        301.9,
+        566.82,
+        538.13
+      ],
+      "qualidade_pagina": 0.97
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q22",
+      "numero": 22,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 6,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Dentre os órgãos abaixo, assinale aquele que NÃO integra o Poder Judiciário.",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            562.67,
+            566.77,
+            585.77
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Tribunal de Justiça",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            586.49,
+            411.12,
+            597.65
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "Tribunal de Contas da União",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            598.37,
+            454.51,
+            609.53
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "Tribunal Regional Eleitoral",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            610.31,
+            444.46,
+            621.47
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "Tribunal Regional do Trabalho",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            622.19,
+            461.33,
+            633.35
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "Conselho Nacional de Justiça",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            634.07,
+            459.58,
+            645.23
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        310.27,
+        549.88,
+        566.77,
+        645.23
+      ],
+      "qualidade_pagina": 0.97
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q23",
+      "numero": 23,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 6,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Segundo a Constituição Federal de 1988, são atos normativos de mesma hierarquia:",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            669.77,
+            566.82,
+            692.87
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "lei ordinária e medida provisória.",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            693.59,
+            472.19,
+            704.75
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "lei ordinária, lei delegada e decreto legislativo.",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            705.47,
+            532.84,
+            716.63
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "lei complementar e emenda constitucional.",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            717.41,
+            517.31,
+            728.57
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "medida provisória e decreto presidencial.",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            729.29,
+            510.26,
+            740.45
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "decreto legislativo e decreto presidencial. GABARITO 1 - PROVA AZUL",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            741.17,
+            511.29,
+            752.33
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        229.62,
+        656.98,
+        566.82,
+        834.42
+      ],
+      "qualidade_pagina": 0.97
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q24",
+      "numero": 24,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 7,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A modalidade licitatória que se instaura entre interessados devidamente cadastrados ou que atendam a todas as condições exigidas para cadastramento até o terceiro dia anterior à data de recebimento das propostas, observada a necessária qualificação, é",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            102.53,
+            284.74,
+            162.89
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "concorrência.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            164.03,
+            105.6,
+            175.19
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "tomada de preços.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            176.33,
+            128.43,
+            187.49
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "carta-convite.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            188.63,
+            105.26,
+            199.79
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "consulta.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            200.93,
+            85.24,
+            212.09
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "pregão.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            213.23,
+            79.27,
+            224.39
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        28.17,
+        89.02,
+        284.74,
+        224.39
+      ],
+      "qualidade_pagina": 0.99
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q25",
+      "numero": 25,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 7,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "São formas de provimento dos cargos públicos previstas no Estatuto dos Servidores Públicos Federais (Lei Federal no 8.112/90) as apresentadas a seguir, EXCETO",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            250.13,
+            284.71,
+            285.89
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "nomeação.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            287.03,
+            94.93,
+            298.19
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "aproveitamento.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            299.33,
+            116.95,
+            310.49
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "ascensão.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            311.63,
+            91.09,
+            322.79
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "reintegração.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            323.93,
+            103.82,
+            335.09
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "promoção. I - Prevenir e controlar doenças e outros agravos à saúde. II - Estabelecer normas e padrões sobre limites de contaminantes, resíduos tóxicos, desinfetantes, metais pesados e outros que envolvam risco à saúde. III - Fomentar soluções de saneamento para prevenção e controle de doenças. IV - Interditar, como medida de vigilância sanitária, os locais de fabricação, controle, importação, armazenamento, distribuição e venda de produtos, prestação de serviços relativos à saúde, em caso de",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            336.23,
+            92.7,
+            347.39
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        28.17,
+        236.93,
+        566.8,
+        359.51
+      ],
+      "qualidade_pagina": 0.99
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q26",
+      "numero": 26,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 7,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Segundo o Regime Jurídico dos Servidores Públicos Federais, são penalidades disciplinares:",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            373.13,
+            284.69,
+            396.59
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "destituição de cargo em comissão, colocação em disponibilidade e multa.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            397.73,
+            284.69,
+            408.89
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "demissão, exoneração e cassação de aposentadoria.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            422.33,
+            283.09,
+            433.49
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "advertência, suspensão e demissão.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            434.63,
+            208.28,
+            445.79
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "advertência, suspensão e colocação em disponibilidade.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            446.93,
+            284.76,
+            458.09
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "advertência, multa e exoneração de função comissionada. violação à legislação pertinente ou de risco iminente à saúde. Dos itens acima, compete(m) à FUNASA APENAS",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            459.23,
+            284.7,
+            470.39
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "Conhecimentos Específicos",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        28.17,
+        359.93,
+        566.77,
+        500.36
+      ],
+      "qualidade_pagina": 0.99
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q27",
+      "numero": 27,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 7,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "São princípios que regem o processo administrativo em âmbito federal:",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            508.43,
+            284.68,
+            531.89
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ampla defesa, publicidade e irrecorribilidade das decisões.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            533.03,
+            284.69,
+            544.19
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "publicidade, vedação ao retrocesso e oralidade.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            557.63,
+            258.46,
+            568.79
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "razoabilidade, oralidade e concentração dos atos processuais.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            569.93,
+            284.76,
+            581.09
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "motivação, segurança jurídica e publicidade.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            594.53,
+            243.28,
+            605.69
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "segurança jurídica, irrecorribilidade das decisões e ampla defesa. Em um curso sobre Estado, sociedade e mercado, os participantes estudaram o conceito de Estado, e concluíram, corretamente, que se refere a gostos, preocupações e costumes e que interagem entre si, constituindo uma comunidade. e que, por meio, de um processo de negociação, determinam o preço e a quantidade do bem a ser transacionado ou trocado entre ambos.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            606.83,
+            284.69,
+            617.99
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "Conhecimentos Específicos",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        28.17,
+        495.23,
+        566.77,
+        642.53
+      ],
+      "qualidade_pagina": 0.99
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q28",
+      "numero": 28,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 7,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "De acordo com o seu Estatuto (Decreto Federal n o 4.727/2003), a Fundação Nacional de Saúde – FUNASA – é vinculada ao(à)",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            656.03,
+            284.72,
+            691.79
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Congresso Nacional.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            692.93,
+            138.49,
+            704.09
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "Ministério da Saúde.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            705.23,
+            136.59,
+            716.39
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "Ministério do Desenvolvimento.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            717.53,
+            184.53,
+            728.69
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "Presidência da República.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            729.83,
+            161.84,
+            740.99
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "Agência Nacional de Vigilância Sanitária - ANVISA. GABARITO 1 - PROVA AZUL ocupando um território definido, e dirigida por um governo que possui soberania reconhecida, em que a lei máxima é uma Constituição escrita. unidade política. demais pessoas coletivas, que asseguram a satisfação das necessidades políticas. AGENTE ADMINISTRATIVO",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            742.13,
+            272.72,
+            753.29
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 7,
+          "bbox": [
+            0.0,
+            579.5,
+            262.5,
+            842.0
+          ],
+          "imagem_id": "p7-img1"
+        }
+      ],
+      "tabelas": [],
+      "listas": [],
+      "secao": "Conhecimentos Específicos",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [
+        "elemento_visual_preservado"
+      ],
+      "bbox": [
+        28.17,
+        642.83,
+        566.78,
+        834.42
+      ],
+      "qualidade_pagina": 0.99
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q29",
+      "numero": 29,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 7,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "De acordo com o seu Regimento Interno (Portaria no 1.776/2003), a representação judicial e extrajudicial da FUNASA compete ao(à)",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            102.35,
+            566.77,
+            137.51
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Ministro de Estado de Saúde.",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            138.35,
+            458.65,
+            149.51
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "Controlador-Geral da União.",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            150.35,
+            453.37,
+            161.51
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "Auditor-Geral da União.",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            162.35,
+            432.62,
+            173.51
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "Procuradoria-Geral da República.",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            174.35,
+            476.85,
+            185.51
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "Procuradoria Federal.",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            186.35,
+            424.34,
+            197.51
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "Conhecimentos Específicos",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        310.23,
+        89.02,
+        566.77,
+        197.51
+      ],
+      "qualidade_pagina": 0.99
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q30",
+      "numero": 30,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 7,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Analise as competências a seguir. I - Prevenir e controlar doenças e outros agravos à saúde. II - Estabelecer normas e padrões sobre limites de contaminantes, resíduos tóxicos, desinfetantes, metais pesados e outros que envolvam risco à saúde. III - Fomentar soluções de saneamento para prevenção e controle de doenças. IV - Interditar, como medida de vigilância sanitária, os locais de fabricação, controle, importação, armazenamento, distribuição e venda de produtos, prestação de serviços relativos à saúde, em caso de violação à legislação pertinente ou de risco iminente à saúde. Dos itens acima, compete(m) à FUNASA APENAS",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            222.35,
+            566.8,
+            401.51
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "I.",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            402.35,
+            332.79,
+            413.51
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "III.",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            414.35,
+            338.26,
+            425.51
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "I e III.",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            426.35,
+            352.12,
+            437.51
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "I e IV.",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            438.35,
+            352.31,
+            449.51
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "I, II e III.",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            450.35,
+            363.1,
+            461.51
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "Conhecimentos Específicos",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        310.23,
+        209.45,
+        566.8,
+        500.36
+      ],
+      "qualidade_pagina": 0.99
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q31",
+      "numero": 31,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 7,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Em um curso sobre Estado, sociedade e mercado, os participantes estudaram o conceito de Estado, e concluíram, corretamente, que se refere a",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            523.37,
+            566.77,
+            558.53
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "conjunto de pessoas que compartilham propósitos, gostos, preocupações e costumes e que interagem entre si, constituindo uma comunidade.",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            559.37,
+            566.74,
+            570.53
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "local onde se encontram compradores e vendedores e que, por meio, de um processo de negociação, determinam o preço e a quantidade do bem a ser transacionado ou trocado entre ambos.",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            595.37,
+            566.76,
+            606.53
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "instituição organizada política, social e juridicamente, ocupando um território definido, e dirigida por um governo que possui soberania reconhecida, em que a lei máxima é uma Constituição escrita.",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            643.37,
+            566.76,
+            654.53
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "organização que é a autoridade governante de uma unidade política.",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            691.37,
+            566.75,
+            702.53
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "órgãos, serviços e agentes públicos, associados às demais pessoas coletivas, que asseguram a satisfação das necessidades políticas. AGENTE ADMINISTRATIVO",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            715.37,
+            566.76,
+            726.53
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "Conhecimentos Específicos",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        229.62,
+        510.47,
+        566.78,
+        834.42
+      ],
+      "qualidade_pagina": 0.99
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q32",
+      "numero": 32,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 8,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A criação de mecanismos institucionais de participação popular no processo de formulação e implementação de políticas sociais públicas foi uma conquista da sociedade civil no processo de construção da democracia no Brasil, cujos frutos aparecem na Constituição Federal de 1988, nas Constituições Estaduais e Leis Orgânicas Municipais. Dentre estes mecanismos estão os(as)",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            102.95,
+            284.76,
+            204.41
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Partidos Políticos.",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            206.15,
+            125.34,
+            217.31
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "Conselhos de Gestão.",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            219.05,
+            144.6,
+            230.21
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "Centrais Sindicais.",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            231.95,
+            128.24,
+            243.11
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "Parcerias Público-Privadas.",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            244.85,
+            168.42,
+            256.01
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "Associações de Moradores.",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            257.75,
+            169.2,
+            268.91
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "Conhecimentos Específicos",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        28.21,
+        89.02,
+        284.76,
+        268.91
+      ],
+      "qualidade_pagina": 0.973
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q33",
+      "numero": 33,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 8,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Qual dos hardwares abaixo permite conectar um microcomputador à Internet através da linha telefônica?",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            296.45,
+            284.75,
+            320.51
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "CPU",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            322.25,
+            66.31,
+            333.41
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "DVD",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            335.15,
+            66.31,
+            346.31
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "Modem",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            348.05,
+            78.66,
+            359.21
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "RAM",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            360.95,
+            67.45,
+            372.11
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "Winchester Ao trabalhar no ambiente Windows XP, um usuário pode utilizar uma série de ferramentas. Relacione as ferramentas apresentadas na coluna da esquerda com as respecti- vas funções indicadas na coluna da direita. Ferramentas Funções I – Firefox Q – Navegar na Internet. II – Paint R – Gerenciar pastas e",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            373.85,
+            95.44,
+            385.01
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "Conhecimentos Específicos",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        28.21,
+        282.64,
+        566.82,
+        401.75
+      ],
+      "qualidade_pagina": 0.973
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q34",
+      "numero": 34,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 8,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Para configurar os principais recursos de hardware e software de um microcomputador, no Windows XP, utiliza-se a ferramenta",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            412.55,
+            284.76,
+            449.51
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "catálogo de endereços.",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            451.25,
+            149.7,
+            462.41
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "central de segurança.",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            464.15,
+            141.82,
+            475.31
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "desfragmentador.",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            477.05,
+            123.19,
+            488.21
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "mapa de caracteres.",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            489.95,
+            136.62,
+            501.11
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "painel de controle. arquivos. III – Windows Explorer Estão corretas as associações: Qual das descrições abaixo define corretamente um Software Livre? diferença de ter as funcionalidades disponíveis por",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            502.85,
+            127.02,
+            514.01
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "Conhecimentos Específicos",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        28.21,
+        398.75,
+        566.8,
+        535.55
+      ],
+      "qualidade_pagina": 0.973
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q35",
+      "numero": 35,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 8,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Considere a seguinte planilha no Microsoft Excel: Sabendo-se que as demais colunas não possuem fórmulas, a fórmula digitada na primeira coluna da primeira linha é",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            541.55,
+            284.76,
+            681.71
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "=$A2+2*B$2",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            684.83,
+            102.16,
+            695.99
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "=$A2+2*B$",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            699.17,
+            96.59,
+            710.33
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "=$A2+$2*B$2",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            713.45,
+            107.76,
+            724.61
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "=$A2+2B2",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            727.73,
+            92.69,
+            738.89
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "=$A2+2$B2 AGENTE ADMINISTRATIVO determinado período de tempo. mente, porém com algum tipo de limitação. um produto maior, lançado com a intenção de dar oportunidade de o produto ser avaliado por possíveis clientes. usado, copiado, estudado, modificado e redistribuído, sem nenhuma restrição. implica o pagamento de licenças de uso ou royalties. Mensagens de e-mail não desejadas e enviadas em massa para múltiplas pessoas são conhecidas como GABARITO 1 - PROVA AZUL",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            742.07,
+            98.26,
+            753.23
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 8,
+          "bbox": [
+            0.0,
+            579.5,
+            262.5,
+            842.0
+          ],
+          "imagem_id": "p8-img1"
+        },
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 8,
+          "bbox": [
+            38.95,
+            564.34,
+            239.95,
+            642.34
+          ],
+          "imagem_id": "p8-img2"
+        }
+      ],
+      "tabelas": [],
+      "listas": [],
+      "secao": "Conhecimentos Específicos",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [
+        "elemento_visual_preservado"
+      ],
+      "bbox": [
+        28.21,
+        527.74,
+        566.81,
+        834.42
+      ],
+      "qualidade_pagina": 0.973
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q36",
+      "numero": 36,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 8,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Para alterar o espaçamento entre linhas de um texto selecionado em uma página específica, um usuário do Microsoft Word 2003 deve formatar",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            101.81,
+            566.79,
+            137.75
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "fonte.",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            139.01,
+            351.43,
+            150.17
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "parágrafo.",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            151.43,
+            371.95,
+            162.59
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "background.",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            163.79,
+            382.37,
+            174.95
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "configuração de página.",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            176.21,
+            434.21,
+            187.37
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "marcadores e numeração.",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            188.63,
+            443.69,
+            199.79
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "Conhecimentos Específicos",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        310.27,
+        88.48,
+        566.79,
+        199.79
+      ],
+      "qualidade_pagina": 0.973
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q37",
+      "numero": 37,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 8,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Qual dos itens abaixo NÃO representa um mecanismo de segurança?",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            225.83,
+            566.81,
+            249.35
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Assinatura digital",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            250.61,
+            403.35,
+            261.77
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "Software anti-spyware",
+          "pagina": 8,
+          "bbox": [
+            451.89,
+            250.61,
+            566.71,
+            261.77
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "Sistema biométrico",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            263.03,
+            412.57,
+            274.19
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "Firewall",
+          "pagina": 8,
+          "bbox": [
+            452.05,
+            263.03,
+            503.53,
+            274.19
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "Worm",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            275.39,
+            353.83,
+            286.55
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "Conhecimentos Específicos",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        310.27,
+        212.51,
+        566.81,
+        286.55
+      ],
+      "qualidade_pagina": 0.973
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q38",
+      "numero": 38,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 8,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Ao trabalhar no ambiente Windows XP, um usuário pode utilizar uma série de ferramentas. Relacione as ferramentas apresentadas na coluna da esquerda com as respecti- vas funções indicadas na coluna da direita. Ferramentas Funções I – Firefox Q – Navegar na Internet. II – Paint R – Gerenciar pastas e arquivos. III – Windows Explorer Estão corretas as associações:",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            312.11,
+            566.82,
+            433.25
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "I – Q, II – R",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            433.07,
+            394.91,
+            444.23
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "I – Q, III – R",
+          "pagina": 8,
+          "bbox": [
+            451.88,
+            433.07,
+            532.95,
+            444.23
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "I – R, II – Q",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            444.11,
+            395.45,
+            455.27
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "II – Q, III – R",
+          "pagina": 8,
+          "bbox": [
+            451.87,
+            444.11,
+            532.96,
+            455.27
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "II – R, III – Q",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            455.09,
+            395.45,
+            466.25
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "Conhecimentos Específicos",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        310.27,
+        299.45,
+        566.82,
+        466.25
+      ],
+      "qualidade_pagina": 0.973
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q39",
+      "numero": 39,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 8,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Qual das descrições abaixo define corretamente um Software Livre?",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            490.49,
+            566.8,
+            512.93
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Um programa semelhante aos programas demo com a diferença de ter as funcionalidades disponíveis por determinado período de tempo.",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            513.11,
+            566.77,
+            524.27
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "Um programa de computador disponibilizado gratuita- mente, porém com algum tipo de limitação.",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            547.01,
+            566.74,
+            558.17
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "Qualquer material promocional que é uma fração de um produto maior, lançado com a intenção de dar oportunidade de o produto ser avaliado por possíveis clientes.",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            569.57,
+            566.76,
+            580.73
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "Qualquer programa de computador que pode ser usado, copiado, estudado, modificado e redistribuído, sem nenhuma restrição.",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            614.81,
+            566.74,
+            625.97
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "Qualquer programa de computador cuja utilização não implica o pagamento de licenças de uso ou royalties.",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            648.71,
+            566.71,
+            659.87
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "Conhecimentos Específicos",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        310.27,
+        477.65,
+        566.81,
+        671.15
+      ],
+      "qualidade_pagina": 0.973
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009_Q40",
+      "numero": 40,
+      "source_pdf": "agente-administrativo-funasa-cesgranrio-2009_prova.pdf",
+      "pagina": 8,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Mensagens de e-mail não desejadas e enviadas em massa para múltiplas pessoas são conhecidas como",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            693.89,
+            566.79,
+            716.33
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "anexo.",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            716.51,
+            357.32,
+            727.67
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "hotmail.",
+          "pagina": 8,
+          "bbox": [
+            451.94,
+            716.51,
+            504.06,
+            727.67
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "mime.",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            727.79,
+            354.52,
+            738.95
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "spam.",
+          "pagina": 8,
+          "bbox": [
+            452.02,
+            727.79,
+            496.21,
+            738.95
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "vírus. GABARITO 1 - PROVA AZUL",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            739.07,
+            351.72,
+            750.23
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "Conhecimentos Específicos",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_FUNASA_CESGRANRIO_2009"
+      },
+      "alertas": [],
+      "bbox": [
+        229.62,
+        681.71,
+        566.79,
+        834.42
+      ],
+      "qualidade_pagina": 0.973
+    }
+  ]
+}

@@ -1,0 +1,5735 @@
+{
+  "fonte": "/home/brenneralt/.gemini/antigravity/scratch/concurso-questoes/data/raw_pdfs/agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+  "info": {
+    "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+    "paginas": 9,
+    "linhas_lidas": 920,
+    "candidatos": 65,
+    "candidatos_descartados": 15,
+    "questoes": 50,
+    "secoes": [],
+    "eventos": [
+      {
+        "tipo": "normalizacao:pontuacao",
+        "pagina": 2,
+        "texto": "“Acabo de perder...” (l. 1) A locução verbal nos informa que se trata de:",
+        "detalhe": "pontuação repetida colada pela diagramação"
+      },
+      {
+        "tipo": "normalizacao:pontuacao",
+        "pagina": 2,
+        "texto": "“Escritores mais graduados...” (l. 29) revelam-se mais cautelosos que o cronista porque:",
+        "detalhe": "pontuação repetida colada pela diagramação"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 2,
+        "texto": "2",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 2,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 2,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:pontuacao",
+        "pagina": 3,
+        "texto": "desalento com as máquinas...” (l. 17-19)",
+        "detalhe": "pontuação repetida colada pela diagramação"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 3,
+        "texto": "(E) “passam o texto...” (l. 30-31): passam-no.",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 3,
+        "texto": "13",
+        "detalhe": ""
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 3,
+        "texto": "(A) monitorava - assessor.",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 3,
+        "texto": "(B) monitorava - acessor.",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 3,
+        "texto": "(C) moniturava - assesor.",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 3,
+        "texto": "(D) moniturava - ascessor.",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 3,
+        "texto": "(E) munitorava - assessor.",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 3,
+        "texto": "dos vocábulos completa correta e respec- / tivamente a frase acima é:",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 3,
+        "texto": "14",
+        "detalhe": ""
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 3,
+        "texto": "(A) preveu  -  mantivesse.",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 3,
+        "texto": "(B) preveu  -  tivesse mantido.",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 3,
+        "texto": "(C) preveu  -  mantesse.",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 3,
+        "texto": "(D) previu  -  mantesse.",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 3,
+        "texto": "(E) previu  -  mantivesse.",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 3,
+        "texto": "15",
+        "detalhe": ""
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 3,
+        "texto": "(A) a que.",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 3,
+        "texto": "(B) com que.",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 3,
+        "texto": "(C) de que.",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 3,
+        "texto": "(D) para que.",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 3,
+        "texto": "(E) sobre a qual.",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 3,
+        "texto": "3",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 3,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 3,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:espacos",
+        "pagina": 3,
+        "texto": "\u0002 CONTINUA AGENTE ADMINISTRATIVO",
+        "detalhe": "espaços duplicados ou caracteres de controle removidos"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 3,
+        "texto": "dos vocábulos completa correta e respec- / tivamente a frase acima é:",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 3,
+        "texto": "3",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 3,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 3,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:espacos",
+        "pagina": 3,
+        "texto": "\u0002 CONTINUA AGENTE ADMINISTRATIVO",
+        "detalhe": "espaços duplicados ou caracteres de controle removidos"
+      },
+      {
+        "tipo": "normalizacao:espacos",
+        "pagina": 4,
+        "texto": "A região do atual Estado de Rondônia passou a integrar oficialmente a colônia portuguesa na América somente em 1750,  qu",
+        "detalhe": "espaços duplicados ou caracteres de controle removidos"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 4,
+        "texto": "(B) café alcançou grande desenvolvimento pela existência da",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 4,
+        "texto": "(C) algodão alcançou novamente o ápice de sua produção no",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 4,
+        "texto": "(D) açúcar sofreu grande declínio, graças à procura do",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 4,
+        "texto": "(E) couro e as peles apresentavam um baixo rendimento,",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 4,
+        "texto": "20",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:espacos",
+        "pagina": 4,
+        "texto": "“governo da floresta”, tem contribuído  para aliviar os efeitos da poluição ambiental.",
+        "detalhe": "espaços duplicados ou caracteres de controle removidos"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 4,
+        "texto": "4",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 4,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 4,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 5,
+        "texto": "(D) 2006",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 5,
+        "texto": "(E) 2001",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 5,
+        "texto": "24",
+        "detalhe": ""
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 5,
+        "texto": "(A) Central de Segurança.",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 5,
+        "texto": "(B) Opções de Acessibilidade.",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 5,
+        "texto": "(C) Desfragmentador de Disco.",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 5,
+        "texto": "(D) Backup.",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 5,
+        "texto": "(E) Bloco de Notas.",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 5,
+        "texto": "5",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 5,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 5,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 6,
+        "texto": "s dados da reportagem acima, aproximada- / mente, quantos reais equivaliam a 1 dóla",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:pontuacao",
+        "pagina": 6,
+        "texto": "O outro lado da moeda Desde que a economia brasileira sucumbiu a sucessivas crises de pagamento nos anos 80 e 90 do sécu",
+        "detalhe": "pontuação repetida colada pela diagramação"
+      },
+      {
+        "tipo": "normalizacao:espacos",
+        "pagina": 6,
+        "texto": "Utilize as informações abaixo para responder às questões  de nos 27 e 28. A CPMF – Contribuição Provisória sobre Movimen",
+        "detalhe": "espaços duplicados ou caracteres de controle removidos"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 6,
+        "texto": "6",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 6,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 6,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:espacos",
+        "pagina": 6,
+        "texto": "Um automóvel flex pode utilizar álcool ou gasolina como combustível. Suponha que um automóvel flex que faz, em média, 12",
+        "detalhe": "espaços duplicados ou caracteres de controle removidos"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 6,
+        "texto": "RASCUNHO",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 7,
+        "texto": "36",
+        "detalhe": ""
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(A) adequada, pois não deixa margem a dúvidas quanto à",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(B) clara, pois reitera informações objetivas e relevantes.",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(C) esclarecedora, pois demonstra apuro de linguagem.",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(D) redundante, porque apresenta informações em excesso.",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(E) incompleta, porque não aponta o motivo do adiamento da",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 7,
+        "texto": "37",
+        "detalhe": ""
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(A) anexo.",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(B) operacionalizar.",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(C) a nível de.",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(D) ambas as duas.",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(E) através de.",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 7,
+        "texto": "38",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 7,
+        "texto": "7",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 7,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 7,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": "do interno também é chamado de comunica- / ção ou comunicação interna.",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:espacos",
+        "pagina": 8,
+        "texto": "Classifique as assertivas abaixo, sobre memorando, como F (falsas) ou V (verdadeiras). (    ) O fecho do memorando inter",
+        "detalhe": "espaços duplicados ou caracteres de controle removidos"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(A) I - P;",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": "rmação abaixo, sobre relatórios adminis- / trativos, com V ou F, conforme sejam ver",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:espacos",
+        "pagina": 8,
+        "texto": "Complete cada afirmação abaixo, sobre relatórios administrativos, com V ou F, conforme sejam verdadeiras ou falsas. (   ",
+        "detalhe": "espaços duplicados ou caracteres de controle removidos"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(B) I - P e T; II - Q; III - R; IV - S",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(C) I - P e T; II - R; III - Q; IV - S",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(D) I - R e S; II - P; III - T; IV - Q",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(E) I - T;",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 8,
+        "texto": "45",
+        "detalhe": ""
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(A) tiver certificação digital que ateste a identidade do",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(B) estiver com o campo de assunto preenchido.",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(C) for enviada com cópia para outros órgãos ou departamentos.",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(D) for enviada em horário comercial.",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(E) não implicar a resposta do remetente.",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 8,
+        "texto": "46",
+        "detalhe": ""
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(A) Lei complementar.",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(B) Lei delegada.",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(C) Lei ordinária.",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(D) Medida provisória.",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(E) Manual de procedimentos.",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 8,
+        "texto": "8",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 8,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 8,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 8,
+        "texto": "8",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 8,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 8,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:espacos",
+        "pagina": 9,
+        "texto": "Relacione o método de arquivamento listado na primeira coluna com o elemento que determina a classificação do documento ",
+        "detalhe": "espaços duplicados ou caracteres de controle removidos"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 9,
+        "texto": "9",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 9,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 9,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      }
+    ],
+    "metodos_por_pagina": {
+      "1": "nativo",
+      "2": "nativo",
+      "3": "nativo",
+      "4": "nativo",
+      "5": "nativo",
+      "6": "nativo",
+      "7": "nativo",
+      "8": "nativo",
+      "9": "nativo"
+    },
+    "qualidade_por_pagina": {
+      "1": {
+        "score": 0.955,
+        "chars": 3288,
+        "alfa": 0.76,
+        "media_palavra": 5.82,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "2": {
+        "score": 0.94,
+        "chars": 4481,
+        "alfa": 0.776,
+        "media_palavra": 5.51,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "3": {
+        "score": 0.895,
+        "chars": 3393,
+        "alfa": 0.687,
+        "media_palavra": 5.87,
+        "substituicoes": 0,
+        "controle": 1,
+        "imagens": 1,
+        "motivo": null
+      },
+      "4": {
+        "score": 0.97,
+        "chars": 4723,
+        "alfa": 0.761,
+        "media_palavra": 6.17,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "5": {
+        "score": 0.943,
+        "chars": 1019,
+        "alfa": 0.726,
+        "media_palavra": 6.05,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 3,
+        "motivo": null
+      },
+      "6": {
+        "score": 0.899,
+        "chars": 2325,
+        "alfa": 0.711,
+        "media_palavra": 5.62,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 2,
+        "motivo": null
+      },
+      "7": {
+        "score": 0.986,
+        "chars": 4098,
+        "alfa": 0.784,
+        "media_palavra": 5.98,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "8": {
+        "score": 0.924,
+        "chars": 3922,
+        "alfa": 0.729,
+        "media_palavra": 5.75,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "9": {
+        "score": 0.952,
+        "chars": 2386,
+        "alfa": 0.749,
+        "media_palavra": 5.9,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      }
+    },
+    "tempo_s": 0.079,
+    "resumo": {
+      "total": 50,
+      "por_status": {
+        "APROVADA": 40,
+        "REVISAR": 10,
+        "INCOMPLETA": 0
+      },
+      "por_codigo": {
+        "elemento_visual": 8,
+        "elemento_visual_preservado": 8,
+        "alternativas_incompletas": 1,
+        "apoio_inferido": 1
+      }
+    }
+  },
+  "questoes": [
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q01",
+      "numero": 1,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 2,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "“Acabo de perder.” (l. 1) A locução verbal nos informa que se trata de:",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            97.88,
+            500.82,
+            134.52
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "início da ação.",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            137.96,
+            385.87,
+            147.96
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "ação iminente.",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            151.16,
+            386.83,
+            161.16
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "ação em desenvolvimento.",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            164.36,
+            436.99,
+            174.36
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "repetição da ação.",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            177.8,
+            403.15,
+            187.8
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "término recente da ação.",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            191.0,
+            430.99,
+            201.0
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        305.95,
+        83.9,
+        500.82,
+        201.0
+      ],
+      "qualidade_pagina": 0.94
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q02",
+      "numero": 2,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 2,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "“Acabo de perder a crônica que havia escrito.” (l. 1) A frase acima indica que o autor refere-se ao(à):",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            230.84,
+            527.22,
+            267.48
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "extravio do original manuscrito da crônica.",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            270.92,
+            505.14,
+            280.92
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "sumiço de seu texto que estava no computador.",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            284.12,
+            530.72,
+            294.12
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "dificuldade de ler o próprio rascunho.",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            297.56,
+            481.86,
+            307.56
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "sua momentânea falta de inspiração.",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            310.76,
+            482.83,
+            320.76
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "sua incapacidade de pensar longe do computador.",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            323.96,
+            540.59,
+            333.96
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        305.95,
+        216.86,
+        540.59,
+        333.96
+      ],
+      "qualidade_pagina": 0.94
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q03",
+      "numero": 3,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 2,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Conforme o segundo e o terceiro parágrafos, pode-se afirmar que o autor:",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            364.04,
+            566.83,
+            387.24
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "questiona a própria atitude de excessiva confiança nos computadores.",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            390.44,
+            566.84,
+            400.44
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "reprova o processo de trabalho dos escritores de gerações anteriores à sua.",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            417.08,
+            566.81,
+            427.08
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "põe em dúvida a capacidade profissional de técnicos em informática.",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            443.72,
+            566.85,
+            453.72
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "desiste de vez do computador, sem esperança de recuperar seus arquivos.",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            470.36,
+            566.83,
+            480.36
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "sugere e propõe-se a divulgar algumas inovações tecnológicas.",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            497.0,
+            566.81,
+            507.0
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        305.95,
+        349.82,
+        566.85,
+        520.2
+      ],
+      "qualidade_pagina": 0.94
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q04",
+      "numero": 4,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 2,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "“com a minha dependência estúpida do computador.” (l. 22-23) Essa dependência justifica o emprego da expressão:",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            550.04,
+            566.84,
+            586.68
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "“carroça de mesa” (l. 7-8)",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            590.12,
+            432.44,
+            600.12
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "“computadores indolentes” (l. 15-16)",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            603.32,
+            478.98,
+            613.32
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "“subgênero batido” (l. 16)",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            616.52,
+            430.96,
+            626.52
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "“senhor computador” (l. 25)",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            629.96,
+            439.86,
+            639.96
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "“Escritores mais graduados” (l. 29)",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            643.16,
+            472.98,
+            653.16
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        305.95,
+        536.06,
+        566.84,
+        653.16
+      ],
+      "qualidade_pagina": 0.94
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q05",
+      "numero": 5,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 2,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "“Escritores mais graduados.” (l. 29) revelam-se mais cautelosos que o cronista porque:",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            683.72,
+            566.84,
+            707.16
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "têm bom conhecimento de informática.",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            710.84,
+            491.71,
+            720.84
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "jamais usam um processador de texto.",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            724.52,
+            492.42,
+            734.52
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "passam para o computador apenas a versão final do texto.",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            737.96,
+            566.82,
+            747.96
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "dão preferência aos modelos mais simples de computador.",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            751.64,
+            566.75,
+            761.64
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "continuam fiéis à antiga máquina de escrever.",
+          "pagina": 2,
+          "bbox": [
+            305.95,
+            765.32,
+            520.16,
+            775.32
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        229.62,
+        669.26,
+        566.84,
+        834.42
+      ],
+      "qualidade_pagina": 0.94
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q06",
+      "numero": 6,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 3,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Assinale a palavra que, no texto, se aplica à reação do cronista diante da possibilidade de perda total de seu arquivo.",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            97.4,
+            289.04,
+            119.64
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Desalento.",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            122.12,
+            91.77,
+            132.12
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "Decepção.",
+          "pagina": 3,
+          "bbox": [
+            170.01,
+            122.12,
+            235.29,
+            132.12
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "Pânico.",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            134.6,
+            78.18,
+            144.6
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "Conflito.",
+          "pagina": 3,
+          "bbox": [
+            170.1,
+            134.6,
+            224.02,
+            144.6
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "Subordinação.",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            146.84,
+            107.37,
+            156.84
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        28.17,
+        83.9,
+        289.04,
+        156.84
+      ],
+      "qualidade_pagina": 0.895
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q07",
+      "numero": 7,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 3,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Assinale a passagem em que predomina o uso da linguagem informal.",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            184.04,
+            289.06,
+            206.52
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "“Sequer tenho onde reescrevê-la,” (l.  2)",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            209.0,
+            216.1,
+            219.0
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "“...os dois me deixaram órfão, fora do ar, batendo pino,” (l. 6-7)",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            221.24,
+            288.78,
+            231.24
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "“Mas não tenho opção que não seja registrar meu desalento com as máquinas.” (l. 17-19)",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            246.2,
+            289.06,
+            256.2
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "“Teclamos com olhos dilatados e dedos frementes...” (l. 33-34)",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            270.92,
+            289.0,
+            280.92
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "“Se nada recuperar, vou me sentir infinitamente livre...” (l. 48-49) Um dos rapazes ____________ as máquinas e o outro era _____________ de imprensa. A opção cuja forma dos vocábulos completa correta e respectivamente a frase acima é:",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            295.64,
+            289.04,
+            305.64
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        28.17,
+        171.02,
+        566.99,
+        336.36
+      ],
+      "qualidade_pagina": 0.895
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q08",
+      "numero": 8,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 3,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Há ERRO no significado atribuído à palavra:",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            345.32,
+            216.33,
+            355.32
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "agruras (l. 15) = dificuldades, aborrecimentos.",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            357.8,
+            243.93,
+            367.8
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "indolentes (l. 16) = inertes, preguiçosos.",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            370.04,
+            219.94,
+            380.04
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "desalento (l. 18) = desânimo, abatimento.",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            382.52,
+            225.93,
+            392.52
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "peremptoriamente (l. 20) = de forma hesitante, vacilante.",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            395.0,
+            289.07,
+            405.0
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "frementes (l. 34) = trêmulos, agitados. Não ____________ o que iria acontecer, mas era necessário que ____________ a calma. As formas verbais que preenchem, nesta ordem, as lacunas, são:",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            407.24,
+            211.06,
+            417.24
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        28.17,
+        332.06,
+        566.97,
+        433.56
+      ],
+      "qualidade_pagina": 0.895
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q09",
+      "numero": 9,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 3,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Assinale a única frase em que o a deve receber acento indicativo de crase.",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            444.2,
+            288.81,
+            466.68
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Dedicava-se a crônica semanal com prazer.",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            468.92,
+            234.22,
+            478.92
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "Pegou um lápis e pôs-se a trabalhar.",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            481.16,
+            204.23,
+            491.16
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "Leu o texto de ponta a ponta.",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            493.4,
+            172.66,
+            503.4
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "A crônica fazia referência a pessoas comuns.",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            505.88,
+            242.5,
+            515.88
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "Algumas vezes dirigia-se a seu computador. A situação ___________ se deparou o surpreendeu. Tendo em vista a regência verbal, a opção que completa",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            518.12,
+            236.37,
+            528.12
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        28.17,
+        431.18,
+        566.77,
+        542.76
+      ],
+      "qualidade_pagina": 0.895
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q10",
+      "numero": 10,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 3,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A idéia introduzida pela conjunção em destaque está em DESACORDO com a que vem indicada entre parênteses em:",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            555.08,
+            289.06,
+            577.32
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "“... como um cachorrinho...” (l. 9) - (comparação)",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            580.04,
+            258.8,
+            590.04
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "“Farei isso, pois, com os leitores.” (l. 14) - (conclusão)",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            592.76,
+            282.07,
+            602.76
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "“Mas não tenho opção ...” (l. 17-18) - (oposição)",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            605.48,
+            252.1,
+            615.48
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "“... até que a redação do jornal me telefone...” (l. 19-20) - (lugar)",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            618.44,
+            289.07,
+            628.44
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "“ ‘quando já está pronto.’ ”  (l. 31) - (tempo) corretamente a frase acima é:",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            643.88,
+            235.76,
+            653.88
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        28.17,
+        541.82,
+        435.94,
+        653.88
+      ],
+      "qualidade_pagina": 0.895
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q11",
+      "numero": 11,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 3,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Todas as frases abaixo estão corretas quanto à concordância verbal. Uma delas, porém, admite uma outra concordância também correta. Assinale-a.",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            681.08,
+            289.06,
+            715.56
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Atende a diferentes propósitos o uso do computador.",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            717.8,
+            273.8,
+            727.8
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "Precisa-se urgentemente de um novo computador.",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            729.8,
+            262.79,
+            739.8
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "Nunca se venderam tantos portáteis.",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            741.8,
+            204.09,
+            751.8
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "Malograram todas as suas tentativas.",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            753.8,
+            207.93,
+            763.8
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "Sou eu quem dependo mais dele. CONTINUA AGENTE ADMINISTRATIVO",
+          "pagina": 3,
+          "bbox": [
+            28.17,
+            765.8,
+            190.66,
+            775.8
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 3,
+          "bbox": [
+            0.0,
+            579.5,
+            262.5,
+            842.0
+          ],
+          "imagem_id": "p3-img1"
+        }
+      ],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [
+        "elemento_visual_preservado"
+      ],
+      "bbox": [
+        28.17,
+        667.82,
+        566.9,
+        834.42
+      ],
+      "qualidade_pagina": 0.895
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q12",
+      "numero": 12,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 3,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Há ERRO na substituição do termo destacado pelo pronome pessoal oblíquo correspondente em:",
+          "pagina": 3,
+          "bbox": [
+            306.09,
+            97.16,
+            566.74,
+            119.16
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "“desenhando garranchos...” (l. 4): desenhando-os.",
+          "pagina": 3,
+          "bbox": [
+            306.09,
+            121.16,
+            544.18,
+            131.16
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "“...discutir a relação homem-máquina...” (l. 12-13): discuti-la.",
+          "pagina": 3,
+          "bbox": [
+            306.09,
+            133.16,
+            566.97,
+            143.16
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "“...registrar meu desalento...” (l. 18): registrá-lo.",
+          "pagina": 3,
+          "bbox": [
+            306.09,
+            157.16,
+            535.05,
+            167.16
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "“fazemos compras...” (l. 26-27): fazemos-las.",
+          "pagina": 3,
+          "bbox": [
+            306.09,
+            169.16,
+            521.13,
+            179.16
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "“passam o texto...” (l. 30-31): passam-no.",
+          "pagina": 3,
+          "bbox": [
+            306.09,
+            181.16,
+            506.72,
+            191.16
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        306.09,
+        83.9,
+        566.97,
+        191.16
+      ],
+      "qualidade_pagina": 0.895
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q13",
+      "numero": 13,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 3,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Um dos rapazes ____________ as máquinas e o outro era _____________ de imprensa. A opção cuja forma dos vocábulos completa correta e respectivamente a frase acima é:",
+          "pagina": 3,
+          "bbox": [
+            306.09,
+            218.36,
+            566.99,
+            276.36
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "monitorava - assessor.",
+          "pagina": 3,
+          "bbox": [
+            306.09,
+            278.36,
+            420.47,
+            288.36
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "monitorava - acessor.",
+          "pagina": 3,
+          "bbox": [
+            306.09,
+            290.36,
+            415.19,
+            300.36
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "moniturava - assesor.",
+          "pagina": 3,
+          "bbox": [
+            306.09,
+            302.36,
+            415.19,
+            312.36
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "moniturava - ascessor.",
+          "pagina": 3,
+          "bbox": [
+            306.09,
+            314.36,
+            420.47,
+            324.36
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "munitorava - assessor.",
+          "pagina": 3,
+          "bbox": [
+            306.09,
+            326.36,
+            420.47,
+            336.36
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        306.09,
+        205.1,
+        566.99,
+        336.36
+      ],
+      "qualidade_pagina": 0.895
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q14",
+      "numero": 14,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 3,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Não ____________ o que iria acontecer, mas era necessário que ____________ a calma. As formas verbais que preenchem, nesta ordem, as lacunas, são:",
+          "pagina": 3,
+          "bbox": [
+            306.09,
+            363.56,
+            566.97,
+            421.56
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "preveu  -  mantivesse.",
+          "pagina": 3,
+          "bbox": [
+            306.09,
+            423.56,
+            417.45,
+            433.56
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "preveu  -  tivesse mantido.",
+          "pagina": 3,
+          "bbox": [
+            306.09,
+            435.56,
+            436.17,
+            445.56
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "preveu  -  mantesse.",
+          "pagina": 3,
+          "bbox": [
+            306.09,
+            447.56,
+            411.44,
+            457.56
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "previu  -  mantesse.",
+          "pagina": 3,
+          "bbox": [
+            306.09,
+            459.56,
+            408.34,
+            469.56
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "previu  -  mantivesse.",
+          "pagina": 3,
+          "bbox": [
+            306.09,
+            471.56,
+            414.33,
+            481.56
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        306.09,
+        350.3,
+        566.97,
+        481.56
+      ],
+      "qualidade_pagina": 0.895
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q15",
+      "numero": 15,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 3,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A situação ___________ se deparou o surpreendeu. Tendo em vista a regência verbal, a opção que completa corretamente a frase acima é:",
+          "pagina": 3,
+          "bbox": [
+            306.09,
+            508.76,
+            566.77,
+            554.76
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a que.",
+          "pagina": 3,
+          "bbox": [
+            306.09,
+            556.76,
+            349.77,
+            566.76
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "com que.",
+          "pagina": 3,
+          "bbox": [
+            306.09,
+            568.76,
+            363.45,
+            578.76
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "de que.",
+          "pagina": 3,
+          "bbox": [
+            306.09,
+            580.76,
+            355.05,
+            590.76
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "para que.",
+          "pagina": 3,
+          "bbox": [
+            306.09,
+            592.76,
+            363.45,
+            602.76
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "sobre a qual. CONTINUA AGENTE ADMINISTRATIVO",
+          "pagina": 3,
+          "bbox": [
+            306.09,
+            604.76,
+            379.05,
+            614.76
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        229.62,
+        495.5,
+        566.9,
+        834.42
+      ],
+      "qualidade_pagina": 0.895
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q16",
+      "numero": 16,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 4,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A região do atual Estado de Rondônia passou a integrar oficialmente a colônia portuguesa na América somente em 1750, quando foi firmado o Tratado de Madri, cuja base para determinações acerca de territórios foi o princípio do uti possidetis, segundo o qual:",
+          "pagina": 4,
+          "bbox": [
+            28.27,
+            141.8,
+            290.68,
+            203.64
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a aquisição dos territórios reivindicados só pode ser realizada através da compra.",
+          "pagina": 4,
+          "bbox": [
+            28.27,
+            206.84,
+            289.15,
+            216.84
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "as terras situadas às margens dos rios Guaporé e Mamoré passam a pertencer aos proprietários das minas de Potosi.",
+          "pagina": 4,
+          "bbox": [
+            28.27,
+            232.76,
+            289.15,
+            242.76
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "os territórios anteriormente ocupados pelos espanhóis ficam protegidos por expedições marítimas e terrestres.",
+          "pagina": 4,
+          "bbox": [
+            28.27,
+            258.68,
+            289.17,
+            268.68
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "os territórios devem pertencer a quem realmente os ocupa.",
+          "pagina": 4,
+          "bbox": [
+            28.27,
+            284.84,
+            289.14,
+            294.84
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "todos os acidentes geográficos devem alterar sua deno- minação, se mudarem os proprietários dos respectivos territórios.",
+          "pagina": 4,
+          "bbox": [
+            28.27,
+            310.76,
+            289.15,
+            320.76
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        28.27,
+        128.06,
+        290.68,
+        346.68
+      ],
+      "qualidade_pagina": 0.97
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q17",
+      "numero": 17,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 4,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "No século XVIII, paralelamente à atividade mineradora, desenvolveu-se no Vale do Guaporé a:",
+          "pagina": 4,
+          "bbox": [
+            28.27,
+            375.8,
+            289.16,
+            398.76
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "atividade industrial, decorrente da mineração, que garantiu a sobrevivência da população após o esgotamento da produção mineral.",
+          "pagina": 4,
+          "bbox": [
+            28.27,
+            401.72,
+            289.15,
+            411.72
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "atividade agrícola de exportação, com produtos como cacau, café e especiarias destinadas à região do Grão-Pará.",
+          "pagina": 4,
+          "bbox": [
+            28.27,
+            440.84,
+            289.15,
+            450.84
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "lavoura de subsistência direcionada ao atendimento das necessidades da população na região.",
+          "pagina": 4,
+          "bbox": [
+            28.27,
+            479.72,
+            289.14,
+            489.72
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "pecuária de corte associada ao povoamento da região.",
+          "pagina": 4,
+          "bbox": [
+            28.27,
+            505.64,
+            281.47,
+            515.64
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "exploração de poços petrolíferos naturais, que garantiram a auto-suficiência da região até os dias atuais. terra roxa e da mão-de-obra assalariada. primeiro quartel do século XX, em função do declínio da borracha. açúcar de beterraba pelos consumidores europeus. porque, em geral, os derivados da pecuária eram pouco utilizados no clima tropical brasileiro. Rondônia é um dos estados da Amazônia que passou a ter problemas ambientais decorrentes de sua rápida expansão desenvolvimentista. Sobre este fato, é correto afirmar que:",
+          "pagina": 4,
+          "bbox": [
+            28.27,
+            518.84,
+            289.13,
+            528.84
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        28.27,
+        362.06,
+        566.85,
+        562.68
+      ],
+      "qualidade_pagina": 0.97
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q18",
+      "numero": 18,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 4,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Na década de 60 do século XX, uma onda migratória em direção ao Território Federal de Rondônia aqueceu a economia da região. Essa onda migratória:",
+          "pagina": 4,
+          "bbox": [
+            28.27,
+            570.68,
+            289.16,
+            606.84
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "era composta por imigrantes atraídos pelas vantagens oferecidas pelo sistema de parceria, implantado pelo Senador Nicolau Vergueiro.",
+          "pagina": 4,
+          "bbox": [
+            28.27,
+            609.56,
+            289.14,
+            619.56
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "era composta, em sua maioria, por garimpeiros em busca de cassiterita, atraídos pelas vantagens oferecidas pelo Governo Federal.",
+          "pagina": 4,
+          "bbox": [
+            28.27,
+            647.96,
+            288.92,
+            657.96
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "reviveu os antigos bandeirantes, que utilizavam os cursos de rios para atingir o interior.",
+          "pagina": 4,
+          "bbox": [
+            28.27,
+            686.6,
+            289.13,
+            696.6
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "representou uma melhoria na qualidade de vida dos povos indígenas ali instalados.",
+          "pagina": 4,
+          "bbox": [
+            28.27,
+            712.52,
+            289.15,
+            722.52
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "levou o Governo Federal a controlar com maior rigor as reservas minerais encontradas no subsolo amazônico, criando projetos integrados de colonização. AGENTE ADMINISTRATIVO",
+          "pagina": 4,
+          "bbox": [
+            28.27,
+            738.44,
+            289.16,
+            748.44
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 4,
+          "bbox": [
+            0.0,
+            579.5,
+            262.5,
+            842.0
+          ],
+          "imagem_id": "p4-img1"
+        }
+      ],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [
+        "elemento_visual_preservado"
+      ],
+      "bbox": [
+        28.27,
+        556.94,
+        289.17,
+        813.01
+      ],
+      "qualidade_pagina": 0.97
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q19",
+      "numero": 19,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 4,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "PRINCIPAIS PRODUTOS DE EXPORTAÇÃO DO BRASIL (1881-1929) participação (em %) na receita das exportações Período Café Açúcar Algodão Borracha Couros e peles Outros 1881 – 1890 61,5 9,9 4,2 8,0 3,2 13,2 1891 – 1900 64,5 6,0 2,7 15,0 2,4 9,4 1901 – 1910 52,7 1,9 2,1 25,7 4,2 13,4 1911 – 1913 61,7 0,3 2,1 20,0 4,2 11,7 1914 – 1918 47,4 3,9 1,4 12,0 7,5 27,8 1919 – 1923 58,8 4,7 3,4 3,0 5,3 24,8 1924 – 1928 72,5 0,4 1,9 2,8 4,5 17,9 SILVA; VILELA e SUZIGAN apud SINGER. O Brasil no contexto do capitalismo internacional 1889-1930. In: FAUSTO, B. (org.). História geral da civilizaçao brasileira. São Paulo, Difel, 1975. v. 8. p. 355. A partir da observação do quadro acima, pode-se afirmar que, como produto predominantemente amazônico, durante a Primeira República, a(o):",
+          "pagina": 4,
+          "bbox": [
+            305.95,
+            106.03,
+            566.84,
+            339.72
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "borracha entrou em decadência após algumas décadas, em virtude da concorrência da produção asiática.",
+          "pagina": 4,
+          "bbox": [
+            305.95,
+            342.68,
+            566.82,
+            352.68
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "café alcançou grande desenvolvimento pela existência da terra roxa e da mão-de-obra assalariada.",
+          "pagina": 4,
+          "bbox": [
+            305.95,
+            369.08,
+            566.82,
+            379.08
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "algodão alcançou novamente o ápice de sua produção no primeiro quartel do século XX, em função do declínio da borracha.",
+          "pagina": 4,
+          "bbox": [
+            305.95,
+            395.24,
+            566.83,
+            405.24
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "açúcar sofreu grande declínio, graças à procura do",
+          "pagina": 4,
+          "bbox": [
+            305.95,
+            434.6,
+            566.82,
+            444.6
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        305.95,
+        84.86,
+        566.84,
+        444.6
+      ],
+      "qualidade_pagina": 0.97
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q20",
+      "numero": 20,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 4,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Rondônia é um dos estados da Amazônia que passou a ter problemas ambientais decorrentes de sua rápida expansão desenvolvimentista. Sobre este fato, é correto afirmar que:",
+          "pagina": 4,
+          "bbox": [
+            305.95,
+            526.28,
+            566.85,
+            562.68
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "os organismos internacionais, ao criarem projetos de colonização, tinham como objetivo socializar os recursos naturais da floresta, reduzindo, assim, as alterações no ecossistema.",
+          "pagina": 4,
+          "bbox": [
+            305.95,
+            565.88,
+            566.82,
+            575.88
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "o governo de  Jorge Viana, cuja gestão foi batizada como “governo da floresta”, tem contribuído para aliviar os efeitos da poluição ambiental.",
+          "pagina": 4,
+          "bbox": [
+            305.95,
+            618.68,
+            566.84,
+            628.68
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "o plantio da soja e a pecuária extensiva atraíram maciços investimentos para a região, como parte do Plano Amazônia Sustentável.",
+          "pagina": 4,
+          "bbox": [
+            305.95,
+            658.28,
+            566.82,
+            668.28
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "as reservas ecológicas, como a Reserva Extrativista Chico Mendes, são respeitadas pela população, o que garante a preservação do Território de Rondônia.",
+          "pagina": 4,
+          "bbox": [
+            305.95,
+            697.88,
+            566.81,
+            707.88
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "a intensa exploração dos recursos naturais acabou por alterar consideravelmente o ecossistema, interferindo nas mudanças climáticas que atingem a região.",
+          "pagina": 4,
+          "bbox": [
+            305.95,
+            737.48,
+            566.84,
+            747.48
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        229.62,
+        512.3,
+        566.85,
+        834.42
+      ],
+      "qualidade_pagina": 0.97
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q21",
+      "numero": 21,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 5,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "No Microsoft Word 2000, qual a extensão de um arquivo do tipo modelo de documento?",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            125.24,
+            289.28,
+            147.24
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": ".rtf",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            149.24,
+            56.49,
+            159.24
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": ".dot",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            161.24,
+            61.77,
+            171.24
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": ".ppt",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            173.24,
+            61.77,
+            183.24
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": ".txt",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            185.24,
+            59.37,
+            195.24
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": ".pps",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            197.24,
+            63.93,
+            207.24
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        28.17,
+        111.98,
+        289.28,
+        207.24
+      ],
+      "qualidade_pagina": 0.943
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q22",
+      "numero": 22,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 5,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Um navegador (browser) Internet disponível para o Windows XP é:",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            234.44,
+            289.29,
+            256.44
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Internet Explorer.",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            258.44,
+            118.81,
+            268.44
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "HyperTerminal.",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            270.44,
+            109.77,
+            280.44
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "WordPad.",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            282.44,
+            88.65,
+            292.44
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "Media Player.",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            294.44,
+            104.39,
+            304.44
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "Paint. O utilitário do Windows XP que realiza cópias de segurança dos dados do usuário é:",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            306.44,
+            70.65,
+            316.44
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        28.17,
+        221.18,
+        566.27,
+        361.32
+      ],
+      "qualidade_pagina": 0.943
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q25",
+      "numero": 25,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 5,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Observe a seguinte janela do Windows Explorer: Qual o modo de exibição selecionado na janela acima?",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            408.44,
+            267.43,
+            718.44
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Ícones",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            720.44,
+            73.77,
+            730.44
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "Lista",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            732.44,
+            66.09,
+            742.44
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "Miniaturas",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            744.44,
+            90.09,
+            754.44
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "Detalhes",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            756.44,
+            83.37,
+            766.44
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "Lado a Lado AGENTE ADMINISTRATIVO",
+          "pagina": 5,
+          "bbox": [
+            28.17,
+            768.44,
+            98.49,
+            778.44
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 5,
+          "bbox": [
+            0.0,
+            579.5,
+            262.5,
+            842.0
+          ],
+          "imagem_id": "p5-img1"
+        },
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 5,
+          "bbox": [
+            116.01,
+            425.8,
+            483.59,
+            694.84
+          ],
+          "imagem_id": "p5-img3"
+        }
+      ],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [
+        "elemento_visual_preservado"
+      ],
+      "bbox": [
+        28.17,
+        395.42,
+        566.9,
+        834.42
+      ],
+      "qualidade_pagina": 0.943
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q23",
+      "numero": 23,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 5,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Observe o seguinte fragmento de planilha Excel: O resultado da célula D1 é:",
+          "pagina": 5,
+          "bbox": [
+            306.33,
+            98.12,
+            517.79,
+            192.12
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "6150",
+          "pagina": 5,
+          "bbox": [
+            306.33,
+            194.12,
+            344.25,
+            204.12
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "6015",
+          "pagina": 5,
+          "bbox": [
+            306.33,
+            206.12,
+            344.25,
+            216.12
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "2008",
+          "pagina": 5,
+          "bbox": [
+            306.33,
+            218.12,
+            344.25,
+            228.12
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "2006",
+          "pagina": 5,
+          "bbox": [
+            306.33,
+            230.12,
+            344.25,
+            240.12
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "2001",
+          "pagina": 5,
+          "bbox": [
+            306.33,
+            242.12,
+            344.25,
+            252.12
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 5,
+          "bbox": [
+            309.69,
+            118.6,
+            565.53,
+            171.16
+          ],
+          "imagem_id": "p5-img2"
+        }
+      ],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [
+        "elemento_visual_preservado"
+      ],
+      "bbox": [
+        306.33,
+        84.86,
+        517.79,
+        252.12
+      ],
+      "qualidade_pagina": 0.943
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q24",
+      "numero": 24,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 5,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "O utilitário do Windows XP que realiza cópias de segurança dos dados do usuário é:",
+          "pagina": 5,
+          "bbox": [
+            306.33,
+            279.32,
+            566.27,
+            301.32
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Central de Segurança.",
+          "pagina": 5,
+          "bbox": [
+            306.33,
+            303.32,
+            420.08,
+            313.32
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "Opções de Acessibilidade.",
+          "pagina": 5,
+          "bbox": [
+            306.33,
+            315.32,
+            438.81,
+            325.32
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "Desfragmentador de Disco.",
+          "pagina": 5,
+          "bbox": [
+            306.33,
+            327.32,
+            441.21,
+            337.32
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "Backup.",
+          "pagina": 5,
+          "bbox": [
+            306.33,
+            339.32,
+            361.61,
+            349.32
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "Bloco de Notas.",
+          "pagina": 5,
+          "bbox": [
+            306.33,
+            351.32,
+            393.22,
+            361.32
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        306.33,
+        266.06,
+        566.27,
+        361.32
+      ],
+      "qualidade_pagina": 0.943
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q26",
+      "numero": 26,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 6,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "O outro lado da moeda Desde que a economia brasileira sucumbiu a sucessivas crises de pagamento nos anos 80 e 90 do século passado, convencionou-se calcular o número de reais para comprar 1 dólar. No entanto, para constatar o fortalecimento da moeda brasileira, recomenda-se fazer a conta inversa. (.) Em janeiro de 2003, 1 real comprava 0,28 dólar; hoje já compra quase 0,5 dólar. De acordo com os dados da reportagem acima, aproximadamente, quantos reais equivaliam a 1 dólar em 2003?",
+          "pagina": 6,
+          "bbox": [
+            28.27,
+            124.04,
+            289.14,
+            268.92
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2,68",
+          "pagina": 6,
+          "bbox": [
+            28.27,
+            270.92,
+            64.03,
+            280.92
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "2,80",
+          "pagina": 6,
+          "bbox": [
+            28.27,
+            282.92,
+            64.03,
+            292.92
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "3,15",
+          "pagina": 6,
+          "bbox": [
+            28.27,
+            294.92,
+            64.03,
+            304.92
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "3,57",
+          "pagina": 6,
+          "bbox": [
+            28.27,
+            306.92,
+            64.03,
+            316.92
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "3,71 Utilize as informações abaixo para responder às questões de nos 27 e 28. A CPMF – Contribuição Provisória sobre Movimentação Financeira – foi criada em 1994 e permanece até hoje distribuindo o que arrecada conforme o quadro abaixo. Ele mostra o valor da alíquota atual, a distribuição dos recursos e os valores referentes à Saúde no ano de 2006. CPMF",
+          "pagina": 6,
+          "bbox": [
+            28.27,
+            318.92,
+            64.03,
+            328.92
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        26.83,
+        111.26,
+        289.15,
+        451.08
+      ],
+      "qualidade_pagina": 0.899
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q27",
+      "numero": 27,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 6,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A diferença, em bilhões de reais, entre a quantia que a Saúde deveria receber em 2006 e a que efetivamente recebeu é:",
+          "pagina": 6,
+          "bbox": [
+            28.27,
+            596.6,
+            289.17,
+            619.56
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3,7",
+          "pagina": 6,
+          "bbox": [
+            28.27,
+            622.52,
+            58.75,
+            632.52
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "4,1",
+          "pagina": 6,
+          "bbox": [
+            28.27,
+            635.48,
+            58.75,
+            645.48
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "4,7",
+          "pagina": 6,
+          "bbox": [
+            28.27,
+            648.44,
+            58.75,
+            658.44
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "3,9",
+          "pagina": 6,
+          "bbox": [
+            169.87,
+            622.52,
+            200.35,
+            632.52
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "4,2",
+          "pagina": 6,
+          "bbox": [
+            169.87,
+            635.48,
+            200.35,
+            645.48
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        28.27,
+        582.86,
+        289.17,
+        658.44
+      ],
+      "qualidade_pagina": 0.899
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q28",
+      "numero": 28,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 6,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Considerando-se a alíquota, a distribuição de recursos e a quantia que a Saúde deveria receber em 2006 apresentadas na reportagem, pode-se concluir que, naquele ano, a arrecadação aproximada da CPMF, em bilhões de reais, foi:",
+          "pagina": 6,
+          "bbox": [
+            28.27,
+            687.56,
+            289.17,
+            736.44
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "31,9",
+          "pagina": 6,
+          "bbox": [
+            28.27,
+            739.64,
+            64.03,
+            749.64
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "46,0",
+          "pagina": 6,
+          "bbox": [
+            28.27,
+            752.6,
+            64.03,
+            762.6
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "84,0 AGENTE ADMINISTRATIVO",
+          "pagina": 6,
+          "bbox": [
+            28.27,
+            765.56,
+            64.03,
+            775.56
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "33,6",
+          "pagina": 6,
+          "bbox": [
+            169.87,
+            739.64,
+            205.63,
+            749.64
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "58,7",
+          "pagina": 6,
+          "bbox": [
+            169.87,
+            752.6,
+            205.63,
+            762.6
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 6,
+          "bbox": [
+            0.0,
+            579.5,
+            262.5,
+            842.0
+          ],
+          "imagem_id": "p6-img1"
+        }
+      ],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [
+        "elemento_visual_preservado"
+      ],
+      "bbox": [
+        28.27,
+        673.82,
+        563.81,
+        834.42
+      ],
+      "qualidade_pagina": 0.899
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q29",
+      "numero": 29,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 6,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Um automóvel flex pode utilizar álcool ou gasolina como combustível. Suponha que um automóvel flex que faz, em média, 12 km por litro de gasolina e 9 km por litro de álcool, utilizou quantidades iguais de álcool e de gasolina para percorrer 420 km. Ao todo, quantos litros de combustível esse automóvel utilizou?",
+          "pagina": 6,
+          "bbox": [
+            305.95,
+            98.12,
+            566.83,
+            176.04
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "18",
+          "pagina": 6,
+          "bbox": [
+            305.95,
+            179.72,
+            333.55,
+            189.72
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "20",
+          "pagina": 6,
+          "bbox": [
+            447.79,
+            179.72,
+            475.39,
+            189.72
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "28",
+          "pagina": 6,
+          "bbox": [
+            305.95,
+            193.4,
+            333.55,
+            203.4
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "36",
+          "pagina": 6,
+          "bbox": [
+            447.79,
+            193.4,
+            475.4,
+            203.4
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "40 Revista Veja, 18 abr. 2007.",
+          "pagina": 6,
+          "bbox": [
+            305.95,
+            206.84,
+            333.55,
+            216.84
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        187.87,
+        83.9,
+        566.83,
+        232.47
+      ],
+      "qualidade_pagina": 0.899
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q30",
+      "numero": 30,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 6,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Dona Maria preparou 1,6 kg de biscoitos. Ela guardou 900g em um pote, e dividiu os biscoitos restantes em dois pacotes iguais, um para cada filho. Quantos gramas de biscoito Dona Maria deu para cada filho?",
+          "pagina": 6,
+          "bbox": [
+            305.95,
+            247.64,
+            566.85,
+            298.44
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "700",
+          "pagina": 6,
+          "bbox": [
+            305.95,
+            302.12,
+            338.83,
+            312.12
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "600",
+          "pagina": 6,
+          "bbox": [
+            447.79,
+            302.12,
+            479.23,
+            312.12
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "450",
+          "pagina": 6,
+          "bbox": [
+            305.95,
+            315.8,
+            338.83,
+            325.8
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "350",
+          "pagina": 6,
+          "bbox": [
+            447.79,
+            315.8,
+            479.23,
+            325.8
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "300 Fonte: Receita Federal. Jornal O Globo, 10 abr. 2007.",
+          "pagina": 6,
+          "bbox": [
+            305.95,
+            329.24,
+            338.83,
+            339.24
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        180.91,
+        233.42,
+        566.85,
+        570.87
+      ],
+      "qualidade_pagina": 0.899
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q31",
+      "numero": 31,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 7,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "No processo de comunicação, aquele que recebe e decodifica a informação transmitida através de um canal que permite sua veiculação e o conjunto de signos que se relacionam para compor a mensagem constituem, respectivamente, o(a):",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            124.76,
+            289.07,
+            170.76
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "receptor e o código.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            172.76,
+            131.38,
+            182.76
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "emissor e o código.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            184.76,
+            130.66,
+            194.76
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "remetente e o referente.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            196.76,
+            148.64,
+            206.76
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "codificador e o contexto.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            208.76,
+            151.77,
+            218.76
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "fonte e o meio.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            220.76,
+            109.77,
+            230.76
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        28.17,
+        111.5,
+        289.07,
+        230.76
+      ],
+      "qualidade_pagina": 0.986
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q32",
+      "numero": 32,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 7,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Indique a opção que NÃO significa um ruído para a leitura e decodificação de um documento.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            257.96,
+            288.82,
+            279.96
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Parágrafo desestruturado.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            281.96,
+            157.06,
+            291.96
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "Expressão ambígua.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            293.96,
+            134.49,
+            303.96
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "Palavra com erro de português.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            305.96,
+            180.09,
+            315.96
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "Palavra de difícil compreensão.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            317.96,
+            179.37,
+            327.96
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "Palavras repetidas. informamos que ambas as duas secretárias estão preparando um formulário próprio, que será expedido oportunamente, através de correio eletrônico. A linguagem do primeiro parágrafo do texto é: informação veiculada.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            329.96,
+            127.78,
+            339.96
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        28.17,
+        244.7,
+        566.74,
+        360.12
+      ],
+      "qualidade_pagina": 0.986
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q33",
+      "numero": 33,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 7,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Sobre comunicações oficiais, é INCORRETO afirmar que:",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            367.16,
+            278.01,
+            377.16
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "devem ser formais.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            379.16,
+            127.05,
+            389.16
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "exigem impessoalidade.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            391.16,
+            150.09,
+            401.16
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "utilizam linguagem oficial padrão.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            403.16,
+            189.22,
+            413.16
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "demandam vocabulário específico.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            415.16,
+            193.76,
+            425.16
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "precisam ser claras e utilizar papéis uniformes. reunião.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            427.16,
+            249.95,
+            437.16
+          ]
+        }
+      ],
+      "textos_apoio": [
+        {
+          "tipo": "paragrafo",
+          "texto": "De acordo com o Manual de Redação da Presidência da República, as palavras ou expressões abaixo, constantes no",
+          "pagina": 7,
+          "bbox": [
+            306.09,
+            436.04,
+            566.97,
+            458.04
+          ]
+        }
+      ],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [
+        "apoio_inferido"
+      ],
+      "bbox": [
+        28.17,
+        353.9,
+        566.97,
+        458.04
+      ],
+      "qualidade_pagina": 0.986
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q34",
+      "numero": 34,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 7,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A comunicação oficial apresenta várias características, mas sua qualidade básica é:",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            464.36,
+            289.06,
+            486.36
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "concisão.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            488.36,
+            87.21,
+            498.36
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "impessoalidade.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            500.36,
+            115.77,
+            510.36
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "formalidade.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            512.36,
+            97.77,
+            522.36
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "brevidade.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            524.36,
+            88.65,
+            534.36
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "clareza. segundo parágrafo do documento, devem ser evitadas em comunicações oficiais, EXCETO:",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            536.36,
+            79.77,
+            546.36
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        28.17,
+        451.1,
+        566.96,
+        566.74
+      ],
+      "qualidade_pagina": 0.986
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q35",
+      "numero": 35,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 7,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Seu superior pede que você escreva uma mensagem para todos os funcionários de seu departamento, solicitando que o número de cópias tiradas por cada um não ultrapasse cem. Assinale a opção que transmite essa informação, mantendo linguagem técnica, além de padrão culto e formal da língua.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            573.56,
+            289.05,
+            631.56
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Gente, a máquina de fotocópias precisa de um descanso. Cem cópias para cada um, ok?",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            633.56,
+            289.05,
+            643.56
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "Pedimos que o uso da fotocopiadora seja restrito. A 100 cópias por semana. Para não gastar em excesso.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            657.56,
+            289.04,
+            667.56
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "Solicitamos aos usuários da fotocopiadora que se restrinjam a cem cópias por semana.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            681.56,
+            289.03,
+            691.56
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "Urge – ou seja, é imperioso –, para as boas finanças deste departamento, que todos aqueles que são usuários, habituais ou não, da fotocopiadora, atentem para o fato de que não devem ultrapassar o limite divulgado de 100 (cem) cópias por semana.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            705.56,
+            289.06,
+            715.56
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "Gasto da fotocopiadora = 100 cópias/semana.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            765.56,
+            245.37,
+            775.56
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 7,
+          "bbox": [
+            0.0,
+            579.5,
+            262.5,
+            842.0
+          ],
+          "imagem_id": "p7-img1"
+        }
+      ],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [
+        "elemento_visual_preservado"
+      ],
+      "bbox": [
+        28.17,
+        560.3,
+        289.06,
+        775.56
+      ],
+      "qualidade_pagina": 0.986
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q36",
+      "numero": 36,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 7,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A linguagem do primeiro parágrafo do texto é:",
+          "pagina": 7,
+          "bbox": [
+            306.09,
+            313.16,
+            502.64,
+            323.16
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "adequada, pois não deixa margem a dúvidas quanto à informação veiculada.",
+          "pagina": 7,
+          "bbox": [
+            306.09,
+            325.4,
+            566.74,
+            335.4
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "clara, pois reitera informações objetivas e relevantes.",
+          "pagina": 7,
+          "bbox": [
+            306.09,
+            350.12,
+            551.6,
+            360.12
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "esclarecedora, pois demonstra apuro de linguagem.",
+          "pagina": 7,
+          "bbox": [
+            306.09,
+            362.6,
+            547.03,
+            372.6
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "redundante, porque apresenta informações em excesso.",
+          "pagina": 7,
+          "bbox": [
+            306.09,
+            374.84,
+            566.71,
+            384.84
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "incompleta, porque não aponta o motivo do adiamento da reunião.",
+          "pagina": 7,
+          "bbox": [
+            306.09,
+            387.32,
+            566.74,
+            397.32
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        306.09,
+        299.9,
+        566.74,
+        409.8
+      ],
+      "qualidade_pagina": 0.986
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q37",
+      "numero": 37,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 7,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "De acordo com o Manual de Redação da Presidência da República, as palavras ou expressões abaixo, constantes no segundo parágrafo do documento, devem ser evitadas em comunicações oficiais, EXCETO:",
+          "pagina": 7,
+          "bbox": [
+            306.09,
+            436.04,
+            566.97,
+            481.8
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "anexo.",
+          "pagina": 7,
+          "bbox": [
+            306.09,
+            483.8,
+            352.17,
+            493.8
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "operacionalizar.",
+          "pagina": 7,
+          "bbox": [
+            306.09,
+            495.8,
+            390.47,
+            505.8
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "a nível de.",
+          "pagina": 7,
+          "bbox": [
+            306.09,
+            507.8,
+            366.33,
+            517.8
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "ambas as duas.",
+          "pagina": 7,
+          "bbox": [
+            306.09,
+            519.8,
+            392.73,
+            529.8
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "através de.",
+          "pagina": 7,
+          "bbox": [
+            306.09,
+            531.8,
+            370.17,
+            541.8
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        306.09,
+        423.5,
+        566.97,
+        541.8
+      ],
+      "qualidade_pagina": 0.986
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q38",
+      "numero": 38,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 7,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Analise a parte inicial de um memorando enviado pelo Departamento Administrativo para o Departamento de Recursos Humanos. Memo DA Porto Velho, 2 de abril de 2007 Ao Sr. Diretor do Departamento de Recursos Humanos Assunto: Férias coletivas Que problema é observado na parte inicial desse memorando?",
+          "pagina": 7,
+          "bbox": [
+            306.09,
+            569.24,
+            566.95,
+            702.12
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "O nome do destinatário deve ser incluído.",
+          "pagina": 7,
+          "bbox": [
+            306.09,
+            704.6,
+            502.18,
+            714.6
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "O número do memorando deve ser indicado.",
+          "pagina": 7,
+          "bbox": [
+            306.09,
+            716.84,
+            514.18,
+            726.84
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "A data deve vir por extenso.",
+          "pagina": 7,
+          "bbox": [
+            306.09,
+            729.08,
+            442.17,
+            739.08
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "A palavra “memorando” não deve ser abreviada.",
+          "pagina": 7,
+          "bbox": [
+            306.09,
+            741.32,
+            526.17,
+            751.32
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "A data deve constar no final do memorando e não no início. AGENTE ADMINISTRATIVO",
+          "pagina": 7,
+          "bbox": [
+            306.09,
+            753.8,
+            566.73,
+            763.8
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        229.62,
+        555.74,
+        566.95,
+        834.42
+      ],
+      "qualidade_pagina": 0.986
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q39",
+      "numero": 39,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 8,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Classifique as assertivas abaixo, sobre memorando, como F (falsas) ou V (verdadeiras). ( ) O fecho do memorando interno apresenta termo de cortesia. ( ) O papel em que é impresso o memorando externo deve ter formato meio-ofício. ( ) Pode-se usar folha de continuação na elaboração de um memorando. ( ) O memorando interno também é chamado de comunicação ou comunicação interna. ( ) A linguagem usada nos memorandos deve ser clara e concisa. A seqüência correta é:",
+          "pagina": 8,
+          "bbox": [
+            28.27,
+            96.2,
+            289.15,
+            266.28
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "F – F – V – V – V",
+          "pagina": 8,
+          "bbox": [
+            28.27,
+            268.28,
+            122.59,
+            278.28
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "F – V – F – V – V",
+          "pagina": 8,
+          "bbox": [
+            28.27,
+            280.28,
+            122.59,
+            290.28
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "F – V – V – V – V",
+          "pagina": 8,
+          "bbox": [
+            28.27,
+            292.28,
+            123.31,
+            302.28
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "V – F – V – F – F",
+          "pagina": 8,
+          "bbox": [
+            28.27,
+            304.28,
+            121.86,
+            314.28
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "V – V – V – F – F",
+          "pagina": 8,
+          "bbox": [
+            28.27,
+            316.28,
+            122.59,
+            326.28
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        28.27,
+        83.18,
+        289.15,
+        326.28
+      ],
+      "qualidade_pagina": 0.924
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q40",
+      "numero": 40,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 8,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Quanto a relatório, é INCORRETO afirmar que:",
+          "pagina": 8,
+          "bbox": [
+            28.27,
+            353.48,
+            230.83,
+            363.48
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "é um dos tipos mais comuns de redação técnica e se enquadra em todos os ramos da correspondência.",
+          "pagina": 8,
+          "bbox": [
+            28.27,
+            365.48,
+            289.16,
+            375.48
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "é a descrição de fatos passados que pode ser acompa- nhada de gráficos, mapas, tabelas ou ilustrações.",
+          "pagina": 8,
+          "bbox": [
+            28.27,
+            389.48,
+            289.15,
+            399.48
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "é qualquer propósito de ação definida e organizada de forma racional.",
+          "pagina": 8,
+          "bbox": [
+            28.27,
+            413.48,
+            289.16,
+            423.48
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "apresenta três partes: introdução, corpo ou desenvolvi- mento e conclusão.",
+          "pagina": 8,
+          "bbox": [
+            28.27,
+            437.48,
+            289.13,
+            447.48
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "pode ser de vários tipos, espécies e formas. Relacione a coluna da direita (pronome de tratamento) com a coluna da esquerda (pessoa a quem se dirige). – Vossa Excelência I (P) Conselheiro do Tribunal II – Vossa Eminência de Contas Estadual III – Vossa Magnificência (Q) Cardeal IV – Vossa Senhoria (R) Reitor (S) Professor (T) Presidente da República A relação correta é: II - T; III - Q; IV - R e S",
+          "pagina": 8,
+          "bbox": [
+            28.27,
+            461.48,
+            236.59,
+            471.48
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        28.27,
+        340.22,
+        567.31,
+        484.2
+      ],
+      "qualidade_pagina": 0.924
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q41",
+      "numero": 41,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 8,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Complete cada afirmação abaixo, sobre relatórios administrativos, com V ou F, conforme sejam verdadeiras ou falsas. ( ) Expõem detalhadamente acontecimentos de natureza administrativa. ( ) Podem conter, em seu final, recomendações de providências cabíveis. ( ) Relatam os fatos que já foram apurados, incluindo data, local e método de apuração. A seqüência correta é:",
+          "pagina": 8,
+          "bbox": [
+            28.27,
+            498.68,
+            289.17,
+            630.6
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "V – F – F",
+          "pagina": 8,
+          "bbox": [
+            28.27,
+            633.56,
+            86.51,
+            643.56
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "V – F – V",
+          "pagina": 8,
+          "bbox": [
+            169.79,
+            633.56,
+            227.7,
+            643.56
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "V – V – V",
+          "pagina": 8,
+          "bbox": [
+            28.27,
+            646.52,
+            88.06,
+            656.52
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "F – V – V",
+          "pagina": 8,
+          "bbox": [
+            169.9,
+            646.52,
+            227.7,
+            656.52
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "F – F – V II - R; III - Q; IV - P e S Uma das formas atuais de transmissão de documentos é o correio eletrônico, mas a mensagem somente terá valor documental se: remetente.",
+          "pagina": 8,
+          "bbox": [
+            28.27,
+            659.24,
+            86.59,
+            669.24
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        28.27,
+        485.42,
+        566.83,
+        690.34
+      ],
+      "qualidade_pagina": 0.924
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q42",
+      "numero": 42,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 8,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "O governo iniciará a pesquisa no mês que vem, __________ os formulários fiquem prontos. O conectivo que preenche adequadamente essa sentença é:",
+          "pagina": 8,
+          "bbox": [
+            28.27,
+            698.12,
+            289.16,
+            733.8
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "se.",
+          "pagina": 8,
+          "bbox": [
+            28.27,
+            736.76,
+            58.69,
+            746.76
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "caso.",
+          "pagina": 8,
+          "bbox": [
+            169.81,
+            736.76,
+            209.71,
+            746.76
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "a fim de.",
+          "pagina": 8,
+          "bbox": [
+            28.27,
+            749.72,
+            82.76,
+            759.72
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "no caso de.",
+          "pagina": 8,
+          "bbox": [
+            169.88,
+            749.72,
+            236.59,
+            759.72
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "porque. AGENTE ADMINISTRATIVO Dentre os atos normativos abaixo, mencionados no Manual de Redação da Presidência da República, qual o que possui força de lei e pode ser editado pelo Presidente da República em caso de urgência e relevância?",
+          "pagina": 8,
+          "bbox": [
+            28.27,
+            762.44,
+            77.47,
+            772.44
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 8,
+          "bbox": [
+            0.0,
+            579.5,
+            262.5,
+            842.0
+          ],
+          "imagem_id": "p8-img1"
+        }
+      ],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [
+        "elemento_visual_preservado"
+      ],
+      "bbox": [
+        28.27,
+        684.38,
+        566.85,
+        834.42
+      ],
+      "qualidade_pagina": 0.924
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q43",
+      "numero": 43,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 8,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Eis algumas afirmações sobre a redação de atos e comunicações oficiais. I – Não se devem repetir palavras, a não ser que elas sejam parecidas, mas de classes diferentes, como “atribui” e “atribuído”. II – Palavras e expressões locais ou regionais servem para conferir ao documento oficial um grau de envolvimento com os leitores. III – O uso de palavras estrangeiras é permitido, desde que sejam indispensáveis e que venham sublinhadas ou marcadas com negrito, itálico ou aspas. IV – Palavras e expressões ambíguas ou de duplo sentido dificultam o entendimento do texto e devem ser evitadas. Estão totalmente corretas as afirmações:",
+          "pagina": 8,
+          "bbox": [
+            305.95,
+            96.2,
+            566.85,
+            286.2
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "I e II, somente.",
+          "pagina": 8,
+          "bbox": [
+            305.95,
+            288.2,
+            387.56,
+            298.2
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "I e III, somente.",
+          "pagina": 8,
+          "bbox": [
+            447.8,
+            288.2,
+            530.37,
+            298.2
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "II e III, somente.",
+          "pagina": 8,
+          "bbox": [
+            305.95,
+            300.2,
+            392.0,
+            310.2
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "II e IV, somente.",
+          "pagina": 8,
+          "bbox": [
+            447.92,
+            300.2,
+            533.96,
+            310.2
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "III e IV, somente.",
+          "pagina": 8,
+          "bbox": [
+            305.95,
+            312.2,
+            395.7,
+            322.2
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        305.95,
+        83.18,
+        566.85,
+        322.2
+      ],
+      "qualidade_pagina": 0.924
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q44",
+      "numero": 44,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 8,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Relacione a coluna da direita (pronome de tratamento) com a coluna da esquerda (pessoa a quem se dirige). – Vossa Excelência I (P) Conselheiro do Tribunal II – Vossa Eminência de Contas Estadual III – Vossa Magnificência (Q) Cardeal IV – Vossa Senhoria (R) Reitor (S) Professor (T) Presidente da República A relação correta é:",
+          "pagina": 8,
+          "bbox": [
+            305.95,
+            349.4,
+            567.31,
+            472.2
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "I - P; II - T; III - Q; IV - R e S",
+          "pagina": 8,
+          "bbox": [
+            305.95,
+            474.2,
+            342.67,
+            484.2
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "I - P e T; II - Q; III - R; IV - S",
+          "pagina": 8,
+          "bbox": [
+            305.95,
+            486.2,
+            444.17,
+            496.2
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "I - P e T; II - R; III - Q; IV - S",
+          "pagina": 8,
+          "bbox": [
+            305.95,
+            498.2,
+            445.14,
+            508.2
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "I - R e S; II - P; III - T; IV - Q",
+          "pagina": 8,
+          "bbox": [
+            305.95,
+            510.2,
+            444.92,
+            520.2
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "I - T; II - R; III - Q; IV - P e S",
+          "pagina": 8,
+          "bbox": [
+            305.95,
+            522.2,
+            340.34,
+            532.2
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        305.95,
+        336.38,
+        567.31,
+        532.2
+      ],
+      "qualidade_pagina": 0.924
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q45",
+      "numero": 45,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 8,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Uma das formas atuais de transmissão de documentos é o correio eletrônico, mas a mensagem somente terá valor documental se:",
+          "pagina": 8,
+          "bbox": [
+            305.95,
+            559.4,
+            566.83,
+            593.4
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "tiver certificação digital que ateste a identidade do remetente.",
+          "pagina": 8,
+          "bbox": [
+            305.95,
+            595.4,
+            566.83,
+            605.4
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "estiver com o campo de assunto preenchido.",
+          "pagina": 8,
+          "bbox": [
+            305.95,
+            619.4,
+            517.15,
+            629.4
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "for enviada com cópia para outros órgãos ou departamentos.",
+          "pagina": 8,
+          "bbox": [
+            305.95,
+            631.4,
+            566.81,
+            641.4
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "for enviada em horário comercial.",
+          "pagina": 8,
+          "bbox": [
+            305.95,
+            643.4,
+            465.55,
+            653.4
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "não implicar a resposta do remetente.",
+          "pagina": 8,
+          "bbox": [
+            305.95,
+            655.4,
+            487.15,
+            665.4
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        305.95,
+        546.14,
+        566.83,
+        665.4
+      ],
+      "qualidade_pagina": 0.924
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q46",
+      "numero": 46,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 8,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Dentre os atos normativos abaixo, mencionados no Manual de Redação da Presidência da República, qual o que possui força de lei e pode ser editado pelo Presidente da República em caso de urgência e relevância?",
+          "pagina": 8,
+          "bbox": [
+            305.95,
+            692.6,
+            566.85,
+            738.6
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Lei complementar.",
+          "pagina": 8,
+          "bbox": [
+            305.95,
+            740.6,
+            402.67,
+            750.6
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "Lei delegada.",
+          "pagina": 8,
+          "bbox": [
+            447.89,
+            740.6,
+            521.24,
+            750.6
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "Lei ordinária.",
+          "pagina": 8,
+          "bbox": [
+            305.95,
+            752.6,
+            378.27,
+            762.6
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "Medida provisória.",
+          "pagina": 8,
+          "bbox": [
+            447.63,
+            752.6,
+            541.64,
+            762.6
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "Manual de procedimentos.",
+          "pagina": 8,
+          "bbox": [
+            305.95,
+            764.6,
+            437.72,
+            774.6
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        229.62,
+        679.34,
+        566.85,
+        834.42
+      ],
+      "qualidade_pagina": 0.924
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q47",
+      "numero": 47,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 9,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A respeito de arquivos, são feitas as afirmações a seguir. Analise-as. I – A finalidade dos arquivos é ser funcional, ou seja, servir à administração, constituindo-se, com o tempo, em base do conhecimento da história. II – A função básica do arquivo é disponibilizar informações contidas no acervo documental sob a guarda de um governo, organização ou firma, ou de uma pessoa. III – As fases para a organização de arquivos são: análise dos dados coletados e implantação. IV – Entre as várias classificações de arquivo existentes, há os dos tipos horizontal e vertical. Estão corretas as afirmações:",
+          "pagina": 9,
+          "bbox": [
+            28.17,
+            96.68,
+            289.06,
+            283.08
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "I e II, apenas.",
+          "pagina": 9,
+          "bbox": [
+            28.17,
+            285.56,
+            103.77,
+            295.56
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "III e IV, apenas.",
+          "pagina": 9,
+          "bbox": [
+            28.17,
+            298.28,
+            111.93,
+            308.28
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "I, II e III, apenas.",
+          "pagina": 9,
+          "bbox": [
+            28.17,
+            310.76,
+            116.49,
+            320.76
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "I, II e IV, apenas.",
+          "pagina": 9,
+          "bbox": [
+            28.17,
+            323.48,
+            117.94,
+            333.48
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "I, II, III e IV.",
+          "pagina": 9,
+          "bbox": [
+            28.17,
+            335.96,
+            93.11,
+            345.96
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        28.17,
+        83.18,
+        289.06,
+        345.96
+      ],
+      "qualidade_pagina": 0.952
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q48",
+      "numero": 48,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 9,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Os cuidados com a conservação de arquivos abrangem também os documentos que fazem parte do acervo e o local em que os arquivos estão colocados. Com base nessa assertiva, marque a única afirmação correta.",
+          "pagina": 9,
+          "bbox": [
+            28.17,
+            373.88,
+            289.07,
+            421.56
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A luz do dia, natural, não afeta o acervo do arquivo.",
+          "pagina": 9,
+          "bbox": [
+            28.17,
+            424.28,
+            265.77,
+            434.28
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "A luz artificial pode ser usada à vontade, pois não oferece risco algum ao acervo do arquivo.",
+          "pagina": 9,
+          "bbox": [
+            28.17,
+            436.76,
+            289.04,
+            446.76
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "As operações de conservação de documentos são: limpeza, alisamento e restauração.",
+          "pagina": 9,
+          "bbox": [
+            28.17,
+            461.96,
+            289.05,
+            471.96
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "O banho de gelatina é um processo de desinfestação que aumenta a resistência do documento.",
+          "pagina": 9,
+          "bbox": [
+            28.17,
+            487.16,
+            289.03,
+            497.16
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "Documentos textuais terão suas fibras enfraquecidas se forem expostos à variação de temperatura.",
+          "pagina": 9,
+          "bbox": [
+            28.17,
+            512.36,
+            289.06,
+            522.36
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        28.17,
+        360.38,
+        289.07,
+        535.08
+      ],
+      "qualidade_pagina": 0.952
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q49",
+      "numero": 49,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 9,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Relacione o método de arquivamento listado na primeira coluna com o elemento que determina a classificação do documento constante na segunda coluna. ( ) alfabético 1. lugar ( ) geográfico 2. aparência ( ) numérico 3. assunto ( ) numérico-cronológico 4. nome ( ) ideográfico 5. número 6. número e data A seqüência correta é:",
+          "pagina": 9,
+          "bbox": [
+            28.17,
+            562.76,
+            289.05,
+            711.48
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1, 2, 3, 4, 6",
+          "pagina": 9,
+          "bbox": [
+            28.17,
+            713.96,
+            95.37,
+            723.96
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "3, 4, 5, 6, 1",
+          "pagina": 9,
+          "bbox": [
+            28.17,
+            726.68,
+            95.37,
+            736.68
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "4, 1, 5, 6, 3",
+          "pagina": 9,
+          "bbox": [
+            28.17,
+            739.16,
+            95.37,
+            749.16
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "4, 2, 5, 3, 1",
+          "pagina": 9,
+          "bbox": [
+            28.17,
+            751.88,
+            95.37,
+            761.88
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "5, 1, 2, 3, 4 AGENTE ADMINISTRATIVO",
+          "pagina": 9,
+          "bbox": [
+            28.17,
+            764.36,
+            95.37,
+            774.36
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 9,
+          "bbox": [
+            0.0,
+            579.5,
+            262.5,
+            842.0
+          ],
+          "imagem_id": "p9-img1"
+        }
+      ],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [
+        "elemento_visual_preservado"
+      ],
+      "bbox": [
+        28.17,
+        549.5,
+        566.9,
+        834.42
+      ],
+      "qualidade_pagina": 0.952
+    },
+    {
+      "id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007_Q50",
+      "numero": 50,
+      "source_pdf": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+      "pagina": 9,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A escolha do método de arquivamento mais adequado dependerá do ramo de atividade da organização ou firma a quem pertence o acervo do arquivo e da natureza do documento. Quando o elemento principal a ser considerado em um documento é a sua procedência, o melhor método de arquivamento é:",
+          "pagina": 9,
+          "bbox": [
+            306.09,
+            96.2,
+            566.99,
+            166.2
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "geográfico.",
+          "pagina": 9,
+          "bbox": [
+            306.09,
+            168.2,
+            370.17,
+            178.2
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "alfanumérico.",
+          "pagina": 9,
+          "bbox": [
+            306.09,
+            180.2,
+            380.73,
+            190.2
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "numérico.",
+          "pagina": 9,
+          "bbox": [
+            306.09,
+            192.2,
+            365.61,
+            202.2
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "alfabético.",
+          "pagina": 9,
+          "bbox": [
+            306.09,
+            204.2,
+            367.05,
+            214.2
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "por assunto.",
+          "pagina": 9,
+          "bbox": [
+            306.09,
+            216.2,
+            376.89,
+            226.2
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "AGENTE_ADMINISTRATIVO_TCE_RO_CESGRANRIO_2007"
+      },
+      "alertas": [],
+      "bbox": [
+        306.09,
+        83.18,
+        566.99,
+        226.2
+      ],
+      "qualidade_pagina": 0.952
+    }
+  ]
+}

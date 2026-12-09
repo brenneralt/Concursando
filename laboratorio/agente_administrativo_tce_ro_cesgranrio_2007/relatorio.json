@@ -1,0 +1,48 @@
+{
+  "entrada": {
+    "arquivo": "agente-administrativo-tce-ro-cesgranrio-2007_prova.pdf",
+    "paginas": 9
+  },
+  "contagem": {
+    "antigo": 50,
+    "novo": 50,
+    "comuns": 50,
+    "so_no_antigo": [],
+    "so_no_novo": []
+  },
+  "enunciado": {
+    "similarity_mediana": 0.986,
+    "similarity_min": 0.108,
+    "similarity_max": 1.0,
+    "iguais_acima_0_90": 42,
+    "entre_0_60_e_0_90": 2,
+    "abaixo_0_60": 6,
+    "vazios_no_antigo": 0,
+    "vazios_no_novo": 0
+  },
+  "alternativas": {
+    "media_com_texto_antigo": 4.9,
+    "media_com_texto_novo": 4.98,
+    "completas_A_E_antigo": 49,
+    "completas_A_E_novo": 49
+  },
+  "tempos_s": {
+    "antigo": 0.166,
+    "novo": 0.079
+  },
+  "qualidade_novo": {
+    "total": 50,
+    "por_status": {
+      "APROVADA": 40,
+      "REVISAR": 10,
+      "INCOMPLETA": 0
+    },
+    "por_codigo": {
+      "elemento_visual": 8,
+      "elemento_visual_preservado": 8,
+      "alternativas_incompletas": 1,
+      "apoio_inferido": 1
+    }
+  },
+  "observacao": "Métricas de comparação estrutural na mesma entrada. Não representam precisão: precisão exige referência validada contra o PDF (ETAPA 8)."
+}
