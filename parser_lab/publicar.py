@@ -35,7 +35,8 @@ for f in sorted(glob.glob('laboratorio/*/novo.json')):
         m = re.search(r'_(\d{4})_Q\d+$', qid)
         ano = int(m.group(1)) if m else 2000
         enunciado = ' '.join(b.get('texto','') for b in (q.get('enunciado') or []))
-        alternativas = {a['letra']: a['texto'] for a in sorted(q.get('alternativas') or [], key=lambda x: x['letra'])}
+        alts = sorted(q.get('alternativas') or [], key=lambda x: x['letra'])
+        alternativas = {a['letra']: a['texto'] for a in alts}
         tag = 'REVISAR' if q['status'] == 'REVISAR' else 'APROVADA'
 
         registro_pub = {
@@ -45,6 +46,12 @@ for f in sorted(glob.glob('laboratorio/*/novo.json')):
             'alertas': q.get('alertas', []), 'source_pdf': q.get('source_pdf'),
         }
         publicadas.append(registro_pub)
+
+        # Validar contiguidade A..E antes de promover
+        letras = sorted(alternativas.keys())
+        esperadas = [chr(ord('A') + i) for i in range(len(letras))]
+        if letras != esperadas:
+            continue  # pula questões com alternativas não-contíguas
 
         if qid not in ids_existentes:
             oficial = {
