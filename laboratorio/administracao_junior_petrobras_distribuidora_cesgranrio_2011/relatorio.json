@@ -1,0 +1,50 @@
+{
+  "entrada": {
+    "arquivo": "administracao-junior-petrobras-distribuidora-cesgranrio-2011_prova.pdf",
+    "paginas": 19
+  },
+  "contagem": {
+    "antigo": 70,
+    "novo": 70,
+    "comuns": 70,
+    "so_no_antigo": [],
+    "so_no_novo": []
+  },
+  "enunciado": {
+    "similarity_mediana": 0.983,
+    "similarity_min": 0.017,
+    "similarity_max": 1.0,
+    "iguais_acima_0_90": 62,
+    "entre_0_60_e_0_90": 3,
+    "abaixo_0_60": 5,
+    "vazios_no_antigo": 0,
+    "vazios_no_novo": 0
+  },
+  "alternativas": {
+    "media_com_texto_antigo": 4.83,
+    "media_com_texto_novo": 4.84,
+    "completas_A_E_antigo": 67,
+    "completas_A_E_novo": 67
+  },
+  "tempos_s": {
+    "antigo": 0.179,
+    "novo": 0.17
+  },
+  "qualidade_novo": {
+    "total": 70,
+    "por_status": {
+      "APROVADA": 53,
+      "REVISAR": 16,
+      "INCOMPLETA": 1
+    },
+    "por_codigo": {
+      "elemento_visual": 14,
+      "elemento_visual_preservado": 14,
+      "alternativas_duplicadas": 3,
+      "alternativa_sem_texto": 3,
+      "alternativas_incompletas": 2,
+      "poucas_alternativas": 1
+    }
+  },
+  "observacao": "Métricas de comparação estrutural na mesma entrada. Não representam precisão: precisão exige referência validada contra o PDF (ETAPA 8)."
+}

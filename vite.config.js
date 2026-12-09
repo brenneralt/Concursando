@@ -7,6 +7,9 @@ export default defineConfig({
   base: './', // Compatibilidade universal com GitHub Pages e Vercel
   server: {
     port: 3000,
-    open: false
+    open: false,
+    fs: {
+      allow: ['..']
+    }
   }
 });

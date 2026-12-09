@@ -1,0 +1,33 @@
+[
+  {
+    "numero": 1,
+    "metodo": "nativo",
+    "qualidade": {
+      "score": 0.65,
+      "chars": 2999,
+      "alfa": 0.296,
+      "media_palavra": 6.84,
+      "substituicoes": 0,
+      "controle": 0,
+      "imagens": 2,
+      "motivo": "baixa_proporcao_letras"
+    },
+    "linhas": 331,
+    "imagens": [
+      {
+        "x0": 0.0,
+        "y0": 529.5,
+        "x1": 262.5,
+        "y1": 792.0
+      },
+      {
+        "x0": 85.02,
+        "y0": 35.4,
+        "x1": 193.26,
+        "y1": 87.6
+      }
+    ],
+    "largura": 612.0,
+    "altura": 792.0
+  }
+]

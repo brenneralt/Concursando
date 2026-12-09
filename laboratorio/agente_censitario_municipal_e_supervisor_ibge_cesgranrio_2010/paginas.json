@@ -1,0 +1,239 @@
+[
+  {
+    "numero": 1,
+    "metodo": "nativo",
+    "qualidade": {
+      "score": 0.976,
+      "chars": 3920,
+      "alfa": 0.772,
+      "media_palavra": 5.97,
+      "substituicoes": 0,
+      "controle": 0,
+      "imagens": 1,
+      "motivo": null
+    },
+    "linhas": 113,
+    "imagens": [
+      {
+        "x0": 0.0,
+        "y0": 579.5,
+        "x1": 262.5,
+        "y1": 842.0
+      }
+    ],
+    "largura": 595.0,
+    "altura": 842.0
+  },
+  {
+    "numero": 2,
+    "metodo": "nativo",
+    "qualidade": {
+      "score": 0.905,
+      "chars": 3650,
+      "alfa": 0.745,
+      "media_palavra": 5.37,
+      "substituicoes": 0,
+      "controle": 0,
+      "imagens": 1,
+      "motivo": null
+    },
+    "linhas": 104,
+    "imagens": [
+      {
+        "x0": 0.0,
+        "y0": 579.5,
+        "x1": 262.5,
+        "y1": 842.0
+      }
+    ],
+    "largura": 595.0,
+    "altura": 842.0
+  },
+  {
+    "numero": 3,
+    "metodo": "nativo",
+    "qualidade": {
+      "score": 0.943,
+      "chars": 3571,
+      "alfa": 0.769,
+      "media_palavra": 5.6,
+      "substituicoes": 0,
+      "controle": 0,
+      "imagens": 1,
+      "motivo": null
+    },
+    "linhas": 101,
+    "imagens": [
+      {
+        "x0": 0.0,
+        "y0": 579.5,
+        "x1": 262.5,
+        "y1": 842.0
+      }
+    ],
+    "largura": 595.0,
+    "altura": 842.0
+  },
+  {
+    "numero": 4,
+    "metodo": "nativo",
+    "qualidade": {
+      "score": 0.884,
+      "chars": 2527,
+      "alfa": 0.702,
+      "media_palavra": 5.53,
+      "substituicoes": 0,
+      "controle": 0,
+      "imagens": 1,
+      "motivo": null
+    },
+    "linhas": 95,
+    "imagens": [
+      {
+        "x0": 0.0,
+        "y0": 579.5,
+        "x1": 262.5,
+        "y1": 842.0
+      }
+    ],
+    "largura": 595.0,
+    "altura": 842.0
+  },
+  {
+    "numero": 5,
+    "metodo": "nativo",
+    "qualidade": {
+      "score": 0.912,
+      "chars": 3605,
+      "alfa": 0.738,
+      "media_palavra": 5.52,
+      "substituicoes": 0,
+      "controle": 0,
+      "imagens": 1,
+      "motivo": null
+    },
+    "linhas": 136,
+    "imagens": [
+      {
+        "x0": 0.0,
+        "y0": 579.5,
+        "x1": 262.5,
+        "y1": 842.0
+      }
+    ],
+    "largura": 595.0,
+    "altura": 842.0
+  },
+  {
+    "numero": 6,
+    "metodo": "nativo",
+    "qualidade": {
+      "score": 0.999,
+      "chars": 3814,
+      "alfa": 0.799,
+      "media_palavra": 6.22,
+      "substituicoes": 0,
+      "controle": 0,
+      "imagens": 1,
+      "motivo": null
+    },
+    "linhas": 122,
+    "imagens": [
+      {
+        "x0": 0.0,
+        "y0": 579.5,
+        "x1": 262.5,
+        "y1": 842.0
+      }
+    ],
+    "largura": 595.0,
+    "altura": 842.0
+  },
+  {
+    "numero": 7,
+    "metodo": "nativo",
+    "qualidade": {
+      "score": 0.989,
+      "chars": 4306,
+      "alfa": 0.8,
+      "media_palavra": 5.86,
+      "substituicoes": 0,
+      "controle": 0,
+      "imagens": 1,
+      "motivo": null
+    },
+    "linhas": 110,
+    "imagens": [
+      {
+        "x0": 0.0,
+        "y0": 579.5,
+        "x1": 262.5,
+        "y1": 842.0
+      }
+    ],
+    "largura": 595.0,
+    "altura": 842.0
+  },
+  {
+    "numero": 8,
+    "metodo": "nativo",
+    "qualidade": {
+      "score": 0.991,
+      "chars": 3999,
+      "alfa": 0.791,
+      "media_palavra": 5.97,
+      "substituicoes": 0,
+      "controle": 0,
+      "imagens": 1,
+      "motivo": null
+    },
+    "linhas": 114,
+    "imagens": [
+      {
+        "x0": 0.0,
+        "y0": 579.5,
+        "x1": 262.5,
+        "y1": 842.0
+      }
+    ],
+    "largura": 595.0,
+    "altura": 842.0
+  },
+  {
+    "numero": 9,
+    "metodo": "nativo",
+    "qualidade": {
+      "score": 0.953,
+      "chars": 2029,
+      "alfa": 0.753,
+      "media_palavra": 5.87,
+      "substituicoes": 0,
+      "controle": 0,
+      "imagens": 3,
+      "motivo": null
+    },
+    "linhas": 61,
+    "imagens": [
+      {
+        "x0": 0.0,
+        "y0": 579.5,
+        "x1": 262.5,
+        "y1": 842.0
+      },
+      {
+        "x0": 420.36,
+        "y0": 133.54,
+        "x1": 432.57,
+        "y1": 145.75
+      },
+      {
+        "x0": 28.17,
+        "y0": 478.24,
+        "x1": 284.73,
+        "y1": 626.14
+      }
+    ],
+    "largura": 595.0,
+    "altura": 842.0
+  }
+]

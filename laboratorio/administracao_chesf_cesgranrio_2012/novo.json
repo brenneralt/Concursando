@@ -1,0 +1,3876 @@
+{
+  "fonte": "/home/brenneralt/.gemini/antigravity/scratch/concurso-questoes/data/raw_pdfs/administracao-chesf-cesgranrio-2012_prova.pdf",
+  "info": {
+    "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+    "paginas": 15,
+    "linhas_lidas": 1186,
+    "candidatos": 63,
+    "candidatos_descartados": 30,
+    "questoes": 33,
+    "secoes": [],
+    "eventos": [
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 6,
+        "texto": "ou natação. Quando Pedro tem aula de fu- / tebol ou natação, Jane o leva até a esco",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 6,
+        "texto": " a sequência de implicações lógicas aci- / ma apresentadas textualmente, se Carlos ",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 6,
+        "texto": "RASCUNHO",
+        "detalhe": ""
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 6,
+        "texto": "B) − A",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 6,
+        "texto": "indica o complementar do conjunto X, en- / tão tem-se que",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 6,
+        "texto": "6",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 6,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": "sem variações entre os diversos departa- / mentos da empresa, de modo a ter tempo p",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": "s sejam mais consistentes com os objeti- / vos empresariais, facilitando, assim, a ",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": " delegação, independentemente de sua ca- / pacidade, de seu tempo e dos recursos ne",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": "ições explícitas de tarefas e flexibili- / zando os procedimentos referentes aos pr",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": " a utilização do modelo de liderança si- / tuacional de Hersey e Blanchard.",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": "na definição do estilo adequado de lide- / rança.",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": "pessoas conduzem suas atividades, geran- / do, assim, melhores resultados para a or",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": "de motivar os funcionários de uma empre- / sa, optou-se pela aplicação de uma delas",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": "ão flexível da organização, desvinculan- / do o plano de participação de lucros dos",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": "ário fazer o melhor possível e dar o me- / lhor de si no desempenho de um trabalho,",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": "as da organização satisfazem suas neces- / sidades individuais e do grau em que ela",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": "res do serviço público brasileiro, inde- / pendentemente da data e do regime de con",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": "OBBINS, Stephen. Comportamento Organiza- / cional. São Paulo: Pearson Prentice Hall",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": "ituação da decisão, para poder identifi- / car os critérios e as alternativas relev",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": "cional em que as escolhas são consisten- / tes e têm seu valor maximizado.",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": "tivo - ato jurídico que decorre do exer- / cício da função administrativa, sob um r",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": "is em um ato ilegal, com efeitos retroa- / tivos ao momento de sua expedição, em de",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": "cie não acarretar lesão ao interesse pú- / blico nem prejuízo a terceiros.",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": ", feita pela Administração Pública, pre- / servando os efeitos produzidos no passad",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": "ento), veracidade (presumem-se verdadei- / ros os fatos alegados pela Administração",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:espacos",
+        "pagina": 8,
+        "texto": "presunção de legitimidade (conformidade do ato com o ordenamento), veracidade (presumem-se verdadeiros os fatos alegados",
+        "detalhe": "espaços duplicados ou caracteres de controle removidos"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": ", a Administração deve agir sem liberda- / de de escolha e na discricionariedade, q",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": "nhos de escala, ou outras vantagens, en- / tre as quais o acesso privilegiado à mat",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": "de diferenciação também permite a obten- / ção de menores margens, aumentando a nec",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": "s para reforçar a sua posição competiti- / va, já que a liderança em custo não é um",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": "orque cria lealdade do consumidor à mar- / ca, o que resulta em maior sensibilidade",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": " à exatidão e à validação dos dados pro- / duzidos pelos sistemas contábeis e admin",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": "rocedimentos de controle interno estabe- / lecidos pela Administração estão em func",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 9,
+        "texto": " realidade, surgiram no mundo corporati- / vo inúmeras técnicas facilitadoras, além",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 9,
+        "texto": "e permite determinar quais problemas re- / solver e qual a prioridade para tal.",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 9,
+        "texto": "ntar a preparação e a execução de ativi- / dades planejadas, visando ao seu melhor ",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 9,
+        "texto": "amento é um processo de decisão, os pas- / sos importantes seguidos durante o plane",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 9,
+        "texto": "futuro e os planos alternativos que pos- / sam ser utilizados para atingir esses ob",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 9,
+        "texto": "stágio do processo de decisão de avalia- / ção de alternativas.",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:espacos",
+        "pagina": 9,
+        "texto": "buscados no futuro e os planos alternativos que possam ser utilizados para atingir esses objetivos  corres- pondem ao es",
+        "detalhe": "espaços duplicados ou caracteres de controle removidos"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 9,
+        "texto": "ais de cada objetivo e de cada plano al- / ternativo corresponde ao estágio de iden",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 9,
+        "texto": " soluções alternativas, o que é defendi- / do pela abordagem contingencial.",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 9,
+        "texto": "avaliação da decisão que coleta informa- / ções sobre o quão bem a decisão está ope",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 9,
+        "texto": "tes à qualidade para melhorar sua produ- / tividade.",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 9,
+        "texto": " falhas, estabelecendo, assim, novos ní- / veis de produtividade.",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 9,
+        "texto": " de improbidade administrativa que aten- / tam contra os princípios da administraçã",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 9,
+        "texto": "fatizam que os agentes públicos de qual- / quer nível ou hierarquia são obrigados a",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 9,
+        "texto": "9",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 9,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 10,
+        "texto": "contrados. Eles classificaram as organi- / zações pesquisadas em dois tipos: as mec",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 10,
+        "texto": "10",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 10,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 11,
+        "texto": "11",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 11,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:espacos",
+        "pagina": 12,
+        "texto": "O orçamento pode ser definido como a expressão quantitativa de um plano futuro de ação da administração para dado períod",
+        "detalhe": "espaços duplicados ou caracteres de controle removidos"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 12,
+        "texto": "agentes públicos nos casos de enriqueci- / mento ilícito no exercício de mandato, c",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:espacos",
+        "pagina": 12,
+        "texto": "Os dispositivos do texto da Lei no 8.429/1992 tratam das sanções aplicáveis aos agentes públicos nos casos de enriquecim",
+        "detalhe": "espaços duplicados ou caracteres de controle removidos"
+      },
+      {
+        "tipo": "normalizacao:espacos",
+        "pagina": 13,
+        "texto": "prejuízo para a Administração, mantidas, nesse caso,  todas as condições preestabelecidas.",
+        "detalhe": "espaços duplicados ou caracteres de controle removidos"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 13,
+        "texto": "tre outros, quanto aos atributos, à for- / ma de exteriorização e à extinção.",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 13,
+        "texto": "13",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 13,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 14,
+        "texto": "ilizados para estimar variáveis de inte- / resse financeiro.",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 14,
+        "texto": "RASCUNHO",
+        "detalhe": ""
+      }
+    ],
+    "metodos_por_pagina": {
+      "1": "nativo",
+      "2": "nativo",
+      "3": "nativo",
+      "4": "nativo",
+      "5": "nativo",
+      "6": "nativo",
+      "7": "nativo",
+      "8": "nativo",
+      "9": "nativo",
+      "10": "nativo",
+      "11": "nativo",
+      "12": "nativo",
+      "13": "nativo",
+      "14": "nativo",
+      "15": "nativo"
+    },
+    "qualidade_por_pagina": {
+      "1": {
+        "score": 0.981,
+        "chars": 3665,
+        "alfa": 0.782,
+        "media_palavra": 5.94,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 2,
+        "motivo": null
+      },
+      "2": {
+        "score": 0.924,
+        "chars": 4711,
+        "alfa": 0.762,
+        "media_palavra": 5.45,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "3": {
+        "score": 0.888,
+        "chars": 5090,
+        "alfa": 0.764,
+        "media_palavra": 4.98,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "4": {
+        "score": 0.914,
+        "chars": 3319,
+        "alfa": 0.749,
+        "media_palavra": 5.45,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "5": {
+        "score": 0.922,
+        "chars": 2868,
+        "alfa": 0.764,
+        "media_palavra": 5.4,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "6": {
+        "score": 0.868,
+        "chars": 1420,
+        "alfa": 0.711,
+        "media_palavra": 5.26,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "7": {
+        "score": 0.976,
+        "chars": 4989,
+        "alfa": 0.791,
+        "media_palavra": 5.8,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "8": {
+        "score": 0.998,
+        "chars": 5326,
+        "alfa": 0.804,
+        "media_palavra": 5.98,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "9": {
+        "score": 0.998,
+        "chars": 5284,
+        "alfa": 0.799,
+        "media_palavra": 5.99,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "10": {
+        "score": 1.0,
+        "chars": 3539,
+        "alfa": 0.805,
+        "media_palavra": 6.23,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "11": {
+        "score": 0.969,
+        "chars": 1261,
+        "alfa": 0.761,
+        "media_palavra": 6.61,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "12": {
+        "score": 0.92,
+        "chars": 2993,
+        "alfa": 0.734,
+        "media_palavra": 5.66,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "13": {
+        "score": 0.951,
+        "chars": 3363,
+        "alfa": 0.756,
+        "media_palavra": 5.82,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "14": {
+        "score": 0.978,
+        "chars": 1655,
+        "alfa": 0.804,
+        "media_palavra": 5.74,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "15": {
+        "score": 0.739,
+        "chars": 198,
+        "alfa": 0.864,
+        "media_palavra": 8.45,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": "pouco_texto"
+      }
+    },
+    "tempo_s": 0.111,
+    "resumo": {
+      "total": 33,
+      "por_status": {
+        "APROVADA": 25,
+        "REVISAR": 8,
+        "INCOMPLETA": 0
+      },
+      "por_codigo": {
+        "elemento_visual": 8,
+        "elemento_visual_preservado": 8
+      }
+    }
+  },
+  "questoes": [
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q18",
+      "numero": 18,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 6,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Se hoje for uma segunda ou uma quarta-feira, Pedro terá aula de futebol ou natação. Quando Pedro tem aula de futebol ou natação, Jane o leva até a escolinha esportiva. Ao levar Pedro até a escolinha, Jane deixa de fazer o almoço e, se Jane não faz o almoço, Carlos não almoça em casa. Considerando-se a sequência de implicações lógicas acima apresentadas textualmente, se Carlos almoçou em casa hoje, então hoje",
+          "pagina": 6,
+          "bbox": [
+            28.35,
+            90.75,
+            286.22,
+            202.74
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "é terça, ou quinta ou sexta-feira, ou Jane não fez o almoço.",
+          "pagina": 6,
+          "bbox": [
+            28.35,
+            208.42,
+            286.24,
+            219.58
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "Pedro não teve aula de natação e não é segunda-feira.",
+          "pagina": 6,
+          "bbox": [
+            28.35,
+            236.42,
+            267.48,
+            247.58
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "Carlos levou Pedro até a escolinha para Jane fazer o almoço.",
+          "pagina": 6,
+          "bbox": [
+            28.35,
+            250.42,
+            286.21,
+            261.58
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "não é segunda, nem quarta, mas Pedro teve aula de apenas uma das modalidades esportivas.",
+          "pagina": 6,
+          "bbox": [
+            28.35,
+            278.42,
+            286.22,
+            289.58
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "não é segunda, Pedro não teve aulas, e Jane não fez o almoço.",
+          "pagina": 6,
+          "bbox": [
+            28.35,
+            306.42,
+            286.23,
+            317.58
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [],
+      "bbox": [
+        28.35,
+        75.84,
+        508.38,
+        466.15
+      ],
+      "qualidade_pagina": 0.868
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q19",
+      "numero": 19,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 6,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Se A e B são conjuntos quaisquer e C(A, B) = A − (A ∩ B), então C(A, B) é igual ao conjunto",
+          "pagina": 6,
+          "bbox": [
+            28.35,
+            361.42,
+            286.25,
+            387.58
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Ø",
+          "pagina": 6,
+          "bbox": [
+            28.35,
+            393.25,
+            53.14,
+            404.41
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "B",
+          "pagina": 6,
+          "bbox": [
+            28.35,
+            407.25,
+            54.81,
+            418.41
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "B − A",
+          "pagina": 6,
+          "bbox": [
+            28.35,
+            420.25,
+            71.42,
+            432.49
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "A − B ∩",
+          "pagina": 6,
+          "bbox": [
+            28.35,
+            434.25,
+            71.97,
+            446.49
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "(A",
+          "pagina": 6,
+          "bbox": [
+            28.35,
+            449.25,
+            55.36,
+            460.41
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [],
+      "bbox": [
+        28.35,
+        347.51,
+        286.25,
+        460.49
+      ],
+      "qualidade_pagina": 0.868
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q20",
+      "numero": 20,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 6,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Sejam P, Q e R conjuntos não vazios quaisquer para os quais são verdadeiras as seguintes premissas: premissa 1: P ∩ Q = Ø R premissa 2: Q ∩ Se a notação X indica o complementar do conjunto X, então tem-se que",
+          "pagina": 6,
+          "bbox": [
+            28.35,
+            491.25,
+            286.23,
+            580.92
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R P ∩",
+          "pagina": 6,
+          "bbox": [
+            28.35,
+            586.59,
+            55.36,
+            597.75
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "R ∩ Q ≠ Ø",
+          "pagina": 6,
+          "bbox": [
+            28.35,
+            600.34,
+            95.43,
+            611.75
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "R ∩ P ≠ Ø",
+          "pagina": 6,
+          "bbox": [
+            28.35,
+            614.34,
+            90.95,
+            625.75
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "Q ∩ P = Ø",
+          "pagina": 6,
+          "bbox": [
+            28.35,
+            628.59,
+            91.86,
+            641.17
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "P ∩ R ≠ Ø PROFISSIONAL DE NÍVEL SUPERIOR I ADMINISTRAÇÃO",
+          "pagina": 6,
+          "bbox": [
+            28.35,
+            642.59,
+            90.64,
+            653.75
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 6,
+          "bbox": [
+            0.0,
+            579.5,
+            262.5,
+            842.0
+          ],
+          "imagem_id": "p6-img1"
+        }
+      ],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [
+        "elemento_visual_preservado"
+      ],
+      "bbox": [
+        28.35,
+        476.35,
+        563.81,
+        834.42
+      ],
+      "qualidade_pagina": 0.868
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q21",
+      "numero": 21,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 7,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Para usufruir das vantagens da delegação de autoridade e dos benefícios de uma empresa descentralizada, um administrador deve adotar o seguinte procedimento:",
+          "pagina": 7,
+          "bbox": [
+            28.35,
+            115.28,
+            286.22,
+            151.64
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "manter as políticas e os procedimentos de forma pa- dronizada, sem variações entre os diversos departamentos da empresa, de modo a ter tempo para tomar decisões táticas e operacionais.",
+          "pagina": 7,
+          "bbox": [
+            28.35,
+            155.91,
+            283.45,
+            167.07
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "concentrar as decisões nos níveis superiores, de for- ma que elas sejam mais consistentes com os objetivos empresariais, facilitando, assim, a especialização e a qualificação da alta direção.",
+          "pagina": 7,
+          "bbox": [
+            28.35,
+            206.31,
+            283.44,
+            217.47
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "motivar os funcionários e fazê-los se comprometerem com tal delegação, independentemente de sua capacidade, de seu tempo e dos recursos necessários para o bom desempenho dessa tarefa.",
+          "pagina": 7,
+          "bbox": [
+            28.35,
+            256.71,
+            286.22,
+            267.87
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "permitir que as decisões sejam tomadas pelos pró- prios executores, que, em geral, têm mais informação sobre os problemas, mas sem perder a coordenação e o controle da situação.",
+          "pagina": 7,
+          "bbox": [
+            28.35,
+            307.11,
+            283.44,
+            318.27
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "aumentar o grau de formalização da organização, elaborando descrições explícitas de tarefas e flexibilizando os procedimentos referentes aos processos de trabalho.",
+          "pagina": 7,
+          "bbox": [
+            28.35,
+            357.51,
+            286.22,
+            368.67
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [],
+      "bbox": [
+        28.35,
+        101.77,
+        286.23,
+        406.47
+      ],
+      "qualidade_pagina": 0.976
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q22",
+      "numero": 22,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 7,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Para fazer diferença como líder, o gerente de RH de uma empresa defende a utilização do modelo de liderança situacional de Hersey e Blanchard. O argumento utilizado por esse gerente para justificar sua preferência é que a adoção desse modelo permite que seja(m)",
+          "pagina": 7,
+          "bbox": [
+            28.35,
+            433.11,
+            286.22,
+            510.11
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "favorecida a relação com os outros, baseando-se no charme, no magnetismo, na inspiração e na emoção para, dessa forma, inspirar confiança e administrar bem suas impressões.",
+          "pagina": 7,
+          "bbox": [
+            28.35,
+            514.38,
+            286.22,
+            525.54
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "valorizadas a presteza do funcionário e a sua disposi- ção para o desempenho de tarefas, bem como a sua capacidade de corresponder às expectativas, itens fundamentais na definição do estilo adequado de liderança.",
+          "pagina": 7,
+          "bbox": [
+            28.35,
+            564.78,
+            283.44,
+            575.94
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "demonstradas a visão e a missão organizacionais de forma clara em termos de ações e propósitos, não apenas verbalmente como também através de seu comportamento.",
+          "pagina": 7,
+          "bbox": [
+            28.35,
+            627.78,
+            286.21,
+            638.94
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "feitas mudanças positivas no modo como as organiza- ções e as pessoas conduzem suas atividades, gerando, assim, melhores resultados para a organização.",
+          "pagina": 7,
+          "bbox": [
+            28.35,
+            678.18,
+            283.44,
+            689.34
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "utilizados estilos iguais com o mesmo subordinado, quando ele estiver executando tarefas diferentes, uma vez que há um estilo único de liderança para todos os propósitos.",
+          "pagina": 7,
+          "bbox": [
+            28.35,
+            715.98,
+            286.21,
+            727.14
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 7,
+          "bbox": [
+            0.0,
+            579.5,
+            262.5,
+            842.0
+          ],
+          "imagem_id": "p7-img1"
+        }
+      ],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [
+        "elemento_visual_preservado"
+      ],
+      "bbox": [
+        28.35,
+        419.61,
+        286.23,
+        764.94
+      ],
+      "qualidade_pagina": 0.976
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q23",
+      "numero": 23,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 7,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Algumas teorias de motivação ajudam no gerenciamento do clima organizacional. Com o objetivo de motivar os funcionários de uma empresa, optou-se pela aplicação de uma delas, que é a teoria",
+          "pagina": 7,
+          "bbox": [
+            311.81,
+            89.05,
+            569.68,
+            139.94
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "X e Y de Frederick Herzberg, que postula a melhoria do salário, dos benefícios, das condições de trabalho, além da implementação de políticas gerenciais que favoreçam as relações interpessoais.",
+          "pagina": 7,
+          "bbox": [
+            311.81,
+            143.92,
+            569.69,
+            155.08
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "da Equidade, que propõe a eliminação do programa de remuneração flexível da organização, desvinculando o plano de participação de lucros dos resultados da avaliação de desempenho.",
+          "pagina": 7,
+          "bbox": [
+            311.81,
+            193.12,
+            569.67,
+            204.28
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "da Fixação de Objetivos, que deixa claro que cabe a cada funcionário fazer o melhor possível e dar o melhor de si no desempenho de um trabalho, cancelando as reuniões mensais de feedback.",
+          "pagina": 7,
+          "bbox": [
+            311.81,
+            242.32,
+            569.68,
+            253.48
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "da Avaliação Cognitiva, que associa recompensas externas, tais como remuneração pelo esforço, a comportamentos já recompensados intrinsecamente.",
+          "pagina": 7,
+          "bbox": [
+            311.81,
+            291.52,
+            569.68,
+            302.68
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "das Expectativas, que sustenta a ideia de que a mo- tivação do funcionário depende do grau em que as recompensas da organização satisfazem suas necessidades individuais e do grau em que elas são interes- santes e valorizadas.",
+          "pagina": 7,
+          "bbox": [
+            311.81,
+            328.42,
+            566.91,
+            339.58
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [],
+      "bbox": [
+        311.81,
+        75.84,
+        569.69,
+        388.78
+      ],
+      "qualidade_pagina": 0.976
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q24",
+      "numero": 24,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 7,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Em 28/03/2012, o Senado Federal aprovou, em votação simbólica, o novo modelo de previdência do Servidor Público Federal. Com base no texto do Projeto de Lei da Câmara (PLC) no 2 de 2012, esse modelo acaba com a garantia de aposentadoria integral a servidores que recebam acima do teto do Regime Geral da Previdência Social, ou seja, acima de R$ 3.916,20. De acordo com esse novo modelo, ficou estipulado que o(s)",
+          "pagina": 7,
+          "bbox": [
+            311.81,
+            414.52,
+            569.69,
+            526.91
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "servidor que ganhar menos de R$ 3.916,20 e desejar conquistar o direito a uma previdência complementar deverá contribuir com o fundo de pensão do Poder para o qual trabalha e solicitar a devida contrapartida da União.",
+          "pagina": 7,
+          "bbox": [
+            311.81,
+            530.89,
+            569.68,
+            542.05
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "contracheque do servidor terá desconto de 11% sobre R$ 3.916,20, e a contrapartida do empregador será limitada a 15% da parte do salário que exceder esse valor.",
+          "pagina": 7,
+          "bbox": [
+            311.81,
+            592.39,
+            569.68,
+            603.55
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "novo regime previdenciário será obrigatório para to- dos os servidores do serviço público brasileiro, independentemente da data e do regime de contratação.",
+          "pagina": 7,
+          "bbox": [
+            311.81,
+            641.59,
+            566.9,
+            652.75
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "atuais servidores e aqueles que ingressarem no ser- viço público até o dia anterior à entrada em vigor do novo regime não poderão optar por ele.",
+          "pagina": 7,
+          "bbox": [
+            311.81,
+            678.49,
+            566.89,
+            689.65
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "atuais servidores poderão migrar para o novo mode- lo e terão direito a receber, quando se aposentarem, uma parcela referente ao período em que contribuí-",
+          "pagina": 7,
+          "bbox": [
+            311.81,
+            715.39,
+            566.89,
+            726.55
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [],
+      "bbox": [
+        311.81,
+        401.31,
+        569.69,
+        751.15
+      ],
+      "qualidade_pagina": 0.976
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q25",
+      "numero": 25,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 8,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Dentro da limitação da racionalidade da tomada de decisões, a solução final vai representar uma escolha satisfatória, e não a ideal. ROBBINS, Stephen. Comportamento Organizacional. São Paulo: Pearson Prentice Hall, 2002. Essa proposição constata que",
+          "pagina": 8,
+          "bbox": [
+            28.35,
+            88.75,
+            277.71,
+            163.91
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o tomador de decisões deve ter todas as informações em relação à situação da decisão, para poder identificar os critérios e as alternativas relevantes.",
+          "pagina": 8,
+          "bbox": [
+            28.35,
+            167.89,
+            286.22,
+            179.05
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "os critérios específicos de decisão são constantes, e os pesos atribuídos a eles são estáveis no decorrer do tempo.",
+          "pagina": 8,
+          "bbox": [
+            28.35,
+            204.79,
+            286.23,
+            215.95
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "os tomadores de decisões fazem uso ilimitado de sua criatividade e de sua capacidade de inovação dentro de uma organização.",
+          "pagina": 8,
+          "bbox": [
+            28.35,
+            241.69,
+            286.22,
+            252.85
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "as pessoas tomam decisões construindo modelos simplificados que extraem os aspectos essenciais dos problemas, sem capturar toda a sua complexidade.",
+          "pagina": 8,
+          "bbox": [
+            28.35,
+            278.59,
+            286.21,
+            289.75
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "boa parte das decisões tomadas no mundo real segue o modelo racional em que as escolhas são consistentes e têm seu valor maximizado.",
+          "pagina": 8,
+          "bbox": [
+            28.35,
+            315.49,
+            286.22,
+            326.65
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [],
+      "bbox": [
+        28.35,
+        75.84,
+        286.23,
+        351.25
+      ],
+      "qualidade_pagina": 0.998
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q26",
+      "numero": 26,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 8,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Um ato administrativo - ato jurídico que decorre do exercício da função administrativa, sob um regime jurídico de direito público - pode ser invalidado mediante anulação, revogação e convalidação. Nesse sentido, verifica-se que a convalidação de um ato administrativo consiste em",
+          "pagina": 8,
+          "bbox": [
+            28.35,
+            376.99,
+            286.21,
+            452.48
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ato produzido pela Administração Pública, para suprir vícios sanáveis em um ato ilegal, com efeitos retroativos ao momento de sua expedição, em decisão na qual se evidencie não acarretar lesão ao interesse público nem prejuízo a terceiros.",
+          "pagina": 8,
+          "bbox": [
+            28.35,
+            456.46,
+            286.21,
+            467.62
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "extinção do ato administrativo discricionário, por ques- tão de mérito, feita pela Administração Pública, preservando os efeitos produzidos no passado (efeitos ex nunc).",
+          "pagina": 8,
+          "bbox": [
+            28.35,
+            517.96,
+            283.44,
+            529.12
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "extinção do ato administrativo por motivo de ilegali- dade, feita pela Administração Pública ou pelo Poder Judiciário, produzindo uma eficácia retroativa (efeitos ex tunc).",
+          "pagina": 8,
+          "bbox": [
+            28.35,
+            567.16,
+            283.44,
+            578.32
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "submissão a um regime jurídico de direito público de presunção de legitimidade (conformidade do ato com o ordenamento), veracidade (presumem-se verdadeiros os fatos alegados pela Administração), imperativi- dade e autoexecutoriedade.",
+          "pagina": 8,
+          "bbox": [
+            28.35,
+            616.36,
+            286.21,
+            627.52
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "vinculação, quando a lei estabelece que, perante cer- tas condições, a Administração deve agir sem liberdade de escolha e na discricionariedade, quando a lei",
+          "pagina": 8,
+          "bbox": [
+            28.35,
+            677.86,
+            283.43,
+            689.02
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 8,
+          "bbox": [
+            0.0,
+            579.5,
+            262.5,
+            842.0
+          ],
+          "imagem_id": "p8-img1"
+        }
+      ],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [
+        "elemento_visual_preservado"
+      ],
+      "bbox": [
+        28.35,
+        363.78,
+        286.22,
+        713.62
+      ],
+      "qualidade_pagina": 0.998
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q27",
+      "numero": 27,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 8,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Segundo Michel Porter, podem-se identificar algumas estratégias genéricas potencialmente bem sucedidas caso se queira obter um desempenho melhor que os competidores na indústria, como, por exemplo: Liderança em Custo, Diferenciação e Enfoque. Nesse sentido, sobre as estratégicas genéricas, constata-se que a",
+          "pagina": 8,
+          "bbox": [
+            311.81,
+            88.45,
+            569.68,
+            172.64
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "posição de liderança em custo, para ser alcançada, normalmente necessita de market share significativo, que traga ganhos de escala, ou outras vantagens, entre as quais o acesso privilegiado à matéria-prima.",
+          "pagina": 8,
+          "bbox": [
+            311.81,
+            176.02,
+            569.68,
+            187.18
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "característica única dos produtos ou serviços em uma estratégia de diferenciação também permite a obtenção de menores margens, aumentando a necessida- de de adoção de uma posição de baixo custo.",
+          "pagina": 8,
+          "bbox": [
+            311.81,
+            222.82,
+            569.69,
+            233.98
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "estratégia de diferenciação implica que a firma deve ignorar custos para reforçar a sua posição competitiva, já que a liderança em custo não é uma ação do seu planejamento.",
+          "pagina": 8,
+          "bbox": [
+            311.81,
+            269.62,
+            569.68,
+            280.78
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "estratégia de liderança em custo e a estratégia de en- foque têm como meta atingir seus objetivos em toda a indústria; por outro lado, a estratégia de diferenciação é construída visando a atender um alvo em particular.",
+          "pagina": 8,
+          "bbox": [
+            311.81,
+            316.42,
+            566.91,
+            327.58
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "diferenciação dificulta a obtenção de vantagens com- petitivas, porque cria lealdade do consumidor à marca, o que resulta em maior sensibilidade ao preço.",
+          "pagina": 8,
+          "bbox": [
+            311.81,
+            363.22,
+            566.9,
+            374.38
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [],
+      "bbox": [
+        311.81,
+        75.84,
+        569.7,
+        397.78
+      ],
+      "qualidade_pagina": 0.998
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q28",
+      "numero": 28,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 8,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A auditoria no setor público tem por finalidade avaliar a gestão pública pelos processos e resultados gerenciais, no intuito de corrigir os desperdícios, a improbidade, a negligência e a omissão. Para o planejamento e o gerenciamento da auditoria os auditores devem elaborar",
+          "pagina": 8,
+          "bbox": [
+            311.81,
+            421.72,
+            569.68,
+            494.21
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o orçamento que lhes foi destinado na Lei Orçamen- tária Anual, utilizando-o para realizar os pagamentos de energia, limpeza do prédio, vigilância, manutenção de computadores, diárias, veículos, mesas, cadeiras e outros equipamentos.",
+          "pagina": 8,
+          "bbox": [
+            311.81,
+            497.59,
+            566.9,
+            508.75
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "os procedimentos de auditoria através de testes de observância visando à obtenção de evidências quanto à suficiência, à exatidão e à validação dos dados produzidos pelos sistemas contábeis e administrativos da entidade.",
+          "pagina": 8,
+          "bbox": [
+            311.81,
+            556.09,
+            569.69,
+            567.25
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "os procedimentos de auditoria através de testes subs- tantivos, visando à obtenção de razoável segurança de que os procedimentos de controle interno estabelecidos pela Administração estão em funcionamento e cumprimento efetivos.",
+          "pagina": 8,
+          "bbox": [
+            311.81,
+            614.59,
+            566.91,
+            625.75
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "um plano estratégico da auditoria que consiste no modo como ela será executada, selecionando os seus procedimentos, as suas técnicas, limitações e fontes de informação.",
+          "pagina": 8,
+          "bbox": [
+            311.81,
+            673.09,
+            569.68,
+            684.25
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "um planejamento operacional da auditoria que envol- ve tarefas, tais como a de verificar se a prestação de contas de um convênio foi elaborada e apresentada, conforme estabelecido no termo de convênio.",
+          "pagina": 8,
+          "bbox": [
+            311.81,
+            719.89,
+            566.89,
+            731.05
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [],
+      "bbox": [
+        311.81,
+        409.11,
+        569.7,
+        766.45
+      ],
+      "qualidade_pagina": 0.998
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q29",
+      "numero": 29,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 9,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "O conceito de qualidade é conhecido há muitos anos, mas, somente a partir da década de 90, a qualidade é abordada com uma visão global, como uma função imprescindível para o sucesso estratégico de uma organização. Em virtude de tal realidade, surgiram no mundo corporativo inúmeras técnicas facilitadoras, além de normas e cer- tificações, todas com o objetivo de ajudar as organizações na busca da qualidade. Nesse sentido, sobre as principais ferramentas para a busca da qualidade, constata-se que o(a)",
+          "pagina": 9,
+          "bbox": [
+            28.35,
+            88.85,
+            286.22,
+            211.74
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Benchmarking é uma técnica utilizada para auxiliar uma equipe a gerar ou criar diversas ideias no menor espaço de tempo possível.",
+          "pagina": 9,
+          "bbox": [
+            28.35,
+            215.52,
+            286.22,
+            226.68
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "Diagrama de Causa e Efeito é um gráfico de barras verticais que permite determinar quais problemas resolver e qual a prioridade para tal.",
+          "pagina": 9,
+          "bbox": [
+            28.35,
+            251.82,
+            286.22,
+            262.98
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "programa 5S é um programa de educação que dá ên- fase à prática de organização, ordenação, limpeza, conservação e disciplina.",
+          "pagina": 9,
+          "bbox": [
+            28.35,
+            288.12,
+            283.44,
+            299.28
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "ciclo PDCA define o problema de forma clara e obje- tiva e inicia a construção de um fluxo circular com as raízes dos problemas.",
+          "pagina": 9,
+          "bbox": [
+            28.35,
+            324.42,
+            283.43,
+            335.58
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "lista de verificação deve ser aplicada quando for ne- cessário orientar a preparação e a execução de atividades planejadas, visando ao seu melhor desenvol- vimento.",
+          "pagina": 9,
+          "bbox": [
+            28.35,
+            360.72,
+            283.43,
+            371.88
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [],
+      "bbox": [
+        28.35,
+        75.84,
+        286.22,
+        408.18
+      ],
+      "qualidade_pagina": 0.998
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q30",
+      "numero": 30,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 9,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Como o planejamento é um processo de decisão, os passos importantes seguidos durante o planejamento formal são similares aos passos básicos do processo de decisão. Nesse sentido, a correspondência entre os passos do planejamento e os estágios do processo de tomada de decisão permite afirmar que a(o)",
+          "pagina": 9,
+          "bbox": [
+            28.35,
+            433.32,
+            286.22,
+            507.81
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "seleção de metas e planos de um processo de pla- nejamento corresponde à implementação da decisão, já que determina a atribuição da responsabilidade por cada passo.",
+          "pagina": 9,
+          "bbox": [
+            28.35,
+            511.59,
+            283.44,
+            522.75
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "fase de gerar objetivos alternativos que possam ser buscados no futuro e os planos alternativos que possam ser utilizados para atingir esses objetivos corres- pondem ao estágio do processo de decisão de avaliação de alternativas.",
+          "pagina": 9,
+          "bbox": [
+            28.35,
+            559.99,
+            286.22,
+            571.15
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "avaliação das vantagens, das desvantagens e dos efeitos potenciais de cada objetivo e de cada plano alternativo corresponde ao estágio de identificação e de diagnóstico do problema em um processo de decisão.",
+          "pagina": 9,
+          "bbox": [
+            28.35,
+            620.49,
+            286.21,
+            631.65
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "planejamento inicia-se com uma análise situacional que corresponde ao estágio da tomada de decisão de elaboração de soluções alternativas, o que é defendido pela abordagem contingencial.",
+          "pagina": 9,
+          "bbox": [
+            28.35,
+            668.89,
+            286.21,
+            680.05
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "processo de monitoramento e de controle do plane- jamento formal corresponde ao estágio do processo decisório de avaliação da decisão que coleta informações sobre o quão bem a decisão está operando.",
+          "pagina": 9,
+          "bbox": [
+            28.35,
+            717.29,
+            283.43,
+            728.45
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 9,
+          "bbox": [
+            0.0,
+            579.5,
+            262.5,
+            842.0
+          ],
+          "imagem_id": "p9-img1"
+        }
+      ],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [
+        "elemento_visual_preservado"
+      ],
+      "bbox": [
+        28.35,
+        420.31,
+        286.22,
+        764.75
+      ],
+      "qualidade_pagina": 0.998
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q31",
+      "numero": 31,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 9,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Uma empresa de serviços deseja aplicar os Princípios de Deming referentes à qualidade para melhorar sua produtividade. Para tanto, a empresa incentivou a(o)",
+          "pagina": 9,
+          "bbox": [
+            311.81,
+            88.35,
+            569.68,
+            137.14
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "constância de propósitos para a melhoria do serviço, objetivando, desse modo, tornar-se competitiva e manter-se em atividade.",
+          "pagina": 9,
+          "bbox": [
+            311.81,
+            140.42,
+            569.68,
+            151.58
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "prática da inspeção em massa, introduzindo a qualidade no serviço, desde o seu primeiro estágio.",
+          "pagina": 9,
+          "bbox": [
+            311.81,
+            175.22,
+            569.69,
+            186.38
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "avaliação anual de desempenho e de mérito, bem como a avaliação da administração por objetivos.",
+          "pagina": 9,
+          "bbox": [
+            311.81,
+            198.42,
+            569.68,
+            209.58
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "adoção de metas para a mão de obra, as quais exijam nível zero de falhas, estabelecendo, assim, novos níveis de produtividade.",
+          "pagina": 9,
+          "bbox": [
+            311.81,
+            221.62,
+            569.69,
+            232.78
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "processo de administração por objetivos numéricos e o processo de administração por cifras.",
+          "pagina": 9,
+          "bbox": [
+            311.81,
+            256.42,
+            569.68,
+            267.58
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [],
+      "bbox": [
+        311.81,
+        75.84,
+        569.69,
+        279.18
+      ],
+      "qualidade_pagina": 0.998
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q32",
+      "numero": 32,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 9,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Na Lei no 8.429/1992, são apresentadas várias ações que constituem atos de improbidade administrativa que atentam contra os princípios da administração pública. Essas ações enfatizam que os agentes públicos de qualquer nível ou hierarquia são obrigados a velar pela estrita observância dos seguintes princípios:",
+          "pagina": 9,
+          "bbox": [
+            311.81,
+            301.54,
+            569.69,
+            374.81
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "legalidade, impessoalidade, moralidade e publicidade no trato dos assuntos que lhes são afetos.",
+          "pagina": 9,
+          "bbox": [
+            311.81,
+            378.09,
+            569.66,
+            389.25
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "confiança, comprometimento, motivação, equidade e justiça no trato com Autarquias, Fundações Públicas, Empresas Públicas e Sociedades de Economia Mista.",
+          "pagina": 9,
+          "bbox": [
+            311.81,
+            401.29,
+            569.68,
+            412.45
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "moralidade, confiança, sinceridade, sustentabilidade, honestidade e governança corporativa.",
+          "pagina": 9,
+          "bbox": [
+            311.81,
+            436.09,
+            569.68,
+            447.25
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "transparência, moralidade, imparcialidade, confiança, justiça e respeito aos cidadãos.",
+          "pagina": 9,
+          "bbox": [
+            311.81,
+            459.29,
+            569.67,
+            470.45
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "respeito aos cidadãos, legalidade, motivação, equida- de e justiça no trato com o patrimônio público.",
+          "pagina": 9,
+          "bbox": [
+            311.81,
+            482.49,
+            566.9,
+            493.65
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [],
+      "bbox": [
+        311.81,
+        290.31,
+        569.69,
+        505.25
+      ],
+      "qualidade_pagina": 0.998
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q33",
+      "numero": 33,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 9,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A moderna Teoria da Administração, baseada na análise sistêmica, diferentemente da visão clássica, tem como característica o fato de ter um(a)",
+          "pagina": 9,
+          "bbox": [
+            311.81,
+            528.89,
+            569.69,
+            563.25
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "enfoque multimotivacional, que justifica a existência da organização na necessidade de seus participantes satisfazerem um objetivo único, como, por exemplo, o lucro.",
+          "pagina": 9,
+          "bbox": [
+            311.81,
+            566.52,
+            569.68,
+            577.68
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "sistema adaptativo, que traz como consequência uma focalização nos seus resultados, em vez da ênfase sobre o processo.",
+          "pagina": 9,
+          "bbox": [
+            311.81,
+            612.92,
+            569.7,
+            624.08
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "abordagem dinâmica que desloca a ênfase da orga- nização na estrutura e que adiciona a ênfase sobre o processo de interação entre as partes que ocorrem dentro da estrutura.",
+          "pagina": 9,
+          "bbox": [
+            311.81,
+            647.72,
+            566.9,
+            658.88
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "abordagem probabilística, demonstrando que muitas variáveis podem ser explicadas com base na certeza e na racionalidade estatística.",
+          "pagina": 9,
+          "bbox": [
+            311.81,
+            694.12,
+            569.68,
+            705.28
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "abordagem normativa e prescritiva, que sugere o que e como fazer para monitorar a escolha dos objetivos e métodos da tomada de decisão. PROFISSIONAL DE NÍVEL SUPERIOR I ADMINISTRAÇÃO",
+          "pagina": 9,
+          "bbox": [
+            311.81,
+            728.92,
+            569.68,
+            740.08
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [],
+      "bbox": [
+        293.73,
+        516.38,
+        569.7,
+        834.42
+      ],
+      "qualidade_pagina": 0.998
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q34",
+      "numero": 34,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 10,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Em seus estudos referentes ao impacto do ambiente nas organizações, Burns e Stalker ficaram impressionados com os métodos e os procedimentos administrativos nitidamente diferentes que foram encontrados. Eles classificaram as organizações pesquisadas em dois tipos: as mecanísticas e as orgânicas. Verifica-se que as organizações orgânicas apresentam um(a)",
+          "pagina": 10,
+          "bbox": [
+            28.35,
+            88.65,
+            569.66,
+            138.34
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "predomínio da interação vertical sobre a lateral e uma amplitude de controle do supervisor mais ampla.",
+          "pagina": 10,
+          "bbox": [
+            28.35,
+            141.92,
+            501.31,
+            153.08
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "amplitude de controle do supervisor mais estreita e uma confiança maior  nas regras e nos procedimentos formais.",
+          "pagina": 10,
+          "bbox": [
+            28.35,
+            153.82,
+            552.99,
+            164.98
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "estrutura burocrática assentada em minuciosa divisão do trabalho, com cargos ocupados por especialistas com atri- buições perfeitamente distribuídas.",
+          "pagina": 10,
+          "bbox": [
+            28.35,
+            165.72,
+            566.87,
+            176.88
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "confiança maior nas comunicações e nos cargos, continuamente redefinidos por interação com outros indivíduos participantes da tarefa.",
+          "pagina": 10,
+          "bbox": [
+            28.35,
+            189.52,
+            569.65,
+            200.68
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "confiança maior nas regras e nos procedimentos formais, além de um predomínio da interação vertical entre superior e subordinado.",
+          "pagina": 10,
+          "bbox": [
+            28.35,
+            213.32,
+            569.66,
+            224.48
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [],
+      "bbox": [
+        28.35,
+        75.84,
+        569.66,
+        236.38
+      ],
+      "qualidade_pagina": 1.0
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q35",
+      "numero": 35,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 10,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Uma organização é produtiva quando consegue atingir seus objetivos, transformando entradas em resultados ao mais baixo custo possível. Assim sendo, a produtividade implica preocupação tanto com a eficiência quanto com a eficácia organizacional. Nesse sentido, a eficácia organizacional",
+          "pagina": 10,
+          "bbox": [
+            28.35,
+            260.92,
+            569.65,
+            310.61
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "é a proporção entre o resultado efetivo alcançado e os recursos necessários para alcançá-lo.",
+          "pagina": 10,
+          "bbox": [
+            28.35,
+            314.19,
+            458.33,
+            325.35
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "é alcançada por meio da racionalização do trabalho do funcionário e pelo somatório da eficiência individual.",
+          "pagina": 10,
+          "bbox": [
+            28.35,
+            326.09,
+            522.25,
+            337.25
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "é obtida, segundo a visão Taylorista, quando uma organização domina as técnicas da Administração Científica.",
+          "pagina": 10,
+          "bbox": [
+            28.35,
+            337.99,
+            537.63,
+            349.15
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "depende da análise que o gerente faz de cada situação específica, com base na análise das contingências, para que possa tomar decisões que justifiquem os seus resultados.",
+          "pagina": 10,
+          "bbox": [
+            28.35,
+            349.89,
+            569.64,
+            361.05
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "visa ao bom aproveitamento de recursos e a uma boa relação entre custo e benefício, ou seja, a obter os resultados esperados com os menores custos e com perdas reduzidas.",
+          "pagina": 10,
+          "bbox": [
+            28.35,
+            373.69,
+            569.66,
+            384.85
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [],
+      "bbox": [
+        28.35,
+        248.11,
+        569.66,
+        396.75
+      ],
+      "qualidade_pagina": 1.0
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q36",
+      "numero": 36,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 10,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Em virtude da concorrência global e da percepção de que os níveis de qualidade não são suficientes, algumas organizações adotaram o método de Gerenciamento da Qualidade Total (GQT). Os princípios básicos associados ao GQT envolvem a(o)",
+          "pagina": 10,
+          "bbox": [
+            28.35,
+            421.29,
+            569.64,
+            459.08
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "implantação, dentro das organizações, de equipes de trabalho autodirigidas (ETA), plenamente responsáveis por criar um produto específico.",
+          "pagina": 10,
+          "bbox": [
+            28.35,
+            462.66,
+            569.66,
+            473.82
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "manutenção do compromisso de jamais estar satisfeito, do “muito bom” nunca ser o suficiente na busca da melhoria contínua.",
+          "pagina": 10,
+          "bbox": [
+            28.35,
+            486.46,
+            569.66,
+            497.62
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "eliminação da necessidade de algumas posições de supervisão, à medida que os funcionários assumem maiores responsabilidades.",
+          "pagina": 10,
+          "bbox": [
+            28.35,
+            510.26,
+            569.63,
+            521.42
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "criação de um sistema de remuneração dos empregados, baseado nas qualificações, segundo demonstração de pro- ficiência em uma determinada tarefa.",
+          "pagina": 10,
+          "bbox": [
+            28.35,
+            534.06,
+            566.86,
+            545.22
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "favorecimento das reuniões em equipe e da rotatividade obrigatória de cargos para que os funcionários obtenham co- nhecimento de um conjunto mais amplo de tarefas.",
+          "pagina": 10,
+          "bbox": [
+            28.35,
+            557.86,
+            566.85,
+            569.02
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [],
+      "bbox": [
+        28.35,
+        408.48,
+        569.66,
+        580.92
+      ],
+      "qualidade_pagina": 1.0
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q37",
+      "numero": 37,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 10,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Uma pesquisa gerou um conjunto de valores tais que • a média de todos os valores é 50; • a soma dos quadrados dos valores é 150.000; • o tamanho da população é 50. Se de cada um dos valores for subtraída a média, e, em seguida, o resultado de cada subtração for dividido por 10, obtém- -se um novo conjunto de valores. A variância desses valores transformados é",
+          "pagina": 10,
+          "bbox": [
+            28.35,
+            605.46,
+            566.89,
+            702.19
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4,5",
+          "pagina": 10,
+          "bbox": [
+            28.35,
+            705.77,
+            58.36,
+            716.92
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "5",
+          "pagina": 10,
+          "bbox": [
+            28.35,
+            717.66,
+            50.02,
+            728.82
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "30",
+          "pagina": 10,
+          "bbox": [
+            28.35,
+            729.57,
+            56.13,
+            740.72
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "45",
+          "pagina": 10,
+          "bbox": [
+            28.35,
+            741.47,
+            56.13,
+            752.62
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "50 PROFISSIONAL DE NÍVEL SUPERIOR I ADMINISTRAÇÃO",
+          "pagina": 10,
+          "bbox": [
+            28.35,
+            753.36,
+            55.58,
+            764.52
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 10,
+          "bbox": [
+            0.0,
+            579.5,
+            262.5,
+            842.0
+          ],
+          "imagem_id": "p10-img1"
+        }
+      ],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [
+        "elemento_visual_preservado"
+      ],
+      "bbox": [
+        28.35,
+        592.65,
+        566.89,
+        834.42
+      ],
+      "qualidade_pagina": 1.0
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q38",
+      "numero": 38,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 11,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "O gráfico a seguir apresenta o número de acidentes sofridos pelos empregados de uma empresa nos últimos 12 meses e a frequência relativa. A mediana menos a média do número de acidentes é",
+          "pagina": 11,
+          "bbox": [
+            28.35,
+            88.75,
+            569.65,
+            364.85
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1,4",
+          "pagina": 11,
+          "bbox": [
+            28.35,
+            368.52,
+            69.48,
+            379.68
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "0,4",
+          "pagina": 11,
+          "bbox": [
+            28.35,
+            380.52,
+            69.48,
+            391.68
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "0",
+          "pagina": 11,
+          "bbox": [
+            28.35,
+            392.52,
+            67.13,
+            403.68
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "− 0,4",
+          "pagina": 11,
+          "bbox": [
+            28.35,
+            403.52,
+            69.95,
+            415.76
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "− 1,4",
+          "pagina": 11,
+          "bbox": [
+            28.35,
+            415.52,
+            66.34,
+            427.76
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [],
+      "bbox": [
+        28.35,
+        75.84,
+        569.65,
+        427.76
+      ],
+      "qualidade_pagina": 0.969
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q39",
+      "numero": 39,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 11,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "O Comitê de Pronunciamentos Contábeis especifica que a entidade deve elaborar suas demonstrações contábeis utilizando o regime de competência, EXCETO a Demonstração do(a)",
+          "pagina": 11,
+          "bbox": [
+            28.35,
+            453.72,
+            569.64,
+            476.88
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Balanço Patrimonial",
+          "pagina": 11,
+          "bbox": [
+            28.35,
+            480.56,
+            134.28,
+            491.72
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "Fluxo de Caixa",
+          "pagina": 11,
+          "bbox": [
+            28.35,
+            492.56,
+            112.05,
+            503.72
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "Valor Adicionado",
+          "pagina": 11,
+          "bbox": [
+            28.35,
+            504.56,
+            119.65,
+            515.72
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "Resultado do Exercício",
+          "pagina": 11,
+          "bbox": [
+            28.35,
+            516.56,
+            148.17,
+            527.72
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "Mutação do Patrimônio Líquido",
+          "pagina": 11,
+          "bbox": [
+            28.35,
+            528.56,
+            183.76,
+            539.72
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [],
+      "bbox": [
+        28.35,
+        440.82,
+        569.64,
+        539.72
+      ],
+      "qualidade_pagina": 0.969
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q40",
+      "numero": 40,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 11,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A legislação tributária brasileira apresenta tributos calculados sobre o lucro e sobre a receita. Em uma empresa que vende serviços de instalações elétricas, o imposto que incide sobre a receita é o",
+          "pagina": 11,
+          "bbox": [
+            28.35,
+            565.76,
+            488.55,
+            591.75
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ICMS",
+          "pagina": 11,
+          "bbox": [
+            28.35,
+            595.43,
+            70.36,
+            606.59
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "IRPJ",
+          "pagina": 11,
+          "bbox": [
+            28.35,
+            607.43,
+            67.03,
+            618.59
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "PIS",
+          "pagina": 11,
+          "bbox": [
+            28.35,
+            619.43,
+            61.47,
+            630.59
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "COFINS",
+          "pagina": 11,
+          "bbox": [
+            28.35,
+            631.43,
+            85.91,
+            642.59
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "ISSQN",
+          "pagina": 11,
+          "bbox": [
+            28.35,
+            643.43,
+            76.48,
+            654.59
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [],
+      "bbox": [
+        28.35,
+        552.85,
+        488.55,
+        654.59
+      ],
+      "qualidade_pagina": 0.969
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q41",
+      "numero": 41,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 11,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "O índice que evidencia se os recursos financeiros aplicados no Ativo Circulante e no Ativo Realizável a Longo Prazo são suficientes para cobrir as obrigações totais é denominado Índice de Liquidez",
+          "pagina": 11,
+          "bbox": [
+            28.35,
+            680.63,
+            569.65,
+            703.79
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Corrente",
+          "pagina": 11,
+          "bbox": [
+            28.35,
+            707.46,
+            84.26,
+            718.62
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "Geral",
+          "pagina": 11,
+          "bbox": [
+            28.35,
+            719.46,
+            72.59,
+            730.62
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "Imediata",
+          "pagina": 11,
+          "bbox": [
+            28.35,
+            731.46,
+            86.48,
+            742.62
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "Não Corrente",
+          "pagina": 11,
+          "bbox": [
+            28.35,
+            743.46,
+            108.15,
+            754.62
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "Seca PROFISSIONAL DE NÍVEL SUPERIOR I ADMINISTRAÇÃO",
+          "pagina": 11,
+          "bbox": [
+            28.35,
+            755.46,
+            68.15,
+            766.62
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 11,
+          "bbox": [
+            0.0,
+            579.5,
+            262.5,
+            842.0
+          ],
+          "imagem_id": "p11-img1"
+        }
+      ],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [
+        "elemento_visual_preservado"
+      ],
+      "bbox": [
+        28.35,
+        667.72,
+        569.65,
+        834.42
+      ],
+      "qualidade_pagina": 0.969
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q42",
+      "numero": 42,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 12,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "O quadro mostra as informações sobre os produtos 1 e 2, no mês de abril de 2012. Considere como base de rateio as horas máquinas. Preço de venda Produto Produto 1 Produto 2 O valor total do custo indireto de fabricação, em reais, do produto 1, sabendo-se que o custo indireto total é de R$ 35.000,00, é",
+          "pagina": 12,
+          "bbox": [
+            28.35,
+            88.75,
+            569.67,
+            217.83
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "29,17",
+          "pagina": 12,
+          "bbox": [
+            28.35,
+            221.31,
+            89.83,
+            232.47
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "700,00",
+          "pagina": 12,
+          "bbox": [
+            28.35,
+            233.11,
+            89.83,
+            244.27
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "14.583,00",
+          "pagina": 12,
+          "bbox": [
+            28.35,
+            244.91,
+            89.83,
+            256.07
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "20.419,00",
+          "pagina": 12,
+          "bbox": [
+            28.35,
+            256.71,
+            89.83,
+            267.87
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "35.000,00",
+          "pagina": 12,
+          "bbox": [
+            28.35,
+            268.51,
+            89.84,
+            279.67
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [],
+      "bbox": [
+        28.35,
+        75.84,
+        569.67,
+        279.67
+      ],
+      "qualidade_pagina": 0.92
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q43",
+      "numero": 43,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 12,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "O orçamento pode ser definido como a expressão quantitativa de um plano futuro de ação da administração para dado período. Nesse contexto, a teoria tipifica maneiras diferentes de constituir e utilizar essa ferramenta. Associe os tipos de orçamento à sua descrição, apresentada a seguir. I - Orçamento Base Zero II - Orçamento Contínuo III - Orçamento Kaizen As associações corretas são:",
+          "pagina": 12,
+          "bbox": [
+            28.35,
+            303.91,
+            569.66,
+            457.77
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "I - P , II - S , III  - R",
+          "pagina": 12,
+          "bbox": [
+            28.35,
+            461.05,
+            159.57,
+            472.21
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "I - R , II - Q , III  - S",
+          "pagina": 12,
+          "bbox": [
+            28.35,
+            472.65,
+            159.02,
+            483.81
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "I -  R , II - P , III  - Q",
+          "pagina": 12,
+          "bbox": [
+            28.35,
+            484.25,
+            160.13,
+            495.41
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "I - S , II - P , III  - Q",
+          "pagina": 12,
+          "bbox": [
+            28.35,
+            495.85,
+            160.13,
+            507.01
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "I - S , II - R , III  - P",
+          "pagina": 12,
+          "bbox": [
+            28.35,
+            507.45,
+            159.02,
+            518.61
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [],
+      "bbox": [
+        28.35,
+        291.2,
+        569.66,
+        518.61
+      ],
+      "qualidade_pagina": 0.92
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q44",
+      "numero": 44,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 12,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Os dispositivos do texto da Lei no 8.429/1992 tratam das sanções aplicáveis aos agentes públicos nos casos de enriquecimento ilícito no exercício de mandato, cargo, emprego ou função na administração pública direta, indireta ou fundacional. Em relação a tais dispositivos, considere as afirmativas abaixo. I - A representação por ato de improbidade contra agente público ou terceiro beneﬁ ciário, quando o autor da denúncia o sabe inocente, constitui crime, e a lei prevê a detenção por um período de cinco a dez anos e multa, além de existir a possibilidade de o denunciado ser indenizado pelos danos materiais, morais ou à imagem que o denunciante houver provocado. II - Os agentes públicos de qualquer nível ou hierarquia são obrigados a velar pela estrita observância dos princípios de legalidade, impessoalidade, moralidade e publicidade no trato dos assuntos que lhe são afetos. III - O sucessor daquele que causar lesão ao patrimônio público ou enriquecer ilicitamente está sujeito às cominações dessa lei até o limite do total do patrimônio pessoal do sucessor. É correto APENAS o que se afirma em",
+          "pagina": 12,
+          "bbox": [
+            28.35,
+            540.97,
+            569.69,
+            706.52
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "I",
+          "pagina": 12,
+          "bbox": [
+            28.35,
+            709.79,
+            47.24,
+            720.95
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "II",
+          "pagina": 12,
+          "bbox": [
+            28.35,
+            721.39,
+            50.02,
+            732.55
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "III",
+          "pagina": 12,
+          "bbox": [
+            28.35,
+            732.99,
+            53.35,
+            744.15
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "I e II",
+          "pagina": 12,
+          "bbox": [
+            28.35,
+            744.59,
+            67.25,
+            755.75
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "II e III PROFISSIONAL DE NÍVEL SUPERIOR I ADMINISTRAÇÃO",
+          "pagina": 12,
+          "bbox": [
+            28.35,
+            756.19,
+            69.48,
+            767.35
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 12,
+          "bbox": [
+            0.0,
+            579.5,
+            262.5,
+            842.0
+          ],
+          "imagem_id": "p12-img1"
+        }
+      ],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [
+        "elemento_visual_preservado"
+      ],
+      "bbox": [
+        28.35,
+        529.74,
+        569.69,
+        812.03
+      ],
+      "qualidade_pagina": 0.92
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q45",
+      "numero": 45,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 13,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A Lei no 8.666/1993 trata dos aspectos relacionados ao processo de licitação e aos contratos da administração pública. Nessa lei, existe a previsão de situações em que a licitação é inexigível, como em",
+          "pagina": 13,
+          "bbox": [
+            28.35,
+            87.77,
+            559.74,
+            115.34
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "aquisição de bens ou de serviços nos termos de acordo internacional específico, aprovado pelo Congresso Nacional, quando as condições ofertadas forem manifestamente vantajosas para o Poder Público.",
+          "pagina": 13,
+          "bbox": [
+            28.35,
+            119.32,
+            569.64,
+            130.48
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "contratação de profissional de qualquer setor artístico, diretamente ou através de empresário exclusivo, desde que consagrado pela crítica especializada ou pela opinião pública.",
+          "pagina": 13,
+          "bbox": [
+            28.35,
+            143.92,
+            569.65,
+            155.08
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "situação em que a União tiver de intervir no domínio econômico para regular preços ou normalizar o abastecimento.",
+          "pagina": 13,
+          "bbox": [
+            28.35,
+            168.52,
+            562.23,
+            179.68
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "situação em que não acudirem interessados à licitação anterior e esta, justificadamente, não puder ser repetida sem prejuízo para a Administração, mantidas, nesse caso, todas as condições preestabelecidas.",
+          "pagina": 13,
+          "bbox": [
+            28.35,
+            180.82,
+            569.65,
+            191.98
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "casos de guerra ou de grave perturbação da ordem.",
+          "pagina": 13,
+          "bbox": [
+            28.35,
+            205.42,
+            276.59,
+            216.58
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [],
+      "bbox": [
+        28.35,
+        75.84,
+        569.65,
+        216.58
+      ],
+      "qualidade_pagina": 0.951
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q46",
+      "numero": 46,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 13,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A administração pública utiliza os atos administrativos para exprimir a sua vontade, visando à produção dos efeitos jurídicos, de modo a atender ao fim público. Os atos administrativos podem ser classificados, entre outros, quanto aos atributos, à forma de exteriorização e à extinção. Nesse sentido, a forma de extinção do ato por razões de oportunidade e conveniência, com efeitos ex nunc, é denominada",
+          "pagina": 13,
+          "bbox": [
+            28.35,
+            242.32,
+            569.64,
+            293.21
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "anulação",
+          "pagina": 13,
+          "bbox": [
+            28.35,
+            297.19,
+            85.94,
+            308.35
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "caducidade",
+          "pagina": 13,
+          "bbox": [
+            28.35,
+            309.49,
+            96.5,
+            320.65
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "cassação",
+          "pagina": 13,
+          "bbox": [
+            28.35,
+            321.79,
+            87.6,
+            332.95
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "revogação",
+          "pagina": 13,
+          "bbox": [
+            28.35,
+            334.09,
+            92.05,
+            345.25
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "extinção subjetiva",
+          "pagina": 13,
+          "bbox": [
+            28.35,
+            346.39,
+            124.84,
+            357.55
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [],
+      "bbox": [
+        28.35,
+        229.11,
+        569.64,
+        357.55
+      ],
+      "qualidade_pagina": 0.951
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q47",
+      "numero": 47,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 13,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "O valor do custo médio ponderado de capital de uma empresa distribuidora de energia elétrica foi calculado, tendo em vista questões regulatórias do setor, em 14,15% ao ano. Na elaboração das contas, foram utilizados os seguintes parâmetros: beta da ação da empresa de 2,50; taxa livre de risco de 6,00% ao ano e prêmio pelo risco de mercado de 5,60% ao ano. Além disso, a companhia apresenta custo bruto de dívida de 10,00% ao ano e se enquadra na alíquota de imposto de renda de 30,00%. Qual é a relação entre o capital próprio e a dívida dessa empresa?",
+          "pagina": 13,
+          "bbox": [
+            28.35,
+            386.12,
+            569.66,
+            461.62
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "41,50% de capital próprio e 58,50% de dívida",
+          "pagina": 13,
+          "bbox": [
+            28.35,
+            465.59,
+            247.14,
+            476.75
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "48,85% de capital próprio e 51,15% de dívida",
+          "pagina": 13,
+          "bbox": [
+            28.35,
+            477.89,
+            247.14,
+            489.05
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "50,00% de capital próprio e 50,00% de dívida",
+          "pagina": 13,
+          "bbox": [
+            28.35,
+            490.19,
+            247.14,
+            501.35
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "55,00% de capital próprio e 45,00% de dívida",
+          "pagina": 13,
+          "bbox": [
+            28.35,
+            502.49,
+            247.14,
+            513.65
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "60,00% de capital próprio e 40,00% de dívida",
+          "pagina": 13,
+          "bbox": [
+            28.35,
+            514.79,
+            247.14,
+            525.95
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [],
+      "bbox": [
+        28.35,
+        370.08,
+        569.66,
+        525.95
+      ],
+      "qualidade_pagina": 0.951
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q48",
+      "numero": 48,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 13,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A legislação administrativa emprega diferentes termos para categorizar as diversas formas de retorno ao cargo público. Associe essas diferentes formas à respectiva descrição. I - Reintegração P - Retorno do servidor posto em disponibilidade, em cargo de atribuições e vencimentos compatíveis com o cargo anterior. II - Aproveitamento Q - Retorno do servidor ao cargo anteriormente ocupado em virtude de inabilitação em es- III - Reversão tágio probatório para outro cargo ou por conta de reintegração do ocupante anterior. R - Retorno do aposentado ao serviço público em razão, por exemplo, da cessação do motivo da sua aposentadoria. S - Retorno do servidor após ter sido invalidada a sua demissão por decisão judicial. A associação correta é:",
+          "pagina": 13,
+          "bbox": [
+            28.35,
+            551.69,
+            569.67,
+            698.29
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "I – P , II – S , III – Q",
+          "pagina": 13,
+          "bbox": [
+            28.35,
+            702.26,
+            146.15,
+            713.42
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "I – P , II – R , III – Q",
+          "pagina": 13,
+          "bbox": [
+            28.35,
+            714.56,
+            146.15,
+            725.72
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "I – Q , II – S , III – R",
+          "pagina": 13,
+          "bbox": [
+            28.35,
+            726.86,
+            145.59,
+            738.02
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "I – S , II – P , III – R",
+          "pagina": 13,
+          "bbox": [
+            28.35,
+            739.16,
+            145.59,
+            750.32
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "I – S , II – Q , III – P PROFISSIONAL DE NÍVEL SUPERIOR I ADMINISTRAÇÃO",
+          "pagina": 13,
+          "bbox": [
+            28.35,
+            751.46,
+            145.04,
+            762.62
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 13,
+          "bbox": [
+            0.0,
+            579.5,
+            262.5,
+            842.0
+          ],
+          "imagem_id": "p13-img1"
+        }
+      ],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [
+        "elemento_visual_preservado"
+      ],
+      "bbox": [
+        28.35,
+        538.49,
+        569.67,
+        834.42
+      ],
+      "qualidade_pagina": 0.951
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q49",
+      "numero": 49,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 14,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "No âmbito da análise de investimentos, existem diversos modelos matemáticos, utilizados para estimar variáveis de interesse financeiro. O modelo de Baumol, por exemplo, tem como função",
+          "pagina": 14,
+          "bbox": [
+            28.35,
+            88.75,
+            566.86,
+            126.74
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "precificar opções.",
+          "pagina": 14,
+          "bbox": [
+            28.35,
+            130.42,
+            126.5,
+            141.58
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "calcular o saldo apropriado de caixa a ser mantido pela empresa.",
+          "pagina": 14,
+          "bbox": [
+            28.35,
+            142.42,
+            337.71,
+            153.58
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "estimar o retorno esperado de um ativo a partir de múltiplos fatores.",
+          "pagina": 14,
+          "bbox": [
+            28.35,
+            154.42,
+            346.04,
+            165.58
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "calcular o retorno do lucro líquido sobre o ativo total de uma empresa em termos da margem de lucro e do giro do ativo.",
+          "pagina": 14,
+          "bbox": [
+            28.35,
+            166.42,
+            566.87,
+            177.58
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "estimar o valor de uma ação com base no dividendo esperado no fim do primeiro período, na taxa de retorno exigida pelos investidores da ação e na taxa de crescimento esperada dos seus dividendos.",
+          "pagina": 14,
+          "bbox": [
+            28.35,
+            178.42,
+            569.65,
+            189.58
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [],
+      "bbox": [
+        28.35,
+        75.84,
+        569.65,
+        201.58
+      ],
+      "qualidade_pagina": 0.978
+    },
+    {
+      "id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012_Q50",
+      "numero": 50,
+      "source_pdf": "administracao-chesf-cesgranrio-2012_prova.pdf",
+      "pagina": 14,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "O orçamento é um instrumento relevante de acompanhamento de desempenho da organização. Tendo em vista essa definição, verifica-se que o orçamento flexível consiste, primordialmente, no(na):",
+          "pagina": 14,
+          "bbox": [
+            28.35,
+            226.42,
+            479.08,
+            252.41
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ajuste dos seus valores originais pela inflação do período.",
+          "pagina": 14,
+          "bbox": [
+            28.35,
+            256.09,
+            301.25,
+            267.25
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "construção das peças orçamentárias a partir de um único nível de atividade.",
+          "pagina": 14,
+          "bbox": [
+            28.35,
+            268.09,
+            382.39,
+            279.25
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "elaboração de um orçamento estático, cujos valores são calculados com base na ponderação de dados pessimistas e otimistas.",
+          "pagina": 14,
+          "bbox": [
+            28.35,
+            280.09,
+            569.65,
+            291.25
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "estruturação de um conjunto de orçamentos, que se pode ajustar a diferentes níveis de atividade como, por exemplo, a variação do volume de vendas.",
+          "pagina": 14,
+          "bbox": [
+            28.35,
+            304.09,
+            569.65,
+            315.25
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "produção de um relatório que permite uma análise, por parte dos gestores, menos profunda das causas das variações do que no orçamento estático.",
+          "pagina": 14,
+          "bbox": [
+            28.35,
+            328.09,
+            569.66,
+            339.25
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_CHESF_CESGRANRIO_2012"
+      },
+      "alertas": [],
+      "bbox": [
+        28.35,
+        213.51,
+        569.66,
+        616.38
+      ],
+      "qualidade_pagina": 0.978
+    }
+  ]
+}

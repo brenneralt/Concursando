@@ -1,0 +1,89 @@
+{
+  "entrada": {
+    "arquivo": "administracao-chesf-cesgranrio-2012_prova.pdf",
+    "paginas": 15
+  },
+  "contagem": {
+    "antigo": 26,
+    "novo": 33,
+    "comuns": 9,
+    "so_no_antigo": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "so_no_novo": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ]
+  },
+  "enunciado": {
+    "similarity_mediana": 0.985,
+    "similarity_min": 0.027,
+    "similarity_max": 0.989,
+    "iguais_acima_0_90": 7,
+    "entre_0_60_e_0_90": 0,
+    "abaixo_0_60": 2,
+    "vazios_no_antigo": 0,
+    "vazios_no_novo": 0
+  },
+  "alternativas": {
+    "media_com_texto_antigo": 5.0,
+    "media_com_texto_novo": 5.0,
+    "completas_A_E_antigo": 25,
+    "completas_A_E_novo": 33
+  },
+  "tempos_s": {
+    "antigo": 0.183,
+    "novo": 0.111
+  },
+  "qualidade_novo": {
+    "total": 33,
+    "por_status": {
+      "APROVADA": 25,
+      "REVISAR": 8,
+      "INCOMPLETA": 0
+    },
+    "por_codigo": {
+      "elemento_visual": 8,
+      "elemento_visual_preservado": 8
+    }
+  },
+  "observacao": "Métricas de comparação estrutural na mesma entrada. Não representam precisão: precisão exige referência validada contra o PDF (ETAPA 8)."
+}

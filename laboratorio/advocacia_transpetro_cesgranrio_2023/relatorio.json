@@ -1,0 +1,47 @@
+{
+  "entrada": {
+    "arquivo": "advocacia-transpetro-cesgranrio-2023_prova.pdf",
+    "paginas": 19
+  },
+  "contagem": {
+    "antigo": 70,
+    "novo": 70,
+    "comuns": 70,
+    "so_no_antigo": [],
+    "so_no_novo": []
+  },
+  "enunciado": {
+    "similarity_mediana": 0.986,
+    "similarity_min": 0.785,
+    "similarity_max": 1.0,
+    "iguais_acima_0_90": 65,
+    "entre_0_60_e_0_90": 5,
+    "abaixo_0_60": 0,
+    "vazios_no_antigo": 0,
+    "vazios_no_novo": 0
+  },
+  "alternativas": {
+    "media_com_texto_antigo": 5.0,
+    "media_com_texto_novo": 4.96,
+    "completas_A_E_antigo": 70,
+    "completas_A_E_novo": 68
+  },
+  "tempos_s": {
+    "antigo": 0.182,
+    "novo": 0.219
+  },
+  "qualidade_novo": {
+    "total": 70,
+    "por_status": {
+      "APROVADA": 57,
+      "REVISAR": 13,
+      "INCOMPLETA": 0
+    },
+    "por_codigo": {
+      "elemento_visual": 11,
+      "elemento_visual_preservado": 11,
+      "alternativas_incompletas": 2
+    }
+  },
+  "observacao": "Métricas de comparação estrutural na mesma entrada. Não representam precisão: precisão exige referência validada contra o PDF (ETAPA 8)."
+}

@@ -1,0 +1,49 @@
+{
+  "entrada": {
+    "arquivo": "administracao-escolar-ibge-cesgranrio-2013_prova.pdf",
+    "paginas": 17
+  },
+  "contagem": {
+    "antigo": 70,
+    "novo": 70,
+    "comuns": 70,
+    "so_no_antigo": [],
+    "so_no_novo": []
+  },
+  "enunciado": {
+    "similarity_mediana": 0.984,
+    "similarity_min": 0.084,
+    "similarity_max": 1.0,
+    "iguais_acima_0_90": 62,
+    "entre_0_60_e_0_90": 7,
+    "abaixo_0_60": 1,
+    "vazios_no_antigo": 0,
+    "vazios_no_novo": 0
+  },
+  "alternativas": {
+    "media_com_texto_antigo": 4.77,
+    "media_com_texto_novo": 4.79,
+    "completas_A_E_antigo": 66,
+    "completas_A_E_novo": 66
+  },
+  "tempos_s": {
+    "antigo": 0.236,
+    "novo": 0.181
+  },
+  "qualidade_novo": {
+    "total": 70,
+    "por_status": {
+      "APROVADA": 53,
+      "REVISAR": 17,
+      "INCOMPLETA": 0
+    },
+    "por_codigo": {
+      "elemento_visual": 11,
+      "elemento_visual_preservado": 11,
+      "alternativa_sem_texto": 7,
+      "alternativas_incompletas": 4,
+      "alternativas_duplicadas": 2
+    }
+  },
+  "observacao": "Métricas de comparação estrutural na mesma entrada. Não representam precisão: precisão exige referência validada contra o PDF (ETAPA 8)."
+}

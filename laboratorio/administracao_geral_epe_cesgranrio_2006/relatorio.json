@@ -1,0 +1,64 @@
+{
+  "entrada": {
+    "arquivo": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+    "paginas": 11
+  },
+  "contagem": {
+    "antigo": 35,
+    "novo": 50,
+    "comuns": 35,
+    "so_no_antigo": [],
+    "so_no_novo": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ]
+  },
+  "enunciado": {
+    "similarity_mediana": 0.986,
+    "similarity_min": 0.005,
+    "similarity_max": 1.0,
+    "iguais_acima_0_90": 30,
+    "entre_0_60_e_0_90": 1,
+    "abaixo_0_60": 4,
+    "vazios_no_antigo": 0,
+    "vazios_no_novo": 0
+  },
+  "alternativas": {
+    "media_com_texto_antigo": 4.86,
+    "media_com_texto_novo": 4.97,
+    "completas_A_E_antigo": 34,
+    "completas_A_E_novo": 50
+  },
+  "tempos_s": {
+    "antigo": 0.163,
+    "novo": 0.094
+  },
+  "qualidade_novo": {
+    "total": 50,
+    "por_status": {
+      "APROVADA": 42,
+      "REVISAR": 8,
+      "INCOMPLETA": 0
+    },
+    "por_codigo": {
+      "elemento_visual": 6,
+      "elemento_visual_preservado": 6,
+      "alternativa_sem_texto": 6,
+      "alternativas_graficas": 1
+    }
+  },
+  "observacao": "Métricas de comparação estrutural na mesma entrada. Não representam precisão: precisão exige referência validada contra o PDF (ETAPA 8)."
+}

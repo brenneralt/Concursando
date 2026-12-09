@@ -1,0 +1,39 @@
+{
+  "fonte": "/home/brenneralt/.gemini/antigravity/scratch/concurso-questoes/data/raw_pdfs/agente-da-autoridade-de-transito-detran-ac-cesgranrio-2009_prova.pdf",
+  "info": {
+    "source_pdf": "agente-da-autoridade-de-transito-detran-ac-cesgranrio-2009_prova.pdf",
+    "paginas": 1,
+    "linhas_lidas": 331,
+    "candidatos": 0,
+    "candidatos_descartados": 0,
+    "questoes": 0,
+    "secoes": [],
+    "eventos": [],
+    "metodos_por_pagina": {
+      "1": "nativo"
+    },
+    "qualidade_por_pagina": {
+      "1": {
+        "score": 0.65,
+        "chars": 2999,
+        "alfa": 0.296,
+        "media_palavra": 6.84,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 2,
+        "motivo": "baixa_proporcao_letras"
+      }
+    },
+    "tempo_s": 0.019,
+    "resumo": {
+      "total": 0,
+      "por_status": {
+        "APROVADA": 0,
+        "REVISAR": 0,
+        "INCOMPLETA": 0
+      },
+      "por_codigo": {}
+    }
+  },
+  "questoes": []
+}

@@ -1,0 +1,6132 @@
+{
+  "fonte": "/home/brenneralt/.gemini/antigravity/scratch/concurso-questoes/data/raw_pdfs/administracao-geral-epe-cesgranrio-2006_prova.pdf",
+  "info": {
+    "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+    "paginas": 11,
+    "linhas_lidas": 946,
+    "candidatos": 61,
+    "candidatos_descartados": 11,
+    "questoes": 50,
+    "secoes": [],
+    "eventos": [
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 3,
+        "texto": "ece entre memória/músculo do corpo e me- / mória comum/memória inteligente relações",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 3,
+        "texto": "3",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 3,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 3,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:espacos",
+        "pagina": 4,
+        "texto": "Reescrevendo a passagem “A memória sofre influência do humor e da atenção, despertada quando existe interesse em determi",
+        "detalhe": "espaços duplicados ou caracteres de controle removidos"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 4,
+        "texto": "(D) Os vocábulos “idéias” e “experiências” (l. 15-16) acentuam-se",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 4,
+        "texto": "(E) Em “Palavras cruzadas são inferiores à leitura,” (l. 16-17),",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 4,
+        "texto": "10",
+        "detalhe": ""
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 4,
+        "texto": "(A) I, apenas.",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 4,
+        "texto": "(B) III, apenas.",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 4,
+        "texto": "(C) I e II, apenas.",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 4,
+        "texto": "(D) I e III, apenas.",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 4,
+        "texto": "(E) II e III, apenas.",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 4,
+        "texto": "4",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 4,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 4,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:espacos",
+        "pagina": 4,
+        "texto": "corpo  ⎯ ” (l. 1-2)",
+        "detalhe": "espaços duplicados ou caracteres de controle removidos"
+      },
+      {
+        "tipo": "normalizacao:pontuacao",
+        "pagina": 4,
+        "texto": "informação...” (l. 25-26)",
+        "detalhe": "pontuação repetida colada pela diagramação"
+      },
+      {
+        "tipo": "normalizacao:espacos",
+        "pagina": 4,
+        "texto": "equivale a treinar os músculos do corpo  ⎯ ” (l. 1-2) pertencem a classes gramaticais diferentes.",
+        "detalhe": "espaços duplicados ou caracteres de controle removidos"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 4,
+        "texto": "4",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 4,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 4,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 5,
+        "texto": "5",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 5,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 5,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 6,
+        "texto": "(D) “Meanwhile, television shows formerly locked up in",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 6,
+        "texto": "(E) “Instead of wasting time finding information, they can",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 6,
+        "texto": "19",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:pontuacao",
+        "pagina": 6,
+        "texto": "The opposite of properly in “..., if used properly, the new resources...” (lines 19-20) is:",
+        "detalhe": "pontuação repetida colada pela diagramação"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 6,
+        "texto": "(A) will.",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 6,
+        "texto": "(B) can.",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 6,
+        "texto": "(C) must.",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 6,
+        "texto": "(D) should.",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 6,
+        "texto": "(E) need to.",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 6,
+        "texto": "20",
+        "detalhe": ""
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 6,
+        "texto": "(A) join virtual communities.",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 6,
+        "texto": "(B) develop good research skills.",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 6,
+        "texto": "(C) be able to evaluate what you find.",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 6,
+        "texto": "(D) assume that what appears first is the best.",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 6,
+        "texto": "(E) use technologies that push relevant items to the top.",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 6,
+        "texto": "6",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 6,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 6,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 6,
+        "texto": "6",
+        "detalhe": ""
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(A) estabelecerem o regime de execução ou a forma de for-",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(B) houver aprovação, pela autoridade competente, da exe-",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(C) houver previsão de recursos orçamentários que assegu-",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(D) definirem os preços e as condições de pagamento, os cri-",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": "tos ou contratos. Obras e serviços lici- / tados deverão ter sua nulidade requerida",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": "emente com a execução das obras e servi- / ços contratados.",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": "e periodicidade do reajustamento de pre- / ços, os critérios de atualização monetár",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(E) definirem a obrigação do contratado de manter, durante",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 7,
+        "texto": "26",
+        "detalhe": ""
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(A) convite.",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(B) dispensa.",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": "overno Federal licitou uma obra de enge- / nharia cujo objeto foi a reforma da sua ",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": "mado foi de R$1.000.000,00. Esta modali- / dade de licitação deve ser enquadrada co",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": "tente de uma autarquia previu no instru- / mento convocatório de licitação a exigên",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(C) concurso.",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(D) leilão.",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(E) tomada de preços.",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 7,
+        "texto": "27",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": "ecido no edital de convocação de um pro- / cesso licitatório foi o de seleção da pr",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": ". Essa condição foi explicitada nos con- / tratos, por meio de cláusulas que define",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(A) houver projeto básico aprovado pela autoridade competente.",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(B) incluir no objeto da licitação a obtenção de recursos",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(C) existir projeto de viabilidade econômico-financeira apro-",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(D) estabelecer um conjunto de elementos que assegurem",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 7,
+        "texto": "(E) contratar a execução dos serviços mediante concorrên-",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 7,
+        "texto": "7",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 7,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 7,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": "tos ou contratos. Obras e serviços lici- / tados deverão ter sua nulidade requerida",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": "emente com a execução das obras e servi- / ços contratados.",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": "e periodicidade do reajustamento de pre- / ços, os critérios de atualização monetár",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": "overno Federal licitou uma obra de enge- / nharia cujo objeto foi a reforma da sua ",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 7,
+        "texto": "mado foi de R$1.000.000,00. Esta modali- / dade de licitação deve ser enquadrada co",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 7,
+        "texto": "7",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 7,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 7,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": "a Administração, com as devidas justifi- / cativas, quando:",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": "m inicialmente entre os encargos do con- / tratado e a retribuição da Administração",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": "ra, objetivando manter o equilíbrio eco- / nômico-financeiro do contrato.",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": "de circunstâncias supervenientes, manti- / do o valor inicial atualizado.",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": " público de determinada organização pre- / cisa estabelecer o prazo mínimo de receb",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(C) domínio da tecnologia do produto final.",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 8,
+        "texto": "34",
+        "detalhe": ""
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(D) 30",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(E) 45",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(A) clientes.",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(B) área geográfica.",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(C) funções.",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(D) projetos.",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(E) processo.",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 8,
+        "texto": "35",
+        "detalhe": ""
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(A) instruções.",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(B) formulários.",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(C) métodos operacionais.",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(D) processo.",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(E) política.",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 8,
+        "texto": "8",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 8,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 8,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": "ara ser lido e utilizado pelos funcioná- / rios, em prol da organização. Definiu qu",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": " decisório, delegação de autoridade, co- / ordenação global, intervenção ambiental.",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": "ue representam a possibilidade de conse- / guir uma vantagem competitiva em relação",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": "ão empregadas para a decisão das aquisi- / ções de bens materiais: a verticalização",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": "a a atender à desconcentração das ativi- / dades da organização e às peculiaridades",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(D) projetos.",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 8,
+        "texto": "(E) processo.",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": "va de uma organização contratou a elabo- / ração de um manual para ser lido e utili",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 8,
+        "texto": " decisório, delegação de autoridade, co- / ordenação global, intervenção ambiental.",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 8,
+        "texto": "8",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 8,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 8,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 9,
+        "texto": "luxograma é uma das técnicas mais utili- / zadas nos estudos de processos administr",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 9,
+        "texto": "s Engenheiros Mecânicos dos Estados Uni- / dos da América (ASME) são adotados na el",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 9,
+        "texto": "e horizontal. Operação, transporte, con- / trole, espera, arquivo provisório e arqu",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 9,
+        "texto": "rma de organização de trabalho que apre- / senta funções e disfunções, em maior ou ",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 9,
+        "texto": "(A) relações causais.",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 9,
+        "texto": "(C) análise de séries temporais.",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 9,
+        "texto": "(E) método Delphi.",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 9,
+        "texto": "(B) utilizar recursos.",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 9,
+        "texto": "43",
+        "detalhe": ""
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 9,
+        "texto": "(D) obter resultados.",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 9,
+        "texto": " as organizações são orientadas para al- / cançar objetivos, os administradores pre",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 9,
+        "texto": "anizacional apresenta seis funções: téc- / nica, comercial, financeira, de seguranç",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 9,
+        "texto": "(A) fornecedores de material.",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 9,
+        "texto": "(B) administrativa.",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 9,
+        "texto": "(C) concorrentes do ramo.",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 9,
+        "texto": "(D) pressão de governos.",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 9,
+        "texto": "(E) escassez de recursos.",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 9,
+        "texto": "9",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 9,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 9,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 9,
+        "texto": "acional de uma organização é representa- / da por um gráfico denominado organograma",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 9,
+        "texto": "ormações: divisão do trabalho, comunica- / ção e autoridade e hierarquia. Esta últi",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 9,
+        "texto": "onada à capacidade de reagir aos desafi- / os dos ambientes internos e externos. Em",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 9,
+        "texto": "ministradores e várias técnicas são usa- / das para tal fim. A que diz respeito a a",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 9,
+        "texto": "(B) utilizar recursos.",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 9,
+        "texto": " as organizações são orientadas para al- / cançar objetivos, os administradores pre",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 9,
+        "texto": "(B) administrativa.",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 9,
+        "texto": "(D) de marketing.",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 9,
+        "texto": "(D) pressão de governos.",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 9,
+        "texto": "9",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 9,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 9,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 10,
+        "texto": "estratégico de uma organização compreen- / de, entre outros passos, a análise de op",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 10,
+        "texto": "es para possibilitar à organização iden- / tificar nichos de atuação, tendências de",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 10,
+        "texto": "a direção, é correto afirmar que o estu- / do e a classificação dos clientes de aco",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 10,
+        "texto": "(A) estabelecem estratégias.",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 10,
+        "texto": "(B) definem meios e recursos.",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 10,
+        "texto": "(C) resolvem problemas recorrentes.",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 10,
+        "texto": "(D) escolhem objetivos para a organização.",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 10,
+        "texto": "(E) se apresentam de forma diferente a cada ocorrência.",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 10,
+        "texto": "49",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 10,
+        "texto": "duzem serviços, produtos, infra-estrutu- / ra. Diferentes stakeholders contribuem c",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 10,
+        "texto": "s para melhorar o desempenho das organi- / zações. Mudanças no modo de ver e admini",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 10,
+        "texto": "ntral é procurar novas práticas adminis- / trativas existentes no mercado e adotá-l",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 10,
+        "texto": "a qual ele se relaciona com seus lidera- / dos, como exerce sua autoridade. Autorid",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 10,
+        "texto": "(A) de auto-realização.",
+        "detalhe": "letra=a já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 10,
+        "texto": "(B) de segurança e de estima.",
+        "detalhe": "letra=b já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 10,
+        "texto": "(C) sociais e de segurança.",
+        "detalhe": "letra=c já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 10,
+        "texto": "(D) fisiológicas e de segurança.",
+        "detalhe": "letra=d já existente/em uso"
+      },
+      {
+        "tipo": "alternativa_duplicada",
+        "pagina": 10,
+        "texto": "(E) fisiológicas e sociais.",
+        "detalhe": "letra=e já existente/em uso"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 10,
+        "texto": "10",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 10,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 10,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 10,
+        "texto": "ele, as necessidades humanas estão orga- / nizadas hierarquicamente. À medida que a",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 10,
+        "texto": "cas ou privadas enfrentam desafios e di- / lemas ao ter de decidir que rumo tomar, ",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 10,
+        "texto": "o que fazer. É o processo de tomar deci- / são. Para tanto, as decisões podem ser c",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 10,
+        "texto": "programadas, estratégicas, administrati- / vas, operacionais, satisfatórias, coleti",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 10,
+        "texto": "duzem serviços, produtos, infra-estrutu- / ra. Diferentes stakeholders contribuem c",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 10,
+        "texto": ", taxas e impostos, preços, disponibili- / dade e qualidade dos produtos e serviços",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "normalizacao:hifenizacao",
+        "pagina": 10,
+        "texto": "ele, as necessidades humanas estão orga- / nizadas hierarquicamente. À medida que a",
+        "detalhe": "hífen de translineação no fim da linha"
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 10,
+        "texto": "10",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 10,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      },
+      {
+        "tipo": "artefato_descartado",
+        "pagina": 10,
+        "texto": "www.pciconcursos.com.br",
+        "detalhe": ""
+      }
+    ],
+    "metodos_por_pagina": {
+      "1": "nativo",
+      "2": "nativo",
+      "3": "nativo",
+      "4": "nativo",
+      "5": "nativo",
+      "6": "nativo",
+      "7": "nativo",
+      "8": "nativo",
+      "9": "nativo",
+      "10": "nativo",
+      "11": "nativo"
+    },
+    "qualidade_por_pagina": {
+      "1": {
+        "score": 0.966,
+        "chars": 3547,
+        "alfa": 0.772,
+        "media_palavra": 5.85,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 2,
+        "motivo": null
+      },
+      "2": {
+        "score": 0.987,
+        "chars": 912,
+        "alfa": 0.806,
+        "media_palavra": 5.85,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "3": {
+        "score": 0.988,
+        "chars": 4111,
+        "alfa": 0.793,
+        "media_palavra": 5.92,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "4": {
+        "score": 0.932,
+        "chars": 3813,
+        "alfa": 0.74,
+        "media_palavra": 5.74,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "5": {
+        "score": 0.923,
+        "chars": 5212,
+        "alfa": 0.792,
+        "media_palavra": 5.15,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "6": {
+        "score": 0.879,
+        "chars": 3045,
+        "alfa": 0.736,
+        "media_palavra": 5.14,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "7": {
+        "score": 0.981,
+        "chars": 4554,
+        "alfa": 0.782,
+        "media_palavra": 5.94,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "8": {
+        "score": 0.98,
+        "chars": 4154,
+        "alfa": 0.779,
+        "media_palavra": 5.95,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "9": {
+        "score": 0.997,
+        "chars": 3747,
+        "alfa": 0.796,
+        "media_palavra": 6.5,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "10": {
+        "score": 1.0,
+        "chars": 4333,
+        "alfa": 0.801,
+        "media_palavra": 6.43,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": null
+      },
+      "11": {
+        "score": 0.751,
+        "chars": 223,
+        "alfa": 0.834,
+        "media_palavra": 7.4,
+        "substituicoes": 0,
+        "controle": 0,
+        "imagens": 1,
+        "motivo": "pouco_texto"
+      }
+    },
+    "tempo_s": 0.094,
+    "resumo": {
+      "total": 50,
+      "por_status": {
+        "APROVADA": 42,
+        "REVISAR": 8,
+        "INCOMPLETA": 0
+      },
+      "por_codigo": {
+        "elemento_visual": 6,
+        "elemento_visual_preservado": 6,
+        "alternativa_sem_texto": 6,
+        "alternativas_graficas": 1
+      }
+    }
+  },
+  "questoes": [
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q01",
+      "numero": 1,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 3,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Assinale a opção procedente em relação às idéias que o Memória texto apresenta.",
+          "pagina": 3,
+          "bbox": [
+            135.51,
+            132.98,
+            566.16,
+            158.84
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "A memória visual ativa a capacidade de retenção das imagens no cérebro.",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            162.38,
+            566.15,
+            173.54
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "A memória inteligente utiliza o conhecimento retido para criar novas idéias.",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            191.78,
+            566.13,
+            202.94
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "A qualidade do que se lê limita a capacidade de atuação da memória comum.",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            221.18,
+            566.16,
+            232.34
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "A importância da memória comum está em reter, ao mesmo tempo, informações várias.",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            250.58,
+            566.15,
+            261.74
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "A atenção e o humor são responsáveis pela atividade mental do ser humano após os quarenta anos.",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            279.98,
+            566.17,
+            291.14
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        135.51,
+        117.37,
+        566.17,
+        305.84
+      ],
+      "qualidade_pagina": 0.988
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q02",
+      "numero": 2,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 3,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "O texto estabelece entre memória/músculo do corpo e memória comum/memória inteligente relações que se caracte- rizam, respectivamente, pela:",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            338.78,
+            566.2,
+            379.34
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "contigüidade e igualdade parcial.",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            382.88,
+            468.96,
+            394.04
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "oposição e semelhança relativa.",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            397.58,
+            465.97,
+            408.74
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "equivalência e similaridade específica.",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            412.28,
+            492.25,
+            423.44
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "complementaridade e correspondência irrestrita.",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            426.98,
+            535.73,
+            438.14
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "similaridade e abrangência funcional.",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            441.68,
+            486.96,
+            452.84
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        310.23,
+        323.17,
+        566.2,
+        452.84
+      ],
+      "qualidade_pagina": 0.988
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q03",
+      "numero": 3,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 3,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "No segundo parágrafo, a opinião do psiquiatra Orestes Forlenza em relação ao tópico frasal (afirmação inicial):",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            485.78,
+            566.14,
+            511.64
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "esclarece, através de dados estatísticos, pontos obscu- ros da introdução.",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            515.18,
+            566.17,
+            526.34
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "exemplifica o que foi dito anteriormente.",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            544.58,
+            499.75,
+            555.74
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "explica a finalidade da afirmação feita.",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            559.28,
+            492.25,
+            570.44
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "conclui a idéia anterior.",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            573.98,
+            426.93,
+            585.14
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "fundamenta a afirmação anterior.",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            588.68,
+            468.23,
+            599.84
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        310.23,
+        470.17,
+        566.17,
+        599.84
+      ],
+      "qualidade_pagina": 0.988
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q04",
+      "numero": 4,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 3,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "O último parágrafo é fundamentado na opinião de outro autor cuja argumentação estrutura-se basicamente por:",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            632.78,
+            566.18,
+            658.64
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "comparação e contraste.",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            662.17,
+            435.26,
+            673.33
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "exemplificação e pesquisas.",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            676.88,
+            450.24,
+            688.03
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "definição e dados estatísticos.",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            691.58,
+            459.25,
+            702.73
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "comprovação e causa e efeito.",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            706.27,
+            459.25,
+            717.43
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "dados estatísticos e comprovação. Revista Época. 31 out.2005. p.77-78. PROVA 01 - TÉCNICO DE NÍVEL SUPERIOR ÁREA: ADMINISTRAÇÃO GERAL",
+          "pagina": 3,
+          "bbox": [
+            310.23,
+            720.97,
+            477.98,
+            732.13
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        151.23,
+        617.17,
+        566.18,
+        834.42
+      ],
+      "qualidade_pagina": 0.988
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q05",
+      "numero": 5,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 4,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Reescrevendo a passagem “A memória sofre influência do humor e da atenção, despertada quando existe interesse em determinado assunto ou trabalho ⎯ ” (l. 9-12), o sentido mantém-se em uma das opções. Assinale-a.",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            129.86,
+            284.76,
+            179.42
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Quando há interesse em determinado assunto ou trabalho, a memória sofre influência do humor e da atenção despertada.",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            181.04,
+            284.71,
+            192.2
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "Quando existe interesse em determinado assunto ou trabalho, a atenção desperta e o humor influenciam a memória.",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            219.44,
+            284.7,
+            230.6
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "O humor e a atenção, despertada quando há interesse em determinado assunto ou trabalho, exercem influência sobre a memória.",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            257.84,
+            284.71,
+            269.0
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "O humor e a atenção despertada, quando existe interesse em determinado assunto ou trabalho, exerce influência sobre a memória.",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            296.24,
+            284.71,
+            307.4
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "A memória é influenciada pelo humor e pela atenção e é despertada sempre que existe interesse em determinado assunto ou trabalho.",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            334.64,
+            284.68,
+            345.8
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        28.21,
+        115.99,
+        284.76,
+        371.42
+      ],
+      "qualidade_pagina": 0.932
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q06",
+      "numero": 6,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 4,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Assinale a opção cuja estrutura apresenta o verbo na voz ativa.",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            398.65,
+            284.74,
+            422.59
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "“ativam-se as memórias visual, auditiva, verbal e lingüís- tica.” (l. 4-5)",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            424.21,
+            284.69,
+            435.37
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "“com quem se podem trocar idéias e experiências.” (l. 15-16)",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            449.83,
+            284.69,
+            460.99
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "“...quando se lê um e-mail...” (l. 26)",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            475.39,
+            198.18,
+            486.55
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "“...enquanto se conversa ao telefone...” (l. 26-27)",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            488.23,
+            255.17,
+            499.39
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "“...quando se encontra a solução de um problema.” (l. 37-38) (l. 6-7), a palavra destacada não sofre alteração de sentido se for substituída por já que. pela mesma regra. o emprego da preposição constitui caso de regência. Em relação à redação de correspondências oficiais, considere as afirmações abaixo. I – As comunicações oficiais, incluindo as assinadas pelo",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            501.01,
+            284.7,
+            512.17
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        28.21,
+        384.91,
+        566.81,
+        543.14
+      ],
+      "qualidade_pagina": 0.932
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q07",
+      "numero": 7,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 4,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "“É preciso corrigir o estilo de vida para manter a memória funcionando bem.” (l. 21-22). Substituindo, no período acima, as orações reduzidas pelas desenvolvidas correspondentes, tem-se:",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            552.2,
+            284.74,
+            601.76
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "É preciso que se corrija o estilo de vida para que se mantenha a memória funcionando bem.",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            603.43,
+            284.69,
+            614.59
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "É preciso a correção do estilo de vida para se manter a memória funcionando bem.",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            628.99,
+            284.7,
+            640.15
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "É preciso que o estilo de vida seja corrigido a fim de se manter a memória funcionando bem.",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            654.61,
+            284.68,
+            665.77
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "É preciso que se corrija o estilo de vida para a boa manutenção funcional da memória.",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            680.23,
+            284.69,
+            691.39
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "É preciso corrigir o estilo de vida a fim de que se mante- nha a memória funcionando bem. PROVA 01 - TÉCNICO DE NÍVEL SUPERIOR ÁREA: ADMINISTRAÇÃO GERAL Presidente da República, devem trazer o nome e o cargo da autoridade que as expede, abaixo do local da assinatura. II – No ofício, além do nome e do cargo da pessoa a quem é dirigida a comunicação, deve-se incluir também o endereço. III – No memorando, o destinatário deve ser mencionado pelo cargo que ocupa. Está(ão) correta(s) a(s) afirmação(ões):",
+          "pagina": 4,
+          "bbox": [
+            28.21,
+            705.79,
+            284.68,
+            716.95
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 4,
+          "bbox": [
+            0.0,
+            579.5,
+            262.5,
+            842.0
+          ],
+          "imagem_id": "p4-img1"
+        }
+      ],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [
+        "elemento_visual_preservado"
+      ],
+      "bbox": [
+        28.21,
+        538.51,
+        566.81,
+        834.42
+      ],
+      "qualidade_pagina": 0.932
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q08",
+      "numero": 8,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 4,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "O texto apresentado constrói-se de forma impessoal. Em que passagem o(s) verbo(s) NÃO se apresenta(m) de forma impessoal?",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            128.78,
+            566.81,
+            165.13
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "“Treinar a memória equivale a treinar os músculos do corpo ⎯ ” (l. 1-2)",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            166.57,
+            566.74,
+            177.73
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "“Há duas boas maneiras para fazer isso:” (l. 2-3)",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            191.77,
+            536.43,
+            202.93
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "“porque gostar do assunto gera interesse’,” (l. 6-7)",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            204.37,
+            543.94,
+            215.53
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "“o desinteresse, ao contrário, é uma espécie de ‘sedativo’,” (l. 12-13)",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            216.97,
+            566.73,
+            228.13
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "“Não dá para esperar o mesmo nível de retenção de informação.” (l. 25-26)",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            242.17,
+            566.73,
+            253.33
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        310.27,
+        115.39,
+        566.81,
+        265.93
+      ],
+      "qualidade_pagina": 0.932
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q09",
+      "numero": 9,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 4,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Em relação ao comentário gramatical, assinale o item INCORRETO.",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            292.58,
+            566.77,
+            316.33
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Os vocábulos destacados em “Treinar a memória equivale a treinar os músculos do corpo ⎯ ” (l. 1-2) pertencem a classes gramaticais diferentes.",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            317.77,
+            566.83,
+            328.93
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "Em “é preciso usá-la...” (l. 2), o pronome oblíquo faz referência semântica à “memória” (l. 1).",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            355.57,
+            566.76,
+            366.73
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "Na passagem “porque gostar do assunto gera interesse’,” (l. 6-7), a palavra destacada não sofre alteração de sentido se for substituída por já que.",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            380.77,
+            566.76,
+            391.93
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "Os vocábulos “idéias” e “experiências” (l. 15-16) acentuam-se pela mesma regra.",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            418.58,
+            566.73,
+            429.73
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "Em “Palavras cruzadas são inferiores à leitura,” (l. 16-17), o emprego da preposição constitui caso de regência.",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            443.78,
+            566.75,
+            454.93
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        310.27,
+        279.07,
+        566.83,
+        467.54
+      ],
+      "qualidade_pagina": 0.932
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q10",
+      "numero": 10,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 4,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Em relação à redação de correspondências oficiais, considere as afirmações abaixo. I – As comunicações oficiais, incluindo as assinadas pelo Presidente da República, devem trazer o nome e o cargo da autoridade que as expede, abaixo do local da assinatura. II – No ofício, além do nome e do cargo da pessoa a quem é dirigida a comunicação, deve-se incluir também o endereço. III – No memorando, o destinatário deve ser mencionado pelo cargo que ocupa. Está(ão) correta(s) a(s) afirmação(ões):",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            494.18,
+            566.81,
+            668.78
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "I, apenas.",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            670.04,
+            369.97,
+            681.2
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "III, apenas.",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            682.4,
+            374.47,
+            693.56
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "I e II, apenas.",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            694.82,
+            385.75,
+            705.98
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "I e III, apenas.",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            707.24,
+            387.97,
+            718.4
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "II e III, apenas.",
+          "pagina": 4,
+          "bbox": [
+            310.27,
+            719.6,
+            390.25,
+            730.76
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        229.62,
+        480.67,
+        566.81,
+        834.42
+      ],
+      "qualidade_pagina": 0.932
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q11",
+      "numero": 11,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 5,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "The main purpose of the text is to:",
+          "pagina": 5,
+          "bbox": [
+            310.77,
+            429.2,
+            459.28,
+            440.35
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "list all the current problems derived from poor online search.",
+          "pagina": 5,
+          "bbox": [
+            310.77,
+            442.52,
+            567.29,
+            453.67
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "discuss the research methods of graduate students from New York.",
+          "pagina": 5,
+          "bbox": [
+            310.77,
+            469.1,
+            567.33,
+            480.26
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "criticize university students who cannot make good use of traditional libraries.",
+          "pagina": 5,
+          "bbox": [
+            310.77,
+            495.74,
+            567.3,
+            506.9
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "advertise new products developed by companies like Google and Yahoo.",
+          "pagina": 5,
+          "bbox": [
+            310.77,
+            522.32,
+            567.3,
+            533.48
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "evaluate the advantages and disadvantages brought by the instant access to information.",
+          "pagina": 5,
+          "bbox": [
+            310.77,
+            548.9,
+            567.28,
+            560.06
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        310.77,
+        414.73,
+        567.33,
+        573.38
+      ],
+      "qualidade_pagina": 0.923
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q12",
+      "numero": 12,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 5,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "In “There are upper limits to how much we can manage.” (lines 16-17), David Greenfield means that:",
+          "pagina": 5,
+          "bbox": [
+            310.77,
+            602.11,
+            567.33,
+            626.59
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "we are not allowed to exceed established limits.",
+          "pagina": 5,
+          "bbox": [
+            310.77,
+            628.7,
+            535.52,
+            639.85
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "there isn’t a strict limit to everything we do in life.",
+          "pagina": 5,
+          "bbox": [
+            310.77,
+            642.01,
+            539.28,
+            653.17
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "psychologists cannot help us choose the best information source.",
+          "pagina": 5,
+          "bbox": [
+            310.77,
+            655.34,
+            567.29,
+            666.49
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "people are not quite prepared to deal with information overload.",
+          "pagina": 5,
+          "bbox": [
+            310.77,
+            681.91,
+            567.29,
+            693.07
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "human beings are always struggling to overcome their own limits. PROVA 01 - TÉCNICO DE NÍVEL SUPERIOR ÁREA: ADMINISTRAÇÃO GERAL",
+          "pagina": 5,
+          "bbox": [
+            310.77,
+            708.49,
+            567.3,
+            719.65
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        229.62,
+        587.89,
+        567.33,
+        834.42
+      ],
+      "qualidade_pagina": 0.923
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q13",
+      "numero": 13,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 6,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "In “It may take better technology to cope with the problems better technology creates.” (lines 18-19), cope with can be correctly substituted by:",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            129.43,
+            284.77,
+            166.22
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "reduce.",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            167.84,
+            77.41,
+            179.0
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "handle.",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            180.62,
+            76.68,
+            191.78
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "reveal.",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            193.46,
+            72.91,
+            204.62
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "preserve.",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            206.24,
+            84.18,
+            217.4
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "understand.",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            219.02,
+            96.18,
+            230.18
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        28.21,
+        115.75,
+        284.77,
+        230.18
+      ],
+      "qualidade_pagina": 0.879
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q14",
+      "numero": 14,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 6,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Nicole Quaranta (lines 21-32) does most of her graduate research online instead of going to libraries because:",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            257.42,
+            284.72,
+            281.42
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "she feels intimidated by thick books.",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            283.04,
+            204.17,
+            294.2
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "she will never learn how to use a library.",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            295.82,
+            216.89,
+            306.98
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "she thinks that libraries are disorganized.",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            308.66,
+            223.69,
+            319.82
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "libraries do not have academic journals, only books.",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            321.44,
+            269.37,
+            332.6
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "in her opinion, web pages are easier to search than books. network or studio vaults are starting to emerge online”. (lines 39-40). focus more on assessing its worth.” (lines 60-62). In “Virtual communities may contribute to that end.” (line 70), the word that could replace may without changing the meaning of the sentence is:",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            334.22,
+            284.66,
+            345.38
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        28.21,
+        243.73,
+        566.83,
+        369.25
+      ],
+      "qualidade_pagina": 0.879
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q15",
+      "numero": 15,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 6,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "The opposite of properly in “., if used properly, the new resources.” (lines 19-20) is:",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            372.62,
+            284.75,
+            396.61
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "correctly.",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            398.24,
+            84.93,
+            409.39
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "insistently.",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            411.02,
+            91.7,
+            422.17
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "disproportionately.",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            423.8,
+            123.91,
+            434.95
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "in good order.",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            436.64,
+            103.7,
+            447.79
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "inadequately. There are several ways to avoid the stress caused by instantly accessible information online (lines 58-78), EXCEPT to:",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            449.42,
+            102.19,
+            460.57
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        28.21,
+        358.93,
+        566.8,
+        478.45
+      ],
+      "qualidade_pagina": 0.879
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q16",
+      "numero": 16,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 6,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Mark the only correct statement concerning reference.",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            487.82,
+            262.93,
+            498.97
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "“Their” (line 4) refers to “conversion”.",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            500.6,
+            200.41,
+            511.75
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "“It” (line 6) refers to “knowledge”.",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            513.43,
+            184.67,
+            524.59
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "“Who” (line 26) refers to “she”.",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            526.22,
+            174.9,
+            537.38
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "“They” (line 32) refers to “books”.",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            538.99,
+            186.17,
+            550.15
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "“Its” (line 51) refers to “shows”.",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            551.84,
+            177.2,
+            562.99
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        28.21,
+        474.13,
+        554.44,
+        562.99
+      ],
+      "qualidade_pagina": 0.879
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q17",
+      "numero": 17,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 6,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Mark the correct statement according to Paragraphs 4 and 5.",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            590.29,
+            284.75,
+            601.45
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "In the near future many books and TV shows will be available on the Internet.",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            603.2,
+            284.77,
+            614.35
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "Younger generations are disappointed because there are no plans to put books online.",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            628.99,
+            284.73,
+            640.15
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "Apple Computer will soon start selling TV shows to be viewed on iPods.",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            654.79,
+            284.74,
+            665.95
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "It is easy and very cheap to scan all kinds of printed materials and digitalize TV programs.",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            680.59,
+            284.77,
+            691.75
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "The process of digitalizing TV shows and printed matter is totally being financed by search engines like Yahoo. PROVA 01 - TÉCNICO DE NÍVEL SUPERIOR ÁREA: ADMINISTRAÇÃO GERAL",
+          "pagina": 6,
+          "bbox": [
+            28.21,
+            706.39,
+            284.78,
+            717.55
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 6,
+          "bbox": [
+            0.0,
+            579.5,
+            262.5,
+            842.0
+          ],
+          "imagem_id": "p6-img1"
+        }
+      ],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [
+        "elemento_visual_preservado"
+      ],
+      "bbox": [
+        28.21,
+        576.49,
+        563.81,
+        834.42
+      ],
+      "qualidade_pagina": 0.879
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q18",
+      "numero": 18,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 6,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Check the item in which the words in bold type express an idea of purpose.",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            128.89,
+            566.83,
+            152.05
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "“She’ll check databases (…) but rarely books, even though she admits that an author who spent years on a 300-page book might have a unique perspective”. (lines 24-27).",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            152.89,
+            566.84,
+            164.05
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "“Otherwise, they might as well not exist”. (line 32).",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            188.89,
+            549.97,
+            200.05
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "“… Yahoo and Microsoft are committing hundreds of millions of dollars collectively to scan books and other printed materials so they can be indexed and retrieved online.” (lines 35-38).",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            200.89,
+            566.76,
+            212.05
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "“Meanwhile, television shows formerly locked up in network or studio vaults are starting to emerge online”. (lines 39-40).",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            248.89,
+            566.75,
+            260.05
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "“Instead of wasting time finding information, they can focus more on assessing its worth.” (lines 60-62).",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            284.89,
+            566.8,
+            296.05
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        310.27,
+        115.57,
+        566.84,
+        308.05
+      ],
+      "qualidade_pagina": 0.879
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q19",
+      "numero": 19,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 6,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "In “Virtual communities may contribute to that end.” (line 70), the word that could replace may without changing the meaning of the sentence is:",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            334.1,
+            566.83,
+            369.25
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "will.",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            370.1,
+            343.75,
+            381.25
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "can.",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            382.1,
+            345.97,
+            393.25
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "must.",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            394.1,
+            351.97,
+            405.25
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "should.",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            406.1,
+            358.74,
+            417.25
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "need to.",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            418.1,
+            362.47,
+            429.25
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        310.27,
+        320.77,
+        566.83,
+        429.25
+      ],
+      "qualidade_pagina": 0.879
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q20",
+      "numero": 20,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 6,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "There are several ways to avoid the stress caused by instantly accessible information online (lines 58-78), EXCEPT to:",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            455.3,
+            566.8,
+            478.45
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "join virtual communities.",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            479.3,
+            431.46,
+            490.45
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "develop good research skills.",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            491.3,
+            452.44,
+            502.45
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "be able to evaluate what you find.",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            503.29,
+            471.24,
+            514.45
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "assume that what appears first is the best.",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            515.29,
+            512.48,
+            526.45
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "use technologies that push relevant items to the top.",
+          "pagina": 6,
+          "bbox": [
+            310.27,
+            527.29,
+            554.44,
+            538.45
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        294.73,
+        441.97,
+        566.8,
+        759.08
+      ],
+      "qualidade_pagina": 0.879
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q21",
+      "numero": 21,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 7,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "O Decreto nº 5.450, de 31 de maio de 2005, regulamenta o pregão na forma eletrônica para aquisição de bens e serviços comuns. Após a fase preparatória, passa-se à fase externa do pregão, iniciada com a convocação dos interessados por meio de publicação de avisos. Para valores estimados para contratação de até R$ 650.000,00, devem ser indicados os seguintes meios de divulgação:",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            155.84,
+            284.71,
+            240.79
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Diário Oficial da União e jornal local.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            241.93,
+            201.9,
+            253.09
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "Diário Oficial da União e meio eletrônico, na Internet.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            254.23,
+            273.18,
+            265.39
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "jornal local e meio eletrônico, na Internet.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            266.53,
+            223.7,
+            277.69
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "jornal de grande circulação local e Diário Oficial da União.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            278.83,
+            284.69,
+            289.99
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "jornal de grande circulação nacional e meio eletrônico, na Internet. a nulidade de seus atos ou contratos. Obras e serviços licitados deverão ter sua nulidade requerida quando: necimento. cução do projeto básico e do projeto executivo concomitantemente com a execução das obras e serviços contratados. rem o pagamento das obrigações decorrentes de obras ou serviços a serem executados no exercício financeiro em curso, de acordo com o respectivo cronograma. térios, data-base e periodicidade do reajustamento de preços, os critérios de atualização monetária entre a data do adimplemento das obrigações e a do efetivo pagamento.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            291.13,
+            284.66,
+            302.29
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        28.17,
+        142.63,
+        566.78,
+        336.98
+      ],
+      "qualidade_pagina": 0.981
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q22",
+      "numero": 22,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 7,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "O contrato assinado entre uma empresa pública e uma empreiteira estabeleceu, com clareza e precisão, as condições para a sua execução. Os serviços serão pagos por preço certo de unidades determinadas. Esse regime de contratação é por empreitada:",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            340.34,
+            284.72,
+            400.69
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "mista.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            401.83,
+            72.21,
+            412.99
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "integral.",
+          "pagina": 7,
+          "bbox": [
+            169.95,
+            401.83,
+            221.42,
+            412.99
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "por tarefa.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            414.13,
+            88.71,
+            425.29
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "por preço unitário.",
+          "pagina": 7,
+          "bbox": [
+            169.95,
+            414.13,
+            264.91,
+            425.29
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "por preço global. toda a execução do contrato, em compatibilidade com as obrigações por ele assumidas, todas as condições de habilitação e qualificação exigidas na licitação. Uma Autarquia do Governo Federal licitou uma obra de engenharia cujo objeto foi a reforma da sua unidade de pesqui- sas. O valor estimado foi de R$1.000.000,00. Esta modalidade de licitação deve ser enquadrada como:",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            426.43,
+            117.2,
+            437.59
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        28.17,
+        327.13,
+        566.79,
+        459.97
+      ],
+      "qualidade_pagina": 0.981
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q23",
+      "numero": 23,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 7,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A autoridade competente de uma autarquia previu no instrumento convocatório de licitação a exigência de garantia na contratação do serviço. Ressalvado o previsto no §. 3º do Art. 56, a garantia estabelecida não poderá exceder, do valor do contrato, a:",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            463.34,
+            284.76,
+            523.69
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "15%.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            524.83,
+            67.71,
+            535.99
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "12%.",
+          "pagina": 7,
+          "bbox": [
+            169.95,
+            524.83,
+            209.6,
+            535.99
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "10%.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            537.13,
+            67.7,
+            548.29
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "",
+          "pagina": 7,
+          "bbox": [
+            169.94,
+            537.13,
+            182.66,
+            548.29
+          ],
+          "alertas": [
+            "alternativa_sem_texto"
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "5%. O Art. 7o, Parágrafo 2o, da Lei no 8.666/93 estabelece quatro condições fundamentais para o administrador público licitar obras e serviços, sob pena da infringência do disposto neste artigo implicar a nulidade dos atos ou contratos realizados: 7%. (1) existir orçamento detalhado em planilhas que expressem a composição de todos os custos, (2) houver previsão de recursos orçamentários que assegurem o pagamento das",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            549.43,
+            62.43,
+            560.59
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        28.17,
+        450.13,
+        566.78,
+        582.97
+      ],
+      "qualidade_pagina": 0.981
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q24",
+      "numero": 24,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 7,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "O critério estabelecido no edital de convocação de um processo licitatório foi o de seleção da proposta mais vantajosa para a administração. Essa condição foi explicitada nos contratos, por meio de cláusulas que definem os direitos e obri- gações das partes. Cabe ao administrador público conhecer os critérios e formas pelas quais o serviço foi contratado. Neste caso, a modalidade de licitação é do tipo:",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            586.34,
+            284.72,
+            671.29
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "melhor técnica.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            672.43,
+            111.92,
+            683.59
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "melhor técnica e menor preço.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            684.74,
+            177.21,
+            695.9
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "menor preço.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            697.04,
+            102.2,
+            708.2
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "menor lance.",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            709.34,
+            101.42,
+            720.49
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "técnica e preço. obrigações decorrentes, (3) o produto dela esperado estiver contemplado nas metas estabelecidas no Plano Plurianual de que trata o Art. 165 da Constituição Federal, quando for o caso, e (4): financeiros para a sua execução. vado por autoridade competente. o adequado tratamento ambiental. cia pública com ampla divulgação. PROVA 01 - TÉCNICO DE NÍVEL SUPERIOR ÁREA: ADMINISTRAÇÃO GERAL",
+          "pagina": 7,
+          "bbox": [
+            28.17,
+            721.64,
+            114.92,
+            732.8
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 7,
+          "bbox": [
+            0.0,
+            579.5,
+            262.5,
+            842.0
+          ],
+          "imagem_id": "p7-img1"
+        }
+      ],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [
+        "elemento_visual_preservado"
+      ],
+      "bbox": [
+        28.17,
+        573.13,
+        566.81,
+        834.42
+      ],
+      "qualidade_pagina": 0.981
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q25",
+      "numero": 25,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 7,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "O administrador público precisa conhecer a lei que rege as licitações para não infringir o disposto no artigo que implica a nulidade de seus atos ou contratos. Obras e serviços licitados deverão ter sua nulidade requerida quando:",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            127.81,
+            566.76,
+            173.78
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "estabelecerem o regime de execução ou a forma de for- necimento.",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            174.5,
+            566.75,
+            185.66
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "houver aprovação, pela autoridade competente, da exe- cução do projeto básico e do projeto executivo concomitantemente com a execução das obras e serviços contratados.",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            198.26,
+            566.76,
+            209.42
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "houver previsão de recursos orçamentários que assegu- rem o pagamento das obrigações decorrentes de obras ou serviços a serem executados no exercício financeiro em curso, de acordo com o respectivo cronograma.",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            244.64,
+            566.77,
+            255.8
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "definirem os preços e as condições de pagamento, os cri- térios, data-base e periodicidade do reajustamento de preços, os critérios de atualização monetária entre a data do adimplemento das obrigações e a do efetivo pagamento.",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            291.02,
+            566.78,
+            302.18
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "definirem a obrigação do contratado de manter, durante toda a execução do contrato, em compatibilidade com as obrigações por ele assumidas, todas as condições de habilitação e qualificação exigidas na licitação.",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            337.46,
+            566.76,
+            348.62
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        310.23,
+        115.33,
+        566.78,
+        383.42
+      ],
+      "qualidade_pagina": 0.981
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q26",
+      "numero": 26,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 7,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Uma Autarquia do Governo Federal licitou uma obra de engenharia cujo objeto foi a reforma da sua unidade de pesqui- sas. O valor estimado foi de R$1.000.000,00. Esta modalidade de licitação deve ser enquadrada como:",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            402.43,
+            566.79,
+            448.39
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "convite.",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            448.81,
+            360.27,
+            459.97
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "dispensa.",
+          "pagina": 7,
+          "bbox": [
+            452.01,
+            448.81,
+            510.98,
+            459.97
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "concurso.",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            460.39,
+            369.9,
+            471.55
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "leilão.",
+          "pagina": 7,
+          "bbox": [
+            451.92,
+            460.39,
+            494.48,
+            471.55
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "tomada de preços.",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            472.03,
+            408.26,
+            483.19
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        310.23,
+        389.95,
+        566.79,
+        483.19
+      ],
+      "qualidade_pagina": 0.981
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q27",
+      "numero": 27,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 7,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "O Art. 7o, Parágrafo 2o, da Lei no 8.666/93 estabelece quatro condições fundamentais para o administrador público licitar obras e serviços, sob pena da infringência do disposto neste artigo implicar a nulidade dos atos ou contratos realizados: 7%. (1) existir orçamento detalhado em planilhas que expressem a composição de todos os custos, (2) houver previsão de recursos orçamentários que assegurem o pagamento das obrigações decorrentes, (3) o produto dela esperado estiver contemplado nas metas estabelecidas no Plano Plurianual de que trata o Art. 165 da Constituição Federal, quando for o caso, e (4):",
+          "pagina": 7,
+          "bbox": [
+            192.32,
+            500.91,
+            566.81,
+            629.35
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "houver projeto básico aprovado pela autoridade competente.",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            629.84,
+            566.73,
+            640.99
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "incluir no objeto da licitação a obtenção de recursos financeiros para a sua execução.",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            641.41,
+            566.77,
+            652.57
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "existir projeto de viabilidade econômico-financeira apro- vado por autoridade competente.",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            664.64,
+            566.77,
+            675.79
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "estabelecer um conjunto de elementos que assegurem o adequado tratamento ambiental.",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            687.79,
+            566.77,
+            698.95
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "contratar a execução dos serviços mediante concorrên- cia pública com ampla divulgação. PROVA 01 - TÉCNICO DE NÍVEL SUPERIOR ÁREA: ADMINISTRAÇÃO GERAL",
+          "pagina": 7,
+          "bbox": [
+            310.23,
+            711.02,
+            566.78,
+            722.17
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        192.32,
+        489.73,
+        566.81,
+        834.42
+      ],
+      "qualidade_pagina": 0.981
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q28",
+      "numero": 28,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 8,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Os contratos regidos pela Lei 8.666/93 podem ser alterados unilateralmente pela Administração, com as devidas justificativas, quando:",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            128.54,
+            284.77,
+            164.29
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "houver necessidade de restabelecer a relação que as partes pactuaram inicialmente entre os encargos do contratado e a retribuição da Administração para a justa re- muneração da obra, objetivando manter o equilíbrio econômico-financeiro do contrato.",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            165.43,
+            284.69,
+            176.59
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "for conveniente a substituição da garantia de execução para preservar os elementos contratuais na sua integralidade.",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            226.93,
+            284.66,
+            238.09
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "for necessária a modificação do regime de execução da obra ou serviço, bem como do modo de fornecimento, em face de verificação técnica da inaplicabilidade dos termos contratuais.",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            263.83,
+            284.67,
+            274.99
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "for necessária a modificação da forma de pagamento, por imposição de circunstâncias supervenientes, mantido o valor inicial atualizado.",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            313.03,
+            284.68,
+            324.19
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "for necessária a modificação do valor contratual, em de- corrência de acréscimo ou diminuição quantitativa de seu objeto, nos limites permitidos por essa Lei.",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            349.93,
+            284.68,
+            361.09
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        28.21,
+        115.33,
+        284.78,
+        385.69
+      ],
+      "qualidade_pagina": 0.98
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q29",
+      "numero": 29,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 8,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Um administrador público de determinada organização precisa estabelecer o prazo mínimo de recebimento das pro- postas na modalidade de tomada de preços. Esse prazo, a ser contado, em dias, a partir da última publicação do edital resumido, é de:",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            408.74,
+            284.76,
+            469.09
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            469.99,
+            50.75,
+            481.15
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "10",
+          "pagina": 8,
+          "bbox": [
+            84.91,
+            469.99,
+            112.39,
+            481.15
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "15",
+          "pagina": 8,
+          "bbox": [
+            141.61,
+            469.99,
+            169.08,
+            481.15
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "maior autonomia da elaboração do produto final.",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            418.4,
+            534.94,
+            429.55
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "aumento da estrutura organizacional da empresa. Um órgão governamental arrecadador de tributos foi estruturado de forma a atender à desconcentração das ativi-",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            430.4,
+            541.74,
+            441.55
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        28.21,
+        395.53,
+        566.82,
+        491.95
+      ],
+      "qualidade_pagina": 0.98
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q30",
+      "numero": 30,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 8,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A Lei 8.666/93, Seção V, § 8º estabelece que o recebimento do material de valor superior ao limite estabelecido no Art. 23 da Lei, na modalidade de convite, deverá ser confiado ao(a):",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            504.14,
+            284.76,
+            539.89
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "diretor de suprimentos.",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            541.03,
+            144.91,
+            552.19
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "chefe do setor de compras.",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            553.33,
+            163.68,
+            564.49
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "qualquer servidor do setor de compras.",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            565.63,
+            213.17,
+            576.79
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "uma comissão de, no mínimo, dois membros.",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            577.93,
+            243.9,
+            589.09
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "uma comissão de, no mínimo, três membros. dades da organização e às peculiaridades locais. Este tipo de departamentalização é por: A direção executiva de uma organização contratou a elabo-",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            590.23,
+            242.41,
+            601.39
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        28.21,
+        490.93,
+        566.79,
+        613.15
+      ],
+      "qualidade_pagina": 0.98
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q31",
+      "numero": 31,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 8,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A Empresa X utiliza o sistema de reposição periódica de estoque. O pedido de reposição da peça M34 é feito no dia 20 dos meses pares do ano. O estoque existente no dia do pedido é de 1.250 unidades. O estoque da peça não pode ultrapassar 3.500 unidades. A quantidade a ser pedida, em unidades, é de:",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            624.43,
+            284.76,
+            697.09
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2.250",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            698.0,
+            69.18,
+            709.16
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "2.350",
+          "pagina": 8,
+          "bbox": [
+            169.92,
+            698.0,
+            210.94,
+            709.16
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "2.450",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            710.0,
+            69.18,
+            721.16
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "2.650",
+          "pagina": 8,
+          "bbox": [
+            169.92,
+            710.0,
+            210.96,
+            721.16
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "2.700 PROVA 01 - TÉCNICO DE NÍVEL SUPERIOR ÁREA: ADMINISTRAÇÃO GERAL ração de um manual para ser lido e utilizado pelos funcionários, em prol da organização. Definiu que o manual deveria explicitar processo decisório, delegação de autoridade, coordenação global, intervenção ambiental. Tal manual será o instrumento de orientação dos executivos na forma de gerenciar a empresa dentro e fora de seus limites. Esse é o típico manual de:",
+          "pagina": 8,
+          "bbox": [
+            28.21,
+            722.0,
+            69.18,
+            733.16
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 8,
+          "bbox": [
+            0.0,
+            579.5,
+            262.5,
+            842.0
+          ],
+          "imagem_id": "p8-img1"
+        }
+      ],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [
+        "elemento_visual_preservado"
+      ],
+      "bbox": [
+        28.21,
+        611.23,
+        566.81,
+        834.42
+      ],
+      "qualidade_pagina": 0.98
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q32",
+      "numero": 32,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 8,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Estoques são considerados um dos ativos mais importantes das empresas porque representam a possibilidade de conseguir uma vantagem competitiva em relação aos concorrentes. Para efeito contábil, os estoques são classificados em cinco categorias. Aquela que diz respeito aos itens utilizados nos processos de transformação em produtos acabados é:",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            129.25,
+            566.84,
+            200.41
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "em trânsito.",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            201.25,
+            378.97,
+            212.41
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "em consignação.",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            213.25,
+            401.45,
+            224.41
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "de matérias-primas.",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            225.25,
+            413.46,
+            236.41
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "de produtos em processo.",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            237.25,
+            440.46,
+            248.41
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "de produtos acabados.",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            249.25,
+            426.24,
+            260.41
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        310.27,
+        115.93,
+        566.84,
+        260.41
+      ],
+      "qualidade_pagina": 0.98
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q33",
+      "numero": 33,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 8,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "As empresas precisam ter estratégias para aquisição de bens materiais. Partes vitais do produto final eram produzidas, na maioria das vezes, internamente, mas essa concepção está mudando para parcerias estratégicas. Duas estratégias operacionais são empregadas para a decisão das aquisições de bens materiais: a verticalização e a horizontalização. Esta última significa:",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            286.46,
+            566.81,
+            369.61
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "independência de terceiros na composição do produto.",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            370.46,
+            564.22,
+            381.61
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "compra de terceiros dos itens que compõem o produto final.",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            382.46,
+            566.73,
+            393.61
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "domínio da tecnologia do produto final.",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            406.46,
+            493.71,
+            417.61
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "maior autonomia da elaboração do produto final.",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            418.4,
+            534.94,
+            429.55
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "aumento da estrutura organizacional da empresa.",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            430.4,
+            541.74,
+            441.55
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        310.27,
+        273.13,
+        566.81,
+        441.55
+      ],
+      "qualidade_pagina": 0.98
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q34",
+      "numero": 34,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 8,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Um órgão governamental arrecadador de tributos foi",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            468.8,
+            566.82,
+            479.95
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "D",
+          "texto": "30",
+          "pagina": 8,
+          "bbox": [
+            198.3,
+            469.99,
+            225.78,
+            481.15
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "45 estruturado de forma a atender à desconcentração das atividades da organização e às peculiaridades locais. Este tipo de departamentalização é por:",
+          "pagina": 8,
+          "bbox": [
+            254.94,
+            469.99,
+            282.47,
+            481.15
+          ]
+        },
+        {
+          "letra": "A",
+          "texto": "clientes.",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            516.79,
+            363.96,
+            527.95
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "área geográfica.",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            528.79,
+            396.25,
+            539.95
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "funções.",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            540.79,
+            363.96,
+            551.95
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        198.3,
+        455.53,
+        566.82,
+        575.95
+      ],
+      "qualidade_pagina": 0.98
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q35",
+      "numero": 35,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 8,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A direção executiva de uma organização contratou a elaboração de um manual para ser lido e utilizado pelos funcioná- rios, em prol da organização. Definiu que o manual deveria explicitar processo decisório, delegação de autoridade, coordenação global, intervenção ambiental. Tal manual será o instrumento de orientação dos executivos na forma de gerenciar a empresa dentro e fora de seus limites. Esse é o típico manual de:",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            601.99,
+            566.81,
+            697.15
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "instruções.",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            697.99,
+            375.25,
+            709.15
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "formulários.",
+          "pagina": 8,
+          "bbox": [
+            451.99,
+            697.99,
+            519.25,
+            709.15
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "métodos operacionais.",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            709.99,
+            425.49,
+            721.15
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "processo.",
+          "pagina": 8,
+          "bbox": [
+            452.01,
+            709.99,
+            511.73,
+            721.15
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "política.",
+          "pagina": 8,
+          "bbox": [
+            310.27,
+            721.99,
+            360.97,
+            733.15
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        229.62,
+        588.73,
+        566.81,
+        834.42
+      ],
+      "qualidade_pagina": 0.98
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q36",
+      "numero": 36,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 9,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A elaboração de fluxograma é uma das técnicas mais utilizadas nos estudos de processos administrativos. O uso de uma simbologia universal permite a leitura do fluxograma por profissionais de diferentes nacionalidades. Os símbolos da Associação dos Engenheiros Mecânicos dos Estados Unidos da América (ASME) são adotados na elaboração dos fluxogramas vertical e horizontal. Operação, transporte, controle, espera, arquivo provisório e arquivo definitivo têm sím- bolos que os identificam. Nessa perspectiva, os símbolos que definem um fluxo de operação, controle e transporte, nessa ordem, são:",
+          "pagina": 9,
+          "bbox": [
+            28.83,
+            129.25,
+            285.42,
+            260.41
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "",
+          "pagina": 9,
+          "bbox": [
+            28.17,
+            263.3,
+            44.32,
+            274.38
+          ],
+          "alertas": [
+            "alternativa_sem_texto"
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "",
+          "pagina": 9,
+          "bbox": [
+            28.17,
+            286.16,
+            44.32,
+            297.24
+          ],
+          "alertas": [
+            "alternativa_sem_texto"
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "",
+          "pagina": 9,
+          "bbox": [
+            28.17,
+            309.14,
+            44.9,
+            320.22
+          ],
+          "alertas": [
+            "alternativa_sem_texto"
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "",
+          "pagina": 9,
+          "bbox": [
+            28.17,
+            332.12,
+            44.9,
+            343.2
+          ],
+          "alertas": [
+            "alternativa_sem_texto"
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "",
+          "pagina": 9,
+          "bbox": [
+            28.17,
+            354.98,
+            44.32,
+            366.06
+          ],
+          "alertas": [
+            "alternativa_sem_texto"
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        28.17,
+        115.93,
+        285.42,
+        366.06
+      ],
+      "qualidade_pagina": 0.997
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q37",
+      "numero": 37,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 9,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Burocracia é uma forma de organização de trabalho que apresenta funções e disfunções, em maior ou menor grau. É considerada disfunção o(a):",
+          "pagina": 9,
+          "bbox": [
+            28.83,
+            392.06,
+            285.38,
+            427.15
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ritualismo.",
+          "pagina": 9,
+          "bbox": [
+            28.83,
+            428.0,
+            90.86,
+            439.15
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "impessoalidade.",
+          "pagina": 9,
+          "bbox": [
+            28.83,
+            440.0,
+            116.36,
+            451.15
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "hierarquia.",
+          "pagina": 9,
+          "bbox": [
+            28.83,
+            452.0,
+            90.86,
+            463.15
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "divisão do trabalho.",
+          "pagina": 9,
+          "bbox": [
+            28.83,
+            464.0,
+            129.07,
+            475.15
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "formalidade.",
+          "pagina": 9,
+          "bbox": [
+            28.83,
+            476.0,
+            98.36,
+            487.15
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        28.83,
+        378.73,
+        285.38,
+        487.15
+      ],
+      "qualidade_pagina": 0.997
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q38",
+      "numero": 38,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 9,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "O gestor de processos organizacionais utiliza a eficiência e a eficácia como critérios de mensuração de avaliação de desempenho das organizações. Ao se definir a organização como um sistema de recursos que busca objetivos, a eficácia é:",
+          "pagina": 9,
+          "bbox": [
+            28.83,
+            513.2,
+            285.38,
+            572.35
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "realizar tarefas.",
+          "pagina": 9,
+          "bbox": [
+            28.83,
+            573.2,
+            112.58,
+            584.35
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "estabeler meios.",
+          "pagina": 9,
+          "bbox": [
+            28.83,
+            585.2,
+            117.69,
+            596.35
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "cumprir obrigações.",
+          "pagina": 9,
+          "bbox": [
+            28.83,
+            597.2,
+            131.35,
+            608.35
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "pesquisa de opiniões.",
+          "pagina": 9,
+          "bbox": [
+            310.89,
+            515.96,
+            422.35,
+            527.11
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "projeções derivadas. Considerando que as organizações são orientadas para alcançar objetivos, os administradores precisam ter apurada percepção das forças que os geram para identificá-las,",
+          "pagina": 9,
+          "bbox": [
+            310.89,
+            542.17,
+            416.35,
+            553.33
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        28.83,
+        499.93,
+        567.43,
+        628.45
+      ],
+      "qualidade_pagina": 0.997
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q39",
+      "numero": 39,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 9,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A teoria clássica da administração apresenta conceitos com ênfase nas estruturas que a organização deveria possuir para se tornar mais eficiente. Fayol, fundador dessa teoria, escreveu que toda estrutura organizacional apresenta seis funções: técnica, comercial, financeira, de segurança, contábil e:",
+          "pagina": 9,
+          "bbox": [
+            28.83,
+            634.4,
+            285.38,
+            693.55
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "informacional.",
+          "pagina": 9,
+          "bbox": [
+            28.83,
+            694.4,
+            105.94,
+            705.55
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "de engenharia.",
+          "pagina": 9,
+          "bbox": [
+            28.83,
+            706.4,
+            109.58,
+            717.55
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "de controladoria. classificá-las e definir a sua utilidade. Nessa perspectiva, está correto afirmar que as forças internas que produzem objetivos são:",
+          "pagina": 9,
+          "bbox": [
+            28.83,
+            718.4,
+            117.86,
+            729.55
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "clientes em potencial.",
+          "pagina": 9,
+          "bbox": [
+            310.89,
+            682.76,
+            423.09,
+            693.91
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "de marketing. PROVA 01 - TÉCNICO DE NÍVEL SUPERIOR ÁREA: ADMINISTRAÇÃO GERAL",
+          "pagina": 9,
+          "bbox": [
+            170.6,
+            706.4,
+            247.55,
+            717.55
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 9,
+          "bbox": [
+            0.0,
+            579.5,
+            262.5,
+            842.0
+          ],
+          "imagem_id": "p9-img1"
+        }
+      ],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [
+        "elemento_visual_preservado"
+      ],
+      "bbox": [
+        28.83,
+        621.13,
+        567.45,
+        834.42
+      ],
+      "qualidade_pagina": 0.997
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q40",
+      "numero": 40,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 9,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A estrutura organizacional de uma organização é representada por um gráfico denominado organograma. Nele podem-se ler as seguintes informações: divisão do trabalho, comunicação e autoridade e hierarquia. Esta última informação é representada por:",
+          "pagina": 9,
+          "bbox": [
+            310.89,
+            129.98,
+            567.44,
+            193.52
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "retângulos que indicam unidades de trabalho.",
+          "pagina": 9,
+          "bbox": [
+            310.89,
+            195.5,
+            524.34,
+            206.66
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "retângulos que definem responsabilidade dos cargos.",
+          "pagina": 9,
+          "bbox": [
+            310.89,
+            208.58,
+            558.06,
+            219.74
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "retângulos que definem responsabilidade dos departamentos.",
+          "pagina": 9,
+          "bbox": [
+            310.89,
+            221.66,
+            567.3,
+            232.82
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "linhas cheias que ligam retângulos, mostrando a depen- dência dos cargos.",
+          "pagina": 9,
+          "bbox": [
+            310.89,
+            234.8,
+            567.34,
+            245.96
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "número de níveis em que os retângulos estão agrupados.",
+          "pagina": 9,
+          "bbox": [
+            310.89,
+            260.96,
+            567.36,
+            272.12
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        310.89,
+        115.93,
+        567.44,
+        272.12
+      ],
+      "qualidade_pagina": 0.997
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q41",
+      "numero": 41,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 9,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A sobrevivência das empresas, públicas ou privadas, está diretamente relacionada à capacidade de reagir aos desafios dos ambientes internos e externos. Empresas proativas conseguem melhor reagir, e, portanto, são empresas que:",
+          "pagina": 9,
+          "bbox": [
+            310.89,
+            296.78,
+            567.44,
+            347.24
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "lutam para preservar a manutenção do status quo.",
+          "pagina": 9,
+          "bbox": [
+            310.89,
+            349.16,
+            545.39,
+            360.32
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "configuram um espírito conservador.",
+          "pagina": 9,
+          "bbox": [
+            310.89,
+            362.3,
+            483.1,
+            373.46
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "têm capacidade de adaptação a novas situações.",
+          "pagina": 9,
+          "bbox": [
+            310.89,
+            375.38,
+            542.34,
+            386.54
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "preservam a tradição dos seus fundadores.",
+          "pagina": 9,
+          "bbox": [
+            310.89,
+            388.46,
+            513.84,
+            399.61
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "processam negativamente o feedback ambiental.",
+          "pagina": 9,
+          "bbox": [
+            310.89,
+            401.6,
+            541.64,
+            412.76
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        310.89,
+        282.79,
+        567.44,
+        412.76
+      ],
+      "qualidade_pagina": 0.997
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q42",
+      "numero": 42,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 9,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Planejamento é o instrumento utilizado pelas organizações para gerenciar o futuro. Estudar o futuro, então, é um grande desafio para os administradores e várias técnicas são usadas para tal fim. A que diz respeito a associações entre o comportamento entre duas variáveis é conhecida como:",
+          "pagina": 9,
+          "bbox": [
+            310.89,
+            437.36,
+            567.45,
+            500.95
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "relações causais.",
+          "pagina": 9,
+          "bbox": [
+            310.89,
+            502.88,
+            404.36,
+            514.03
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "pesquisa de opiniões.",
+          "pagina": 9,
+          "bbox": [
+            310.89,
+            515.96,
+            422.35,
+            527.11
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "análise de séries temporais.",
+          "pagina": 9,
+          "bbox": [
+            310.89,
+            529.1,
+            450.07,
+            540.26
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "projeções derivadas.",
+          "pagina": 9,
+          "bbox": [
+            310.89,
+            542.17,
+            416.35,
+            553.33
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "método Delphi.",
+          "pagina": 9,
+          "bbox": [
+            310.89,
+            555.25,
+            393.08,
+            566.41
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        170.6,
+        423.37,
+        567.45,
+        584.35
+      ],
+      "qualidade_pagina": 0.997
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q43",
+      "numero": 43,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 9,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Considerando que as organizações são orientadas para alcançar objetivos, os administradores precisam ter apurada percepção das forças que os geram para identificá-las, classificá-las e definir a sua utilidade. Nessa perspectiva, está correto afirmar que as forças internas que produzem objetivos são:",
+          "pagina": 9,
+          "bbox": [
+            310.89,
+            591.08,
+            567.45,
+            667.76
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "D",
+          "texto": "obter resultados.",
+          "pagina": 9,
+          "bbox": [
+            170.43,
+            585.2,
+            260.29,
+            596.35
+          ]
+        },
+        {
+          "letra": "A",
+          "texto": "fornecedores de material.",
+          "pagina": 9,
+          "bbox": [
+            310.89,
+            669.67,
+            437.35,
+            680.83
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "clientes em potencial.",
+          "pagina": 9,
+          "bbox": [
+            310.89,
+            682.76,
+            423.09,
+            693.91
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "concorrentes do ramo.",
+          "pagina": 9,
+          "bbox": [
+            310.89,
+            695.9,
+            425.37,
+            707.05
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "escassez de recursos. PROVA 01 - TÉCNICO DE NÍVEL SUPERIOR ÁREA: ADMINISTRAÇÃO GERAL",
+          "pagina": 9,
+          "bbox": [
+            310.89,
+            722.05,
+            426.87,
+            733.21
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        170.43,
+        577.09,
+        567.45,
+        834.42
+      ],
+      "qualidade_pagina": 0.997
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q44",
+      "numero": 44,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 10,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Em relação aos níveis de planejamento de uma organização, é correto afirmar que os planos que definem os objetivos para toda a organização e sua relação com o ambiente são os:",
+          "pagina": 10,
+          "bbox": [
+            28.21,
+            129.37,
+            284.74,
+            164.11
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "estratégicos.",
+          "pagina": 10,
+          "bbox": [
+            28.21,
+            164.77,
+            101.4,
+            175.93
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "operacionais.",
+          "pagina": 10,
+          "bbox": [
+            169.92,
+            164.77,
+            244.68,
+            175.93
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "táticos.",
+          "pagina": 10,
+          "bbox": [
+            28.21,
+            176.59,
+            77.41,
+            187.75
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "departamentais.",
+          "pagina": 10,
+          "bbox": [
+            169.93,
+            176.59,
+            256.68,
+            187.75
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "funcionais.",
+          "pagina": 10,
+          "bbox": [
+            28.21,
+            188.35,
+            91.68,
+            199.51
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        28.21,
+        116.23,
+        284.74,
+        199.51
+      ],
+      "qualidade_pagina": 1.0
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q45",
+      "numero": 45,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 10,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "O planejamento estratégico de uma organização compreende, entre outros passos, a análise de oportunidades e ame- aças geradas por seu ambiente. Informações produzidas pelo mercado são importantes para possibilitar à organização identificar nichos de atuação, tendências de comportamento e necessidades. Nessa direção, é correto afirmar que o estudo e a classificação dos clientes de acordo com a distribui- ção etária, sexo, tamanho da família, tempo de casamento, renda, profissão, escolaridade e religião correspondem ao enfoque:",
+          "pagina": 10,
+          "bbox": [
+            28.21,
+            223.75,
+            284.77,
+            341.12
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "geográfico.",
+          "pagina": 10,
+          "bbox": [
+            28.21,
+            341.78,
+            92.48,
+            352.94
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "demográfico.",
+          "pagina": 10,
+          "bbox": [
+            170.0,
+            341.78,
+            242.44,
+            352.94
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "psicossocial.",
+          "pagina": 10,
+          "bbox": [
+            28.21,
+            353.6,
+            102.18,
+            364.76
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "comportamental.",
+          "pagina": 10,
+          "bbox": [
+            169.92,
+            353.6,
+            259.68,
+            364.76
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "tecnológico. aquelas que: As organizações existem para cumprir um papel no mundo contemporâneo. Produzem serviços, produtos, infra-estrutura. Diferentes stakeholders contribuem com as organizações com capital, trabalho, matéria-prima, infra-estrutura legal, compra de produtos e serviços, e são recompensados com",
+          "pagina": 10,
+          "bbox": [
+            28.21,
+            365.36,
+            97.68,
+            376.52
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        28.21,
+        211.09,
+        566.83,
+        391.21
+      ],
+      "qualidade_pagina": 1.0
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q46",
+      "numero": 46,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 10,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "No mundo contemporâneo, técnicas e teorias administrativas são desenvolvidas para melhorar o desempenho das organizações. Mudanças no modo de ver e administrar as organi- zações ocorreram no final do século passado e continuam a ocorrer. Uma das técnicas mais difundidas, nos últimos anos, é aquela por meio da qual a organização compara o seu desempenho com outra de desempenho comprovadamente superior. A idéia central é procurar novas práticas administrativas existentes no mercado e adotá-las. Essa aborda- gem é conhecida por:",
+          "pagina": 10,
+          "bbox": [
+            28.21,
+            400.76,
+            284.77,
+            518.12
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "reengenharia.",
+          "pagina": 10,
+          "bbox": [
+            28.21,
+            518.78,
+            103.58,
+            529.94
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "outsourcing.",
+          "pagina": 10,
+          "bbox": [
+            169.82,
+            518.78,
+            240.19,
+            529.94
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "empowerment.",
+          "pagina": 10,
+          "bbox": [
+            28.21,
+            530.6,
+            108.21,
+            541.76
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "benchmarking.",
+          "pagina": 10,
+          "bbox": [
+            169.93,
+            530.6,
+            252.21,
+            541.76
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "balenced scorecard.",
+          "pagina": 10,
+          "bbox": [
+            28.21,
+            542.36,
+            133.71,
+            553.52
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        28.21,
+        388.09,
+        284.77,
+        553.52
+      ],
+      "qualidade_pagina": 1.0
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q47",
+      "numero": 47,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 10,
+      "status": "REVISAR",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A gestão organizacional é influenciada pelo comportamento do líder, a forma pela qual ele se relaciona com seus liderados, como exerce sua autoridade. Autoridade, conforme Max Weber, estudioso alemão, está diretamente relacionada com a possibilidade de uma ordem ou comando ser obedecida por uma pessoa ou um grupo. Segundo ele, há três formas de autoridade: tradicional, carismática e racional-legal. Em relação à autoridade carismática, é correto afirmar que ela:",
+          "pagina": 10,
+          "bbox": [
+            28.21,
+            577.76,
+            284.77,
+            671.54
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "passa de geração a geração.",
+          "pagina": 10,
+          "bbox": [
+            28.21,
+            672.2,
+            171.18,
+            683.35
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "cria direitos e obrigações para subordinados.",
+          "pagina": 10,
+          "bbox": [
+            28.21,
+            683.96,
+            239.37,
+            695.11
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "baseia-se nas qualidades pessoais do líder.",
+          "pagina": 10,
+          "bbox": [
+            28.21,
+            695.78,
+            234.17,
+            706.93
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "baseia-se em normas, registros, regulamentos.",
+          "pagina": 10,
+          "bbox": [
+            28.21,
+            707.6,
+            249.9,
+            718.76
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "baseia-se nos usos e costumes. PROVA 01 - TÉCNICO DE NÍVEL SUPERIOR ÁREA: ADMINISTRAÇÃO GERAL humanas para atuar de forma eficiente na sua organização. Maslow, estudioso dessa matéria, desenvolveu a teoria da motivação. Para ele, as necessidades humanas estão organizadas hierarquicamente. À medida que as necessidades mais baixas da hierarquia são atendidas, surgem as mais altas. As necessidades mais elevadas, que estão no topo da hierarquia de Maslow, são:",
+          "pagina": 10,
+          "bbox": [
+            28.21,
+            719.36,
+            186.9,
+            730.52
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [
+        {
+          "tipo": "imagem",
+          "texto": "",
+          "pagina": 10,
+          "bbox": [
+            0.0,
+            579.5,
+            262.5,
+            842.0
+          ],
+          "imagem_id": "p10-img1"
+        }
+      ],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [
+        "elemento_visual_preservado"
+      ],
+      "bbox": [
+        28.21,
+        565.09,
+        566.81,
+        834.42
+      ],
+      "qualidade_pagina": 1.0
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q48",
+      "numero": 48,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 10,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Organizações públicas ou privadas enfrentam desafios e dilemas ao ter de decidir que rumo tomar, qual solução adotar, quanto investir e o que fazer. É o processo de tomar decisão. Para tanto, as decisões podem ser classificadas em programadas, não programadas, estratégicas, administrativas, operacionais, satisfatórias, coletivas, individuais, maximizadas e otimizadas. As decisões operacionais são aquelas que:",
+          "pagina": 10,
+          "bbox": [
+            310.27,
+            131.11,
+            566.83,
+            234.02
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "estabelecem estratégias.",
+          "pagina": 10,
+          "bbox": [
+            310.27,
+            235.94,
+            436.74,
+            247.1
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "definem meios e recursos.",
+          "pagina": 10,
+          "bbox": [
+            310.27,
+            249.02,
+            441.95,
+            260.18
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "resolvem problemas recorrentes.",
+          "pagina": 10,
+          "bbox": [
+            310.27,
+            262.16,
+            468.22,
+            273.32
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "escolhem objetivos para a organização.",
+          "pagina": 10,
+          "bbox": [
+            310.27,
+            275.24,
+            498.23,
+            286.4
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "se apresentam de forma diferente a cada ocorrência.",
+          "pagina": 10,
+          "bbox": [
+            310.27,
+            288.32,
+            555.21,
+            299.48
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        310.27,
+        117.07,
+        566.83,
+        299.48
+      ],
+      "qualidade_pagina": 1.0
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q49",
+      "numero": 49,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 10,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "As organizações existem para cumprir um papel no mundo contemporâneo. Produzem serviços, produtos, infra-estrutura. Diferentes stakeholders contribuem com as organizações com capital, trabalho, matéria-prima, infra-estrutura legal, compra de produtos e serviços, e são recompensados com o retorno do investimento, com a remuneração do trabalho, fonte de rendimento, taxas e impostos, preços, disponibilidade e qualidade dos produtos e serviços. Desta forma, a contribuição fornecida às organizações com infra-estrutura social, legal, econômica e material é feita pelo seguinte stakeholder:",
+          "pagina": 10,
+          "bbox": [
+            310.27,
+            327.62,
+            566.83,
+            469.75
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "empregados.",
+          "pagina": 10,
+          "bbox": [
+            310.27,
+            471.73,
+            383.46,
+            482.89
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "fornecedores.",
+          "pagina": 10,
+          "bbox": [
+            310.27,
+            484.81,
+            385.74,
+            495.97
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "clientes e usuários.",
+          "pagina": 10,
+          "bbox": [
+            310.27,
+            497.89,
+            411.96,
+            509.05
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "governo e sociedade.",
+          "pagina": 10,
+          "bbox": [
+            310.27,
+            511.03,
+            418.74,
+            522.19
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "acionistas e proprietários.",
+          "pagina": 10,
+          "bbox": [
+            310.27,
+            524.11,
+            438.95,
+            535.27
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        310.27,
+        313.63,
+        566.83,
+        535.27
+      ],
+      "qualidade_pagina": 1.0
+    },
+    {
+      "id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006_Q50",
+      "numero": 50,
+      "source_pdf": "administracao-geral-epe-cesgranrio-2006_prova.pdf",
+      "pagina": 10,
+      "status": "APROVADA",
+      "metodo_extracao": "nativo",
+      "enunciado": [
+        {
+          "tipo": "paragrafo",
+          "texto": "O gestor organizacional deve conhecer as necessidades humanas para atuar de forma eficiente na sua organização. Maslow, estudioso dessa matéria, desenvolveu a teoria da motivação. Para ele, as necessidades humanas estão organizadas hierarquicamente. À medida que as necessidades mais baixas da hierarquia são atendidas, surgem as mais altas. As necessidades mais elevadas, que estão no topo da hierarquia de Maslow, são:",
+          "pagina": 10,
+          "bbox": [
+            310.27,
+            563.41,
+            566.81,
+            666.26
+          ]
+        }
+      ],
+      "comando": "",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "de auto-realização.",
+          "pagina": 10,
+          "bbox": [
+            310.27,
+            668.23,
+            412.74,
+            679.39
+          ]
+        },
+        {
+          "letra": "B",
+          "texto": "de segurança e de estima.",
+          "pagina": 10,
+          "bbox": [
+            310.27,
+            681.32,
+            445.75,
+            692.47
+          ]
+        },
+        {
+          "letra": "C",
+          "texto": "sociais e de segurança.",
+          "pagina": 10,
+          "bbox": [
+            310.27,
+            694.4,
+            433.73,
+            705.55
+          ]
+        },
+        {
+          "letra": "D",
+          "texto": "fisiológicas e de segurança.",
+          "pagina": 10,
+          "bbox": [
+            310.27,
+            707.53,
+            450.95,
+            718.69
+          ]
+        },
+        {
+          "letra": "E",
+          "texto": "fisiológicas e sociais.",
+          "pagina": 10,
+          "bbox": [
+            310.27,
+            720.61,
+            423.23,
+            731.77
+          ]
+        }
+      ],
+      "textos_apoio": [],
+      "formulas": [],
+      "imagens": [],
+      "tabelas": [],
+      "listas": [],
+      "secao": "",
+      "metadados": {
+        "base_id": "ADMINISTRACAO_GERAL_EPE_CESGRANRIO_2006"
+      },
+      "alertas": [],
+      "bbox": [
+        229.62,
+        549.43,
+        566.81,
+        834.42
+      ],
+      "qualidade_pagina": 1.0
+    }
+  ]
+}

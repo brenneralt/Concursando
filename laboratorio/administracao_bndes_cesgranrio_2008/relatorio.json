@@ -1,0 +1,48 @@
+{
+  "entrada": {
+    "arquivo": "administracao-bndes-cesgranrio-2008_prova.pdf",
+    "paginas": 15
+  },
+  "contagem": {
+    "antigo": 70,
+    "novo": 70,
+    "comuns": 70,
+    "so_no_antigo": [],
+    "so_no_novo": []
+  },
+  "enunciado": {
+    "similarity_mediana": 0.982,
+    "similarity_min": 0.039,
+    "similarity_max": 1.0,
+    "iguais_acima_0_90": 50,
+    "entre_0_60_e_0_90": 2,
+    "abaixo_0_60": 18,
+    "vazios_no_antigo": 0,
+    "vazios_no_novo": 0
+  },
+  "alternativas": {
+    "media_com_texto_antigo": 4.86,
+    "media_com_texto_novo": 4.97,
+    "completas_A_E_antigo": 68,
+    "completas_A_E_novo": 68
+  },
+  "tempos_s": {
+    "antigo": 0.22,
+    "novo": 0.157
+  },
+  "qualidade_novo": {
+    "total": 70,
+    "por_status": {
+      "APROVADA": 58,
+      "REVISAR": 12,
+      "INCOMPLETA": 0
+    },
+    "por_codigo": {
+      "elemento_visual": 10,
+      "elemento_visual_preservado": 10,
+      "alternativas_incompletas": 2,
+      "apoio_inferido": 1
+    }
+  },
+  "observacao": "Métricas de comparação estrutural na mesma entrada. Não representam precisão: precisão exige referência validada contra o PDF (ETAPA 8)."
+}

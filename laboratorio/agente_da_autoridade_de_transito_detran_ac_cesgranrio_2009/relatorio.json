@@ -1,0 +1,43 @@
+{
+  "entrada": {
+    "arquivo": "agente-da-autoridade-de-transito-detran-ac-cesgranrio-2009_prova.pdf",
+    "paginas": 1
+  },
+  "contagem": {
+    "antigo": 0,
+    "novo": 0,
+    "comuns": 0,
+    "so_no_antigo": [],
+    "so_no_novo": []
+  },
+  "enunciado": {
+    "similarity_mediana": 0.0,
+    "similarity_min": 0.0,
+    "similarity_max": 0.0,
+    "iguais_acima_0_90": 0,
+    "entre_0_60_e_0_90": 0,
+    "abaixo_0_60": 0,
+    "vazios_no_antigo": 0,
+    "vazios_no_novo": 0
+  },
+  "alternativas": {
+    "media_com_texto_antigo": 0,
+    "media_com_texto_novo": 0,
+    "completas_A_E_antigo": 0,
+    "completas_A_E_novo": 0
+  },
+  "tempos_s": {
+    "antigo": 0.02,
+    "novo": 0.019
+  },
+  "qualidade_novo": {
+    "total": 0,
+    "por_status": {
+      "APROVADA": 0,
+      "REVISAR": 0,
+      "INCOMPLETA": 0
+    },
+    "por_codigo": {}
+  },
+  "observacao": "Métricas de comparação estrutural na mesma entrada. Não representam precisão: precisão exige referência validada contra o PDF (ETAPA 8)."
+}
