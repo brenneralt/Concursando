@@ -353896,8 +353896,8 @@
     "alternativas": {
       "A": "“livros de negócio” (l. 2).",
       "B": "“clientes” (l. 4).",
-      "D": "“revista Fortune”. (l. 12)",
       "C": "“pranchas de surfe” (l. 9).",
+      "D": "“revista Fortune”. (l. 12)",
       "E": "“cool.” (l. 12)"
     },
     "gabarito": null,
@@ -354272,11 +354272,11 @@
     "assunto": "Administração",
     "enunciado": "As palavras que se acentuam pela mesma regra de “prévia” e “até”, respectivamente, são",
     "alternativas": {
-      "D": "5º",
-      "E": "6º",
       "A": "raízes e só.",
       "B": "inútil e baú.",
-      "C": "infindáveis e você."
+      "C": "infindáveis e você.",
+      "D": "5º",
+      "E": "6º"
     },
     "gabarito": null,
     "anulada": false,
@@ -358127,8 +358127,8 @@
     "assunto": "Administração",
     "enunciado": "Dois eventos A e B, independentes, são tais que P(A) > P(B), P(A  B) = 1",
     "alternativas": {
-      "B": "=  5 3 e P(A 6 .  O valor de P(AC",
       "A": "1",
+      "B": "=  5 3 e P(A 6 .  O valor de P(AC",
       "C": "1",
       "D": "1",
       "E": "2 Analista de Planejamento, Gestão e Infraestrutura em Informações Geográﬁ cas e Estatísticas A I"
@@ -359652,11 +359652,11 @@
     "assunto": "Administração",
     "enunciado": "Um órgão governamental arrecadador de tributos foi",
     "alternativas": {
-      "D": "30",
-      "E": "45 estruturado de forma a atender à desconcentração das atividades da organização e às peculiaridades locais. Este tipo de departamentalização é por:",
       "A": "clientes.",
       "B": "área geográfica.",
-      "C": "funções."
+      "C": "funções.",
+      "D": "30",
+      "E": "45 estruturado de forma a atender à desconcentração das atividades da organização e às peculiaridades locais. Este tipo de departamentalização é por:"
     },
     "gabarito": null,
     "anulada": false,
@@ -359737,10 +359737,10 @@
     "enunciado": "O gestor de processos organizacionais utiliza a eficiência e a eficácia como critérios de mensuração de avaliação de desempenho das organizações. Ao se definir a organização como um sistema de recursos que busca objetivos, a eficácia é:",
     "alternativas": {
       "A": "realizar tarefas.",
-      "C": "estabeler meios.",
-      "E": "cumprir obrigações.",
       "B": "pesquisa de opiniões.",
-      "D": "projeções derivadas. Considerando que as organizações são orientadas para alcançar objetivos, os administradores precisam ter apurada percepção das forças que os geram para identificá-las,"
+      "C": "estabeler meios.",
+      "D": "projeções derivadas. Considerando que as organizações são orientadas para alcançar objetivos, os administradores precisam ter apurada percepção das forças que os geram para identificá-las,",
+      "E": "cumprir obrigações."
     },
     "gabarito": null,
     "anulada": false,
@@ -359758,10 +359758,10 @@
     "enunciado": "A teoria clássica da administração apresenta conceitos com ênfase nas estruturas que a organização deveria possuir para se tornar mais eficiente. Fayol, fundador dessa teoria, escreveu que toda estrutura organizacional apresenta seis funções: técnica, comercial, financeira, de segurança, contábil e:",
     "alternativas": {
       "A": "informacional.",
-      "C": "de engenharia.",
-      "E": "de controladoria. classificá-las e definir a sua utilidade. Nessa perspectiva, está correto afirmar que as forças internas que produzem objetivos são:",
       "B": "clientes em potencial.",
-      "D": "de marketing. PROVA 01 - TÉCNICO DE NÍVEL SUPERIOR ÁREA: ADMINISTRAÇÃO GERAL"
+      "C": "de engenharia.",
+      "D": "de marketing. PROVA 01 - TÉCNICO DE NÍVEL SUPERIOR ÁREA: ADMINISTRAÇÃO GERAL",
+      "E": "de controladoria. classificá-las e definir a sua utilidade. Nessa perspectiva, está correto afirmar que as forças internas que produzem objetivos são:"
     },
     "gabarito": null,
     "anulada": false,
@@ -359841,10 +359841,10 @@
     "assunto": "Administração",
     "enunciado": "Considerando que as organizações são orientadas para alcançar objetivos, os administradores precisam ter apurada percepção das forças que os geram para identificá-las, classificá-las e definir a sua utilidade. Nessa perspectiva, está correto afirmar que as forças internas que produzem objetivos são:",
     "alternativas": {
-      "D": "obter resultados.",
       "A": "fornecedores de material.",
       "B": "clientes em potencial.",
       "C": "concorrentes do ramo.",
+      "D": "obter resultados.",
       "E": "escassez de recursos. PROVA 01 - TÉCNICO DE NÍVEL SUPERIOR ÁREA: ADMINISTRAÇÃO GERAL"
     },
     "gabarito": null,
@@ -365751,10 +365751,10 @@
     "enunciado": "A diferença, em bilhões de reais, entre a quantia que a Saúde deveria receber em 2006 e a que efetivamente recebeu é:",
     "alternativas": {
       "A": "3,7",
-      "C": "4,1",
-      "E": "4,7",
       "B": "3,9",
-      "D": "4,2"
+      "C": "4,1",
+      "D": "4,2",
+      "E": "4,7"
     },
     "gabarito": null,
     "anulada": false,
@@ -365772,10 +365772,10 @@
     "enunciado": "Considerando-se a alíquota, a distribuição de recursos e a quantia que a Saúde deveria receber em 2006 apresentadas na reportagem, pode-se concluir que, naquele ano, a arrecadação aproximada da CPMF, em bilhões de reais, foi:",
     "alternativas": {
       "A": "31,9",
-      "C": "46,0",
-      "E": "84,0 AGENTE ADMINISTRATIVO",
       "B": "33,6",
-      "D": "58,7"
+      "C": "46,0",
+      "D": "58,7",
+      "E": "84,0 AGENTE ADMINISTRATIVO"
     },
     "gabarito": null,
     "anulada": false,
@@ -368669,25 +368669,6 @@
     "tag": "APROVADA"
   },
   {
-    "id": "AGENTE_CENSITARIO_MUNICIPAL_E_SUPERVISOR_IBGE_CESGRANRIO_2010_Q08",
-    "banca": "CESGRANRIO",
-    "ano": 2010,
-    "orgao": "IBGE",
-    "cargo": "Agente Censitário Municipal e Supervisor",
-    "nivel": "Médio",
-    "disciplina": "Administração",
-    "assunto": "Administração",
-    "enunciado": "Analise a frase: “De hoje em diante a pipa vai custar cinco mil cruzeiros.” (A. 8-9). Flexionando-se a locução verbal destacada no futuro do pretérito do modo indicativo, na 3a pes- soa do plural tem-se:",
-    "alternativas": {
-      "A": "vão custar.",
-      "C": "fossem custar.",
-      "E": "iam custar."
-    },
-    "gabarito": null,
-    "anulada": false,
-    "tag": "REVISAR"
-  },
-  {
     "id": "AGENTE_CENSITARIO_MUNICIPAL_E_SUPERVISOR_IBGE_CESGRANRIO_2010_Q09",
     "banca": "CESGRANRIO",
     "ano": 2010,
@@ -368782,10 +368763,10 @@
     "assunto": "Administração",
     "enunciado": "Considere as seguintes informações: • hoje é dia 25 de fevereiro; • este ano é bissexto.",
     "alternativas": {
-      "B": "iriam custar.",
-      "D": "irão custar. Pergunta: Quantos dias já se passaram este ano? Considerando as duas informações e a pergunta, afirma-se que",
       "A": "a primeira informação, sozinha, é suficiente para res- ponder corretamente à pergunta e a segunda, insuficiente. ponder corretamente à pergunta e a segunda, insuficiente.",
+      "B": "iriam custar.",
       "C": "as duas informações, em conjunto, são suficientes para responder corretamente à pergunta e cada uma delas, sozinha, é insuficiente. responder corretamente à pergunta.",
+      "D": "irão custar. Pergunta: Quantos dias já se passaram este ano? Considerando as duas informações e a pergunta, afirma-se que",
       "E": "as duas informações, em conjunto, são insuficientes para responder corretamente à pergunta"
     },
     "gabarito": null,
@@ -369486,25 +369467,6 @@
     "tag": "APROVADA"
   },
   {
-    "id": "AGENTE_CENSITARIO_MUNICIPAL_E_SUPERVISOR_IBGE_CESGRANRIO_2010_Q47",
-    "banca": "CESGRANRIO",
-    "ano": 2010,
-    "orgao": "IBGE",
-    "cargo": "Agente Censitário Municipal e Supervisor",
-    "nivel": "Médio",
-    "disciplina": "Administração",
-    "assunto": "Administração",
-    "enunciado": "Há um tipo de avaliação de desempenho, que vem sendo bastante utilizado nas empresas modernas, que verifica capacidades, conhecimentos e características pessoais, distinguindo os profissionais quanto a suas habilidades e lacunas. Trata-se da avaliação por",
-    "alternativas": {
-      "A": "lista de verificação.",
-      "C": "escalas gráficas.",
-      "E": "competências."
-    },
-    "gabarito": null,
-    "anulada": false,
-    "tag": "REVISAR"
-  },
-  {
     "id": "AGENTE_CENSITARIO_MUNICIPAL_E_SUPERVISOR_IBGE_CESGRANRIO_2010_Q48",
     "banca": "CESGRANRIO",
     "ano": 2010,
@@ -369580,8 +369542,8 @@
     "alternativas": {
       "A": "nas páginas Web, existem Links ou vínculos que, quando",
       "B": "incidentes críticos. clicados com o ponteiro do mouse, abrem outras pági-",
-      "D": "objetivos. nas. dados do usuário, como por exemplo, um formulário de cadastro ou um formulário de busca.",
       "C": "fazer o download de algo significa fazer uma cópia de um arquivo do computador de um usuário para algum servidor na Internet. e enviar mensagens e textos pela internet.",
+      "D": "objetivos. nas. dados do usuário, como por exemplo, um formulário de cadastro ou um formulário de busca.",
       "E": "as comunidades virtuais, como o Orkut, são sites nos quais o usuário pode criar um perfil virtual para interagir com outros usuários, fazendo amigos, criando parcerias de trabalho, etc."
     },
     "gabarito": null,
