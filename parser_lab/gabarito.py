@@ -45,6 +45,14 @@ GAP_SEGMENTO_Y = 16.0   # gap vertical que separa seções/blocos
 TOL_LINHA_Y = 2.5       # tolerância de Y para mesma linha
 
 
+class Pseudo(dict):
+    """Mapa {num: letra} com metadados posicionais (página/bbox/cabeçalho).
+
+    O cabeçalho textual acima da coluna é o que identifica cargo/
+    especialidade daquela alternativa de gabarito."""
+    pass
+
+
 class Celula:
     __slots__ = ("pagina", "y", "x", "numero", "letra")
 
@@ -181,9 +189,18 @@ def _pseudo_colunas_segmento(segmento):
             if linha_seq == sorted(linha_seq):
                 vertical = False
 
+    def _pseudo(celulas_pseudo, res):
+        p = Pseudo(res)
+        p.x0 = min(c.x for c in celulas_pseudo)
+        p.x1 = max(c.x for c in celulas_pseudo)
+        p.y0 = min(c.y for c in celulas_pseudo)
+        p.pagina = celulas_pseudo[0].pagina
+        p.cabecalho = ""
+        return p
+
     if not vertical:
         res, conflitos = _montar_mapa(segmento)
-        return [res] if res and not conflitos else []
+        return [_pseudo(segmento, res)] if res and not conflitos else []
 
     # vertical: encadeia bandas contíguas (31-50 + 51-70) e separa
     # bandas com faixas sobrepostas (especialidades distintas)
@@ -192,21 +209,22 @@ def _pseudo_colunas_segmento(segmento):
         res, conflitos = _montar_mapa(banda)
         if conflitos:
             return []  # banda ambígua: descarta o segmento inteiro
-        infos.append((min(res), max(res), res))
+        infos.append((min(res), max(res), res, banda))
     infos.sort(key=lambda t: (t[0], t[1]))
 
     cadeias = []
-    for amin, amax, res in infos:
+    for amin, amax, res, banda in infos:
         adicionada = False
         for cadeia in cadeias:
             if cadeia["max"] + 1 == amin:
                 cadeia["res"].update(res)
+                cadeia["celulas"].extend(banda)
                 cadeia["max"] = amax
                 adicionada = True
                 break
         if not adicionada:
-            cadeias.append({"min": amin, "max": amax, "res": dict(res)})
-    return [c["res"] for c in cadeias]
+            cadeias.append({"min": amin, "max": amax, "res": dict(res), "celulas": list(banda)})
+    return [_pseudo(c["celulas"], c["res"]) for c in cadeias]
 
 
 def parsear_gabarito(pdf_path):
@@ -232,12 +250,14 @@ def parsear_gabarito(pdf_path):
     # 16 faixas no Banrisul = 5^16): DP escolhe o esqueleto de faixas,
     # candidatos enumerados são LIMITADOS e a escolha fina por legado é
     # faixa a faixa (escolher_por_legado, problema separável).
+    palavras = _palavras_por_pagina(pdf_path)
     pseudo_todas = []
     cadeias_por_pagina = []
     for pno in sorted(por_pagina):
         pseudo = []
         for seg in _segmentar_por_y(por_pagina[pno]):
             pseudo.extend(_pseudo_colunas_segmento(seg))
+        _anexar_cabecalhos(pseudo, palavras.get(pno, []))
         pseudo_todas.extend(pseudo)
         if not pseudo:
             continue
@@ -317,6 +337,109 @@ def _montar_candidatos(faixas, grupos, limite=MAX_CANDIDATOS):
     if faixas:
         montar(0, {})
     return candidatos
+
+
+def _palavras_por_pagina(pdf_path):
+    doc = pymupdf.open(pdf_path)
+    saida = {}
+    for pno, page in enumerate(doc, 1):
+        saida[pno] = page.get_text("words")
+    doc.close()
+    return saida
+
+
+def _anexar_cabecalhos(pseudos, words):
+    """Para cada pseudo, usa as 2 linhas mais próximas acima dele (dentro
+    da vizinhança horizontal) — é onde fica o título do cargo/especialidade
+    da coluna. Linhas mais distantes incluem legendas com todos os cargos
+    e poluem o casamento."""
+    if not words:
+        return
+    por_linha = collections.defaultdict(list)
+    for w in words:
+        por_linha[round(w[1], 1)].append(w)
+    linhas = [(y, sorted(ws, key=lambda t: t[0])) for y, ws in sorted(por_linha.items())]
+    for p in pseudos:
+        y0 = getattr(p, "y0", None)
+        if y0 is None:
+            continue
+        x0 = getattr(p, "x0", 0)
+        x1 = getattr(p, "x1", x0)
+        partes = []
+        usadas = 0
+        for y, ws in reversed(linhas):
+            if y >= y0 - 1 or y < y0 - 220:
+                continue
+            na_linha = [w[4] for w in ws if x0 - 15 <= w[0] <= x1 + 15]
+            if not na_linha:
+                continue
+            # pula linhas de células (tokens "31", "-", "B"...): o título
+            # do cargo está acima delas
+            celulas = sum(
+                1 for t in na_linha if re.fullmatch(r"(\d{1,3}[-–—]?|[A-Ea-e]|[-–—])", t)
+            )
+            if celulas >= 0.6 * len(na_linha):
+                continue
+            partes.extend(na_linha)
+            usadas += 1
+            if usadas >= 3:
+                break
+        partes.reverse()
+        p.cabecalho = " ".join(partes)[:300]
+
+
+def tokens_normalizados(texto):
+    """Tokens minúsculos sem acentos, sem stopwords (para casar cabeçalhos)."""
+    import unicodedata
+    if not texto:
+        return set()
+    t = unicodedata.normalize("NFKD", texto.lower())
+    t = "".join(c for c in t if not unicodedata.combining(c))
+    stop = {"de", "da", "do", "das", "dos", "em", "e", "o", "a", "para", "com", "cargo", "cesgranrio"}
+    return {tok for tok in re.findall(r"[a-z0-9]+", t) if tok not in stop and len(tok) > 1}
+
+
+def escolher_por_cabecalho(gab_info, tokens_alvo):
+    """Escolhe alternativas pelo cabeçalho posicional (cargo/especialidade).
+
+    Faixas com opção única são sempre aceitas; faixas com várias opções só
+    entram no mapa se o cabeçalho desempatar (vencedor único com placar>0).
+    Retorna (respostas, placar_total): mapa possivelmente parcial — quem
+    chama decide se a cobertura é aceitável. (None, 0) se nada foi resolvido
+    por cabeçalho em nenhuma cadeia."""
+    if not tokens_alvo:
+        return None, 0
+    melhor, chave_m = None, None
+    for cad in gab_info.get("cadeias", []):
+        escolhido = {}
+        resolvidas = 0
+        total = 0
+        for faixa in cad["faixas"]:
+            opcoes = cad["grupos"].get(faixa, [])
+            if not opcoes:
+                continue
+            placares = [
+                len(tokens_normalizados(getattr(p, "cabecalho", "")) & tokens_alvo)
+                for p in opcoes
+            ]
+            if len(opcoes) == 1:
+                total += placares[0]
+                for n, l in opcoes[0].items():
+                    escolhido.setdefault(n, l)
+                continue
+            topo = max(placares)
+            if topo == 0 or placares.count(topo) > 1:
+                continue  # faixa ambígua: fica fora do mapa
+            resolvidas += 1
+            total += topo
+            for n, l in opcoes[placares.index(topo)].items():
+                escolhido.setdefault(n, l)
+        chave = (resolvidas, total)
+        if resolvidas > 0 and (chave_m is None or chave > chave_m):
+            melhor, chave_m = escolhido, chave
+    if melhor is None:
+        return None, 0
+    return melhor, chave_m[1]
 
 
 def _esqueleto_cadeia(grupos):
