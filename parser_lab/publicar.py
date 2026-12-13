@@ -50,6 +50,7 @@ from parser_lab.gabarito import (  # noqa: E402
     melhor_candidato,
     escolher_por_cabecalho,
     tokens_normalizados,
+    cabecalho_por_numero,
 )
 from parser_lab.piloto import (  # noqa: E402
     PILOTO_SLUGS,
@@ -120,7 +121,10 @@ def resolver_gabarito(slug, questoes_novo, idx_com_gab):
     escolhido, ac, comp = melhor_candidato(info, ref)
     taxa = (ac / comp) if comp else 0.0
     if escolhido and comp >= 10 and taxa >= 0.9:
-        return escolhido, "legado_validado", {"acertos": ac, "comparados": comp}
+        return escolhido, "legado_validado", {
+            "acertos": ac, "comparados": comp,
+            "secoes": cabecalho_por_numero(info, escolhido),
+        }
 
     # cabeçalho posicional: título do cargo/especialidade acima da coluna
     _, orgao_slug, cargo_slug, _ = parse_slug_full(slug)
@@ -133,6 +137,7 @@ def resolver_gabarito(slug, questoes_novo, idx_com_gab):
         if comp_c < 3 or (ac_c / comp_c) >= 0.5:
             return cab, "cabecalho", {
                 "comparados": comp_c, "acertos": ac_c, "placar": placar,
+                "secoes": cabecalho_por_numero(info, cab),
             }
 
     cands = info["candidatos"]
@@ -145,11 +150,17 @@ def resolver_gabarito(slug, questoes_novo, idx_com_gab):
             distintos.append(c)
 
     if len(distintos) == 1:
-        return distintos[0], "candidato_unico", {"comparados": comp}
+        return distintos[0], "candidato_unico", {
+            "comparados": comp,
+            "secoes": cabecalho_por_numero(info, distintos[0]),
+        }
 
     # primeiro candidato quando a referência o valida fortemente
     if distintos and comp >= 3 and taxa_da_ref(distintos[0], ref) >= 0.85:
-        return distintos[0], "primeiro_validado", {"comparados": comp}
+        return distintos[0], "primeiro_validado", {
+            "comparados": comp,
+            "secoes": cabecalho_por_numero(info, distintos[0]),
+        }
 
     if len(distintos) > 1:
         consenso = {}
@@ -164,6 +175,7 @@ def resolver_gabarito(slug, questoes_novo, idx_com_gab):
             "comparados": comp,
             "acertos": ac,
             "n_candidatos": len(distintos),
+            "secoes": cabecalho_por_numero(info, consenso),
         }
 
     return {}, "sem_candidatos", {"comparados": comp}
@@ -194,12 +206,84 @@ def bloco_texto_lista(blocos):
 
 
 # ------------------------------------------------------------------ metadados
-def metadados_oficiais(slug, q, legado_match):
-    """(banca, ano, orgao, cargo, nivel, disciplina, assunto) ou None.
+def nivel_do_pdf(slug):
+    """Nível (Médio/Superior/Fundamental) declarado no cabeçalho do PDF
+    de gabarito ou da prova, p.ex. 'NÍVEL SUPERIOR – 1 a 28'."""
+    import pymupdf
+    for padrao in (f"{slug.replace('_', '-')}_gabarito*.pdf", f"{slug.replace('_', '-')}_prova.pdf"):
+        for path in sorted(glob.glob(str(DADOS_DIR / "raw_pdfs" / padrao)))[:1]:
+            try:
+                doc = pymupdf.open(path)
+                texto = "".join(p.get_text() for p in list(doc)[:2])
+                doc.close()
+            except Exception:
+                continue
+            m = re.search(r"nível\s+(médio|superior|fundamental)", texto, re.IGNORECASE)
+            if m:
+                return {"médio": "Médio", "superior": "Superior",
+                        "fundamental": "Fundamental"}[m.group(1).lower()]
+    return None
+
+
+def _norm_txt(s):
+    import unicodedata
+    t = unicodedata.normalize("NFKD", (s or "").lower())
+    return "".join(c for c in t if not unicodedata.combining(c))
+
+
+def nivel_por_orgao_cargo(slug, oficial):
+    """Último fallback de nível: maioria entre questões legadas do mesmo
+    órgão com token de cargo em comum (ex.: Liquigás Profissional Júnior)."""
+    _, orgao_slug, cargo_slug, _ = parse_slug_full(slug)
+    orgao_norm = re.sub(r"[^a-z0-9]", "", _norm_txt(orgao_slug))
+    if len(orgao_norm) < 3:
+        return None
+    genericos = {"tecnico", "auxiliar", "assistente", "profissional", "agente", "analista"}
+    tokens = {t for t in re.findall(r"[a-z]+", _norm_txt(cargo_slug))
+              if len(t) > 3 and t not in genericos}
+    votos = collections.Counter()
+    for q in oficial:
+        if not q.get("nivel"):
+            continue
+        alvo = re.sub(r"[^a-z0-9]", "", _norm_txt(q.get("orgao") or "") + _norm_txt(q.get("id") or ""))
+        if orgao_norm not in alvo:
+            continue
+        cargo_q = _norm_txt(q.get("cargo") or "")
+        if tokens and not any(t in cargo_q for t in tokens):
+            continue
+        votos[q["nivel"]] += 1
+    if not votos:
+        return None
+    topo, qtde = votos.most_common(1)[0]
+    return topo if qtde >= 3 and qtde >= 0.7 * sum(votos.values()) else None
+
+
+def disciplina_da_secao(cabecalho):
+    """Disciplina inferida do título da seção no gabarito, na taxonomia
+    do acervo legado (7 disciplinas). Sem casamento -> Específicos
+    (convenção legada para a parte específica da prova)."""
+    toks = tokens_normalizados(cabecalho or "")
+    if "portuguesa" in toks:
+        return "Língua Portuguesa"
+    if "raciocinio" in toks:
+        return "Raciocínio Lógico"
+    if "atualidades" in toks:
+        return "Atualidades"
+    if "ingles" in toks or "espanhol" in toks or "inglesa" in toks or "espanhola" in toks:
+        return "Conhecimentos Gerais"
+    if "gerais" in toks:
+        return "Conhecimentos Gerais"
+    return "Conhecimentos Específicos"
+
+
+def metadados_oficiais(slug, q, legado_match, nivel_prova=None, cabecalho_numero=""):
+    """(banca, ano, orgao, cargo, nivel, disciplina, assunto, provisorio).
 
     Prioridade: questão legada correspondente (metadados reais do acervo).
-    Sem legado: órgão/cargo/banca/ano do slug, mas nivel/disciplina/assunto
-    ficam pendentes (None) — não fabricamos valores."""
+    Sem legado: banca/ano/orgao/cargo do slug; nível da prova (irmãos
+    legados ou cabeçalho do PDF); disciplina pela seção do gabarito;
+    assunto = disciplina marcado como PROVISÓRIO (contado no relatório —
+    nunca apresentado como classificação real)."""
     banca_slug, orgao_slug, cargo_slug, ano_slug = parse_slug_full(slug)
     if slug in META_MAP:
         orgao_slug, cargo_slug = META_MAP[slug]
@@ -210,13 +294,14 @@ def metadados_oficiais(slug, q, legado_match):
             int(legado_match.get("ano") or ano_slug or 0),
             legado_match.get("orgao") or orgao_slug,
             legado_match.get("cargo") or cargo_slug,
-            legado_match.get("nivel"),
-            legado_match.get("disciplina"),
-            legado_match.get("assunto"),
+            legado_match.get("nivel") or nivel_prova,
+            legado_match.get("disciplina") or disciplina_da_secao(cabecalho_numero),
+            legado_match.get("assunto") or disciplina_da_secao(cabecalho_numero),
+            not bool(legado_match.get("assunto")),
         )
-    # sem legado, só é promovível se a seção trouxer disciplina utilizável;
-    # assunto/nivel continuam pendentes -> tratado pelo chamador
-    return (banca_slug, ano_slug, orgao_slug, cargo_slug, None, None, None)
+    disciplina = disciplina_da_secao(cabecalho_numero)
+    return (banca_slug, ano_slug, orgao_slug, cargo_slug, nivel_prova,
+            disciplina, disciplina, True)
 
 
 # ------------------------------------------------------------------ montagem
@@ -244,6 +329,21 @@ def montar_publicacao(slugs):
 
         gabmap, gab_metodo, gab_detalhe = resolver_gabarito(slug, questoes_novo, idx_com_gab)
         cont[f"gabarito_{gab_metodo}"] += 1
+        secoes = gab_detalhe.get("secoes", {}) if isinstance(gab_detalhe, dict) else {}
+
+        # nível da prova: maioria dos irmãos legados, senão cabeçalho do PDF
+        niveis_irmaos = collections.Counter()
+        for qn in questoes_novo:
+            irmao = melhor_meta.get(fingerprint_questao(qn))
+            if irmao and irmao.get("nivel"):
+                niveis_irmaos[irmao["nivel"]] += 1
+        nivel_prova = None
+        if niveis_irmaos:
+            topo_nivel, qtde_topo = niveis_irmaos.most_common(1)[0]
+            if qtde_topo >= sum(niveis_irmaos.values()) / 2:
+                nivel_prova = topo_nivel
+        if not nivel_prova:
+            nivel_prova = nivel_do_pdf(slug) or nivel_por_orgao_cargo(slug, oficial)
 
         for q in questoes_novo:
             status = q.get("status")
@@ -287,13 +387,18 @@ def montar_publicacao(slugs):
                 continue
 
             legado_match = melhor_meta.get(fp)
-            banca, ano, orgao, cargo, nivel, disciplina, assunto = metadados_oficiais(
-                slug, q, legado_match
+            (banca, ano, orgao, cargo, nivel, disciplina, assunto,
+             assunto_provisorio) = metadados_oficiais(
+                slug, q, legado_match,
+                nivel_prova=nivel_prova,
+                cabecalho_numero=secoes.get(q["numero"], ""),
             )
-            if not (nivel and disciplina and assunto):
+            if not (nivel and disciplina and assunto) or orgao == "DESCONHECIDO" or not ano:
                 fila.append({**entrada_fila, "motivo": "metadados_pendentes"})
                 cont["metadados_pendentes"] += 1
                 continue
+            if assunto_provisorio:
+                cont["assunto_provisorio"] += 1
 
             anulada = gab == "ANUL"
             registro = {

@@ -128,16 +128,41 @@ def extrair_celulas(pdf_path):
 
 # ---------------------------------------------------------------- segmentos
 def _segmentar_por_y(celulas):
-    """Divide células de uma página em segmentos por gap vertical."""
+    """Divide células de uma página em segmentos por gap vertical ADAPTATIVO.
+
+    O espaçamento entre linhas varia por PDF (Transpetro 2023 tem linhas
+    espaçadas >16pt, o que com limiar fixo criava 1 pseudo por célula).
+    Limiar = 2,2x o gap mediano entre linhas da página (14..45pt)."""
+    if not celulas:
+        return []
     ordenadas = sorted(celulas, key=lambda c: (c.y, c.x))
-    segmentos, atual, y_antigo = [], [], None
+    # agrupa em linhas por tolerância de Y
+    linhas, atual, y_ref = [], [], None
     for c in ordenadas:
-        if y_antigo is None or c.y - y_antigo <= GAP_SEGMENTO_Y:
+        if y_ref is None or abs(c.y - y_ref) <= TOL_LINHA_Y:
             atual.append(c)
+            y_ref = c.y if y_ref is None else min(y_ref, c.y)
         else:
+            linhas.append(atual)
+            atual, y_ref = [c], c.y
+    if atual:
+        linhas.append(atual)
+
+    centros = [sum(c.y for c in linha) / len(linha) for linha in linhas]
+    gaps = [b - a for a, b in zip(centros, centros[1:])]
+    if gaps:
+        ordenados = sorted(gaps)
+        mediana = ordenados[len(ordenados) // 2]
+    else:
+        mediana = GAP_SEGMENTO_Y
+    limiar = min(45.0, max(14.0, 2.2 * mediana))
+
+    segmentos, atual = [], []
+    for i, linha in enumerate(linhas):
+        if i > 0 and centros[i] - centros[i - 1] > limiar:
             segmentos.append(atual)
-            atual = [c]
-        y_antigo = c.y
+            atual = []
+        atual.extend(linha)
     if atual:
         segmentos.append(atual)
     return segmentos
@@ -265,7 +290,8 @@ def parsear_gabarito(pdf_path):
         for p in pseudo:
             grupos_p[(min(p), max(p))].append(p)
         cadeia_p = _esqueleto_cadeia(grupos_p)
-        if cadeia_p:
+        cobertura = sum(b - a + 1 for a, b in cadeia_p)
+        if cadeia_p and cobertura >= 5:  # ignora páginas degeneradas (1 célula)
             cadeias_por_pagina.append(
                 {"faixas": cadeia_p, "grupos": dict(grupos_p), "pagina": pno}
             )
@@ -281,6 +307,20 @@ def parsear_gabarito(pdf_path):
         else:
             cadeias.append(cad)
 
+    # Cadeia GLOBAL: páginas parciais complementares (ex.: Transpetro 2023,
+    # página básica 1-20 compartilhada + páginas específicas 21-70 por prova)
+    # só formam a prova completa combinando páginas. O esqueleto DP sobre
+    # todas as pseudo-colunas captura esse caso; por-faixa, cabeçalho/legado
+    # escolhem a alternativa certa.
+    grupos_global = collections.defaultdict(list)
+    for p in pseudo_todas:
+        grupos_global[(min(p), max(p))].append(p)
+    cadeia_global = _esqueleto_cadeia(grupos_global)
+    if cadeia_global and all(cad["faixas"] != cadeia_global for cad in cadeias):
+        cadeias.append(
+            {"faixas": cadeia_global, "grupos": dict(grupos_global), "pagina": 0}
+        )
+
     candidatos = []
     vistos = set()
     for cad in cadeias:
@@ -293,6 +333,11 @@ def parsear_gabarito(pdf_path):
         if len(candidatos) >= MAX_CANDIDATOS_TOTAL:
             break
     candidatos = candidatos[:MAX_CANDIDATOS_TOTAL]
+    # candidatos mais completos primeiro (o "primeiro candidato" validado
+    # não pode ser um fragmento de página)
+    candidatos = [
+        c for _, c in sorted(enumerate(candidatos), key=lambda t: (-len(t[1]), t[0]))
+    ]
 
     principal = max(cadeias, key=lambda c: c["faixas"][-1][1]) if cadeias else None
     return {
@@ -366,26 +411,29 @@ def _anexar_cabecalhos(pseudos, words):
         x0 = getattr(p, "x0", 0)
         x1 = getattr(p, "x1", x0)
         partes = []
+        partes_xy = []
         usadas = 0
         for y, ws in reversed(linhas):
             if y >= y0 - 1 or y < y0 - 220:
                 continue
-            na_linha = [w[4] for w in ws if x0 - 15 <= w[0] <= x1 + 15]
+            na_linha = [(w[4], w[0]) for w in ws if x0 - 15 <= w[0] <= x1 + 15]
             if not na_linha:
                 continue
             # pula linhas de células (tokens "31", "-", "B"...): o título
             # do cargo está acima delas
             celulas = sum(
-                1 for t in na_linha if re.fullmatch(r"(\d{1,3}[-–—]?|[A-Ea-e]|[-–—])", t)
+                1 for t, _x in na_linha if re.fullmatch(r"(\d{1,3}[-–—]?|[A-Ea-e]|[-–—])", t)
             )
             if celulas >= 0.6 * len(na_linha):
                 continue
-            partes.extend(na_linha)
+            partes.extend(t for t, _x in na_linha)
+            partes_xy.extend(na_linha)
             usadas += 1
             if usadas >= 3:
                 break
         partes.reverse()
         p.cabecalho = " ".join(partes)[:300]
+        p.cabecalho_xy = partes_xy
 
 
 def tokens_normalizados(texto):
@@ -410,6 +458,7 @@ def escolher_por_cabecalho(gab_info, tokens_alvo):
     if not tokens_alvo:
         return None, 0
     melhor, chave_m = None, None
+    fallback = []  # (tokens distintos do cargo, mapa) p/ cadeias de opção única
     for cad in gab_info.get("cadeias", []):
         escolhido = {}
         resolvidas = 0
@@ -418,17 +467,31 @@ def escolher_por_cabecalho(gab_info, tokens_alvo):
             opcoes = cad["grupos"].get(faixa, [])
             if not opcoes:
                 continue
-            placares = [
-                len(tokens_normalizados(getattr(p, "cabecalho", "")) & tokens_alvo)
-                for p in opcoes
-            ]
+            def placar_pseudo(p):
+                """Soma ponderada por proximidade: token-alvo perto da
+                borda esquerda da coluna vale mais (o título do cargo
+                vizinho pode aparecer na janela, mas longe)."""
+                xy = getattr(p, "cabecalho_xy", None)
+                if not xy:
+                    return float(
+                        len(tokens_normalizados(getattr(p, "cabecalho", "")) & tokens_alvo)
+                    )
+                x0p = getattr(p, "x0", 0)
+                melhor = {}
+                for texto, wx in xy:
+                    for tok in tokens_normalizados(texto) & tokens_alvo:
+                        dist = abs(wx - x0p)
+                        melhor[tok] = max(melhor.get(tok, 0.0), max(0.0, 1.0 - dist / 60.0))
+                return sum(melhor.values())
+
+            placares = [placar_pseudo(p) for p in opcoes]
             if len(opcoes) == 1:
                 total += placares[0]
                 for n, l in opcoes[0].items():
                     escolhido.setdefault(n, l)
                 continue
             topo = max(placares)
-            if topo == 0 or placares.count(topo) > 1:
+            if topo <= 0.05 or sum(1 for s in placares if abs(s - topo) <= 0.05) > 1:
                 continue  # faixa ambígua: fica fora do mapa
             resolvidas += 1
             total += topo
@@ -437,9 +500,39 @@ def escolher_por_cabecalho(gab_info, tokens_alvo):
         chave = (resolvidas, total)
         if resolvidas > 0 and (chave_m is None or chave > chave_m):
             melhor, chave_m = escolhido, chave
+        # fallback página-única: cadeia sem faixas multi-opção, identificada
+        # pelos tokens do cargo nos cabeçalhos das suas pseudo-colunas
+        if all(len(cad["grupos"].get(f, [])) == 1 for f in cad["faixas"]):
+            toks = set()
+            for faixa in cad["faixas"]:
+                for p in cad["grupos"].get(faixa, []):
+                    toks |= tokens_normalizados(getattr(p, "cabecalho", "")) & tokens_alvo
+            if toks:
+                fallback.append((len(toks), dict(escolhido)))
+    if melhor is None and fallback:
+        topo = max(n for n, _ in fallback)
+        vencedores = [m for n, m in fallback if n == topo]
+        if len(vencedores) == 1:
+            return vencedores[0], float(topo)
+        return None, 0
     if melhor is None:
         return None, 0
     return melhor, chave_m[1]
+
+
+def cabecalho_por_numero(gab_info, mapa):
+    """Para cada número do mapa escolhido, o cabeçalho da pseudo-coluna
+    que contém aquela resposta (tipicamente o título da seção/cargo).
+    Usado para inferir disciplina de questões sem legado correspondente."""
+    saida = {}
+    for cad in gab_info.get("cadeias", []):
+        for faixa in cad["faixas"]:
+            for p in cad["grupos"].get(faixa, []):
+                cab = getattr(p, "cabecalho", "")
+                for n, l in p.items():
+                    if mapa.get(n) == l and n not in saida:
+                        saida[n] = cab
+    return saida
 
 
 def _esqueleto_cadeia(grupos):
