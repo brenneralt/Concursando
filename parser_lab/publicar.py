@@ -86,11 +86,39 @@ def indice_legado():
 
 # ------------------------------------------------------------------ gabarito
 def localizar_gabarito_pdf(slug):
+    """PDF(s) de gabarito da prova: exato pelo slug; se não existir, todos
+    os gabaritos do mesmo órgão+ano (arquivo compartilhado entre cargos,
+    ex.: BNDES 2008) — a escolha fina cabe ao cabeçalho/legado."""
     hifen = slug.replace("_", "-")
-    candidatos = sorted(
-        glob.glob(str(DADOS_DIR / "raw_pdfs" / f"{hifen}_gabarito*.pdf"))
-    )
-    return candidatos[0] if candidatos else None
+    exato = sorted(glob.glob(str(DADOS_DIR / "raw_pdfs" / f"{hifen}_gabarito*.pdf")))
+    if exato:
+        return exato[:1]
+    _, orgao_slug, _, ano_slug = parse_slug_full(slug)
+    orgao_hifen = orgao_slug.lower().replace("/", "-").replace(" ", "-")
+    if not ano_slug or len(orgao_hifen) < 3:
+        return []
+    arquivos = sorted(glob.glob(str(DADOS_DIR / "raw_pdfs" / "*_gabarito*.pdf")))
+    return [
+        a for a in arquivos
+        if orgao_hifen.split("-")[0] in Path(a).name and f"-{ano_slug}" in Path(a).name
+    ][:6]
+
+
+def _parsear_varios(pdfs):
+    """Merge de parsear_gabarito de vários PDFs (cadeias/candidatos)."""
+    info = {"candidatos": [], "cadeias": [], "n_celulas": 0, "n_pseudo": 0}
+    vistos = set()
+    for pdf in pdfs:
+        parcial = parsear_gabarito(pdf)
+        info["n_celulas"] += parcial["n_celulas"]
+        info["n_pseudo"] += parcial["n_pseudo"]
+        info["cadeias"].extend(parcial.get("cadeias", []))
+        for cand in parcial["candidatos"]:
+            chave = frozenset(cand.items())
+            if chave not in vistos:
+                vistos.add(chave)
+                info["candidatos"].append(cand)
+    return info
 
 
 def taxa_da_ref(mapa, ref):
@@ -103,11 +131,12 @@ def taxa_da_ref(mapa, ref):
 
 def resolver_gabarito(slug, questoes_novo, idx_com_gab):
     """Retorna (mapa {numero: letra|'ANUL'}, método, detalhe)."""
-    pdf = localizar_gabarito_pdf(slug)
-    if not pdf:
+    pdfs = localizar_gabarito_pdf(slug)
+    if not pdfs:
         return {}, "sem_pdf", {}
+    compartilhado = len(pdfs) > 1
     try:
-        info = parsear_gabarito(pdf)
+        info = parsear_gabarito(pdfs[0]) if not compartilhado else _parsear_varios(pdfs)
     except Exception as e:  # pdf ilegível não pode derrubar a publicação
         return {}, "erro_parse", {"erro": str(e)}
 
@@ -160,6 +189,12 @@ def resolver_gabarito(slug, questoes_novo, idx_com_gab):
         return distintos[0], "primeiro_validado", {
             "comparados": comp,
             "secoes": cabecalho_por_numero(info, distintos[0]),
+        }
+
+    if compartilhado:
+        # entre arquivos distintos, consenso não faz sentido (cargos diferentes)
+        return {}, "compartilhado_sem_resolucao", {
+            "comparados": comp, "n_arquivos": len(pdfs),
         }
 
     if len(distintos) > 1:

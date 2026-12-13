@@ -127,12 +127,15 @@ def extrair_celulas(pdf_path):
 
 
 # ---------------------------------------------------------------- segmentos
-def _segmentar_por_y(celulas):
-    """Divide células de uma página em segmentos por gap vertical ADAPTATIVO.
+def _segmentar_por_y(celulas, words=None):
+    """Divide células de uma página em segmentos por gap vertical ADAPTATIVO
+    e por títulos de seção (linhas de texto entre linhas de células).
 
     O espaçamento entre linhas varia por PDF (Transpetro 2023 tem linhas
     espaçadas >16pt, o que com limiar fixo criava 1 pseudo por célula).
-    Limiar = 2,2x o gap mediano entre linhas da página (14..45pt)."""
+    Limiar = 2,2x o gap mediano entre linhas da página (14..45pt).
+    Títulos de seção/cargo entre linhas de células também são fronteira
+    (REFAP 2007: seções com gap pequeno demais para o limiar adaptativo)."""
     if not celulas:
         return []
     ordenadas = sorted(celulas, key=lambda c: (c.y, c.x))
@@ -157,11 +160,27 @@ def _segmentar_por_y(celulas):
         mediana = GAP_SEGMENTO_Y
     limiar = min(45.0, max(14.0, 2.2 * mediana))
 
+    # títulos de seção: linhas de palavras (não-célula) entre linhas de células
+    titulos_y = []
+    if words:
+        por_linha_w = collections.defaultdict(list)
+        for w in words:
+            por_linha_w[round(w[1], 1)].append(w[4])
+        for y, toks in por_linha_w.items():
+            cel_like = sum(
+                1 for t in toks if re.fullmatch(r"(\d{1,3}[-–—]?|[A-Ea-e]|[-–—])", t)
+            )
+            tem_alpha = any(len(t) >= 3 and any(ch.isalpha() for ch in t) for t in toks)
+            if tem_alpha and cel_like < 0.6 * len(toks):
+                titulos_y.append(y)
+
     segmentos, atual = [], []
     for i, linha in enumerate(linhas):
-        if i > 0 and centros[i] - centros[i - 1] > limiar:
-            segmentos.append(atual)
-            atual = []
+        if i > 0:
+            gap_titulo = any(centros[i - 1] < ty < centros[i] for ty in titulos_y)
+            if centros[i] - centros[i - 1] > limiar or gap_titulo:
+                segmentos.append(atual)
+                atual = []
         atual.extend(linha)
     if atual:
         segmentos.append(atual)
@@ -198,21 +217,40 @@ def _pseudo_colunas_segmento(segmento):
     # vertical exige que DENTRO de cada banda os números sejam distintos e
     # ordenados; a validação real de continuidade vem no encadeamento
     if vertical and len(bandas) > 0:
-        # heurística: horizontal tem várias células na mesma linha com
-        # números consecutivos crescentes; vertical tem 1 célula por
-        # linha por banda
-        multi_por_linha = collections.defaultdict(set)
-        for c in segmento:
-            multi_por_linha[round(c.y)].add(c.numero)
-        if any(len(v) > 1 for v in multi_por_linha.values()):
-            # há linhas com vários números -> pode ser horizontal OU tabela
-            # vertical com 2 bandas de numeração diferente na mesma linha
-            # (31 | 51): decide pela sequência na linha
-            linha_seq = []
-            for y in sorted(multi_por_linha):
-                linha_seq.extend(sorted(multi_por_linha[y]))
-            if linha_seq == sorted(linha_seq):
-                vertical = False
+        # Horizontal = fluxo único: na ordem de leitura (y, x) os números
+        # são estritamente crescentes. (Usar set por linha mascarava o
+        # caso multi-coluna com numeração reiniciando por cargo — REFAP
+        # 2007 — que parecia horizontal e era descartado por conflito.)
+        seq = [c.numero for c in sorted(segmento, key=lambda c: (c.y, c.x))]
+        if all(a < b for a, b in zip(seq, seq[1:])):
+            vertical = False
+
+    if not vertical:
+        # Fallback multi-coluna (REFAP 2007): só quando o mapa horizontal
+        # conflita (mesmo número com letras distintas = vários cargos).
+        # Agrupa células em colunas largas por gap de X e testa cada coluna.
+        _res_h, conf_h = _montar_mapa(segmento)
+        if conf_h:
+            ordenadas_x = sorted(segmento, key=lambda c: c.x)
+            bandas_largas, atual = [], []
+            x_antigo = None
+            for c in ordenadas_x:
+                if x_antigo is None or c.x - x_antigo <= 50:
+                    atual.append(c)
+                else:
+                    bandas_largas.append(atual)
+                    atual = [c]
+                x_antigo = c.x
+            if atual:
+                bandas_largas.append(atual)
+            if len(bandas_largas) > 1 and all(
+                [c.numero for c in sorted(b, key=lambda c: (c.y, c.x))]
+                == sorted(c.numero for c in b)
+                and len({c.numero for c in b}) == len(b)
+                for b in bandas_largas
+            ):
+                vertical = True
+                bandas = bandas_largas
 
     def _pseudo(celulas_pseudo, res):
         p = Pseudo(res)
@@ -280,7 +318,7 @@ def parsear_gabarito(pdf_path):
     cadeias_por_pagina = []
     for pno in sorted(por_pagina):
         pseudo = []
-        for seg in _segmentar_por_y(por_pagina[pno]):
+        for seg in _segmentar_por_y(por_pagina[pno], palavras.get(pno, [])):
             pseudo.extend(_pseudo_colunas_segmento(seg))
         _anexar_cabecalhos(pseudo, palavras.get(pno, []))
         pseudo_todas.extend(pseudo)
