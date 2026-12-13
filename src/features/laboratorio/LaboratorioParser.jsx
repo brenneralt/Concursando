@@ -14,6 +14,16 @@ const SLUGS = [
   'agente_censitario_administrativo_ibge_cesgranrio_2009',
   'agente_censitario_de_informatica_ibge_cesgranrio_2009',
   'agente_censitario_municipal_e_supervisor_ibge_cesgranrio_2010',
+  'engenharia_eletrica_eletronica_ou_em_telecomunicacoes_chesf_cesgranrio_2012',
+  'tecnico_em_mecanica_chesf_cesgranrio_2012',
+  'apoio_administrativo_epe_cesgranrio_2006',
+  'tecnico_em_contabilidade_funasa_cesgranrio_2009',
+  'escriturario_banrisul_cesgranrio_2023',
+  'tecnico_bancario_iii_suporte_banese_cesgranrio_2025',
+  'diretor_de_escola_see_sp_cesgranrio_2007',
+  'especialista_em_regulacao_direito_anp_cesgranrio_2008',
+  'escriturario_agente_comercial_banco_do_brasil_s_a_cesgranrio_2021',
+  'profissional_de_vendas_junior_liquigas_cesgranrio_2018',
 ];
 
 const STATUS_COLOR = {
