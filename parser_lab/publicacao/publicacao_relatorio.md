@@ -1,29 +1,29 @@
 # Relatório de publicação (Fase 1)
 
-- Inseridas: 12778
-- Atualizações (id existente): 29
+- Inseridas: 13114
+- Atualizações (id existente): 103
 - Materiais deduplicados: 0
-- Fila de revisão: 40744
+- Fila de revisão: 44037
 
 ## Totais por desfecho
 
-- sem_gabarito: 18278
-- assunto_provisorio: 17298
-- inserida: 12778
-- fila_revisar: 12143
-- duplicada_fingerprint: 7538
-- metadados_pendentes: 2785
-- incompleta_ignorada: 1055
-- gabarito_cabecalho: 657
+- sem_gabarito: 20019
+- assunto_provisorio: 18201
+- inserida: 13114
+- fila_revisar: 12955
+- duplicada_fingerprint: 8186
+- metadados_pendentes: 2877
+- incompleta_ignorada: 1122
+- gabarito_cabecalho: 747
 - ja_existente: 570
-- gabarito_consenso: 279
-- gabarito_legado_validado: 137
+- gabarito_consenso: 284
+- gabarito_legado_validado: 139
+- atualizacao: 103
 - gabarito_sem_candidatos: 65
-- atualizacao: 29
-- gabarito_sem_pdf: 18
+- gabarito_sem_pdf: 36
+- gabarito_candidato_unico: 33
 - gabarito_primeiro_validado: 18
-- gabarito_candidato_unico: 17
-- gabarito_compartilhado_sem_resolucao: 3
+- gabarito_compartilhado_sem_resolucao: 18
 
 ## Por prova (slug)
 
@@ -96,9 +96,9 @@
 
 ### agente_censitario_municipal_e_supervisor_ibge_cesgranrio_2006
 - assunto_provisorio: 33
-- inserida: 33
+- inserida: 21
+- duplicada_fingerprint: 21
 - fila_revisar: 18
-- duplicada_fingerprint: 9
 - gabarito_legado_validado: 1
 
 ### agente_censitario_municipal_e_supervisor_ibge_cesgranrio_2009
@@ -149,11 +149,16 @@
 ### agente_da_autoridade_de_transito_detran_ac_cesgranrio_2009
 - gabarito_sem_pdf: 1
 
+### agente_da_autoridade_de_transito_detran_ac_cesgranrio_2009_prova_2
+- sem_gabarito: 22
+- fila_revisar: 3
+- gabarito_sem_pdf: 1
+
 ### agente_de_administracao_sead_am_cesgranrio_2005
 - assunto_provisorio: 18
-- inserida: 18
+- duplicada_fingerprint: 18
 - fila_revisar: 12
-- duplicada_fingerprint: 10
+- inserida: 10
 - gabarito_candidato_unico: 1
 
 ### agente_de_controle_externo_tce_ro_cesgranrio_2007
@@ -175,9 +180,9 @@
 
 ### agente_de_pesquisas_e_mapeamento_ibge_cesgranrio_2014
 - assunto_provisorio: 38
-- inserida: 38
+- inserida: 37
 - fila_revisar: 16
-- duplicada_fingerprint: 4
+- duplicada_fingerprint: 5
 - incompleta_ignorada: 2
 - gabarito_primeiro_validado: 1
 
@@ -246,8 +251,8 @@
 
 ### agente_de_zoonoses_ii_semsa_prefeitura_manaus_am_cesgranrio_2005
 - assunto_provisorio: 33
-- inserida: 33
-- duplicada_fingerprint: 4
+- inserida: 20
+- duplicada_fingerprint: 17
 - fila_revisar: 3
 - gabarito_cabecalho: 1
 
@@ -269,8 +274,8 @@
 
 ### agente_judiciario_analista_de_sistemas_desenvolvimento_tj_ro_cesgranrio_2008
 - assunto_provisorio: 28
-- duplicada_fingerprint: 21
-- inserida: 18
+- duplicada_fingerprint: 23
+- inserida: 16
 - fila_revisar: 10
 - gabarito_legado_validado: 1
 - incompleta_ignorada: 1
@@ -286,9 +291,9 @@
 
 ### agente_judiciario_contador_tj_ro_cesgranrio_2008
 - assunto_provisorio: 26
-- duplicada_fingerprint: 24
-- inserida: 14
+- duplicada_fingerprint: 26
 - fila_revisar: 12
+- inserida: 12
 - gabarito_legado_validado: 1
 
 ### agente_judiciario_economista_tj_ro_cesgranrio_2008
@@ -322,9 +327,9 @@
 - incompleta_ignorada: 1
 
 ### agente_judiciario_jornalista_tj_ro_cesgranrio_2008
-- duplicada_fingerprint: 28
+- duplicada_fingerprint: 29
 - assunto_provisorio: 27
-- inserida: 16
+- inserida: 15
 - fila_revisar: 6
 - gabarito_legado_validado: 1
 
@@ -372,16 +377,16 @@
 
 ### ajudante_casa_da_moeda_cesgranrio_2005
 - assunto_provisorio: 11
-- inserida: 11
 - fila_revisar: 9
+- inserida: 8
 - sem_gabarito: 8
-- duplicada_fingerprint: 2
+- duplicada_fingerprint: 5
 - gabarito_consenso: 1
 
 ### ajudante_de_carga_descarga_de_producao_liquigas_cesgranrio_2010
 - assunto_provisorio: 10
-- inserida: 10
-- duplicada_fingerprint: 7
+- duplicada_fingerprint: 9
+- inserida: 8
 - sem_gabarito: 7
 - fila_revisar: 6
 - gabarito_consenso: 1
@@ -460,8 +465,8 @@
 
 ### ajudante_de_motorista_liquigas_cesgranrio_2011
 - assunto_provisorio: 20
-- inserida: 20
-- duplicada_fingerprint: 5
+- inserida: 19
+- duplicada_fingerprint: 6
 - fila_revisar: 4
 - gabarito_consenso: 1
 - incompleta_ignorada: 1
@@ -489,9 +494,9 @@
 
 ### ambiental_transpetro_cesgranrio_2023
 - assunto_provisorio: 34
-- inserida: 34
+- inserida: 32
 - fila_revisar: 14
-- duplicada_fingerprint: 11
+- duplicada_fingerprint: 13
 - gabarito_legado_validado: 1
 - incompleta_ignorada: 1
 
@@ -540,6 +545,12 @@
 - gabarito_consenso: 1
 - metadados_pendentes: 1
 - incompleta_ignorada: 1
+
+### analise_de_sistemas_desenvolvimento_bndes_cesgranrio_2009_prova_2
+- gabarito_consenso: 1
+
+### analise_de_sistemas_desenvolvimento_bndes_cesgranrio_2009_prova_3
+- gabarito_consenso: 1
 
 ### analise_de_sistemas_desenvolvimento_bndes_cesgranrio_2013
 - sem_gabarito: 30
@@ -609,9 +620,9 @@
 ### analise_de_sistemas_suporte_operacional_ibge_cesgranrio_2013
 - sem_gabarito: 27
 - assunto_provisorio: 18
-- inserida: 18
+- inserida: 16
 - fila_revisar: 15
-- duplicada_fingerprint: 10
+- duplicada_fingerprint: 12
 - gabarito_legado_validado: 1
 
 ### analise_socioeconomica_ibge_cesgranrio_2010
@@ -721,6 +732,14 @@
 ### arquivologista_bndes_cesgranrio_2008
 - gabarito_compartilhado_sem_resolucao: 1
 
+### arquivologista_bndes_cesgranrio_2008_prova_2
+- sem_gabarito: 60
+- fila_revisar: 10
+- gabarito_compartilhado_sem_resolucao: 1
+
+### arquivologista_bndes_cesgranrio_2008_prova_3
+- gabarito_compartilhado_sem_resolucao: 1
+
 ### arquivologista_ibge_cesgranrio_2010
 - sem_gabarito: 43
 - fila_revisar: 15
@@ -752,8 +771,8 @@
 
 ### assistente_administrativo_epe_cesgranrio_2010
 - assunto_provisorio: 18
-- inserida: 18
-- duplicada_fingerprint: 9
+- inserida: 16
+- duplicada_fingerprint: 11
 - fila_revisar: 7
 - sem_gabarito: 6
 - gabarito_cabecalho: 1
@@ -767,17 +786,17 @@
 ### assistente_administrativo_i_liquigas_cesgranrio_2010
 - sem_gabarito: 16
 - assunto_provisorio: 10
-- inserida: 10
 - fila_revisar: 9
-- duplicada_fingerprint: 4
+- inserida: 9
+- duplicada_fingerprint: 5
 - gabarito_cabecalho: 1
 - incompleta_ignorada: 1
 
 ### assistente_administrativo_i_liquigas_cesgranrio_2013
 - assunto_provisorio: 28
-- inserida: 25
+- inserida: 24
 - fila_revisar: 11
-- duplicada_fingerprint: 3
+- duplicada_fingerprint: 4
 - gabarito_cabecalho: 1
 - incompleta_ignorada: 1
 
@@ -851,10 +870,10 @@
 
 ### assistente_de_audio_e_editoracao_assembleia_legislativa_to_cesgranrio_2005
 - assunto_provisorio: 18
-- inserida: 18
+- inserida: 15
 - fila_revisar: 11
+- duplicada_fingerprint: 8
 - sem_gabarito: 6
-- duplicada_fingerprint: 5
 - gabarito_cabecalho: 1
 
 ### assistente_de_cinegrafia_assembleia_legislativa_to_cesgranrio_2005
@@ -887,9 +906,9 @@
 
 ### assistente_de_servico_de_saude_secad_to_cesgranrio_2009
 - assunto_provisorio: 32
-- inserida: 32
+- inserida: 29
+- duplicada_fingerprint: 11
 - fila_revisar: 10
-- duplicada_fingerprint: 8
 - gabarito_legado_validado: 1
 
 ### assistente_em_administracao_cefet_rj_cesgranrio_2014
@@ -926,8 +945,8 @@
 
 ### assistente_em_telefonia_e_locucao_assembleia_legislativa_to_cesgranrio_2005
 - assunto_provisorio: 16
-- inserida: 12
-- duplicada_fingerprint: 7
+- duplicada_fingerprint: 10
+- inserida: 9
 - fila_revisar: 6
 - gabarito_primeiro_validado: 1
 
@@ -938,12 +957,18 @@
 - inserida: 3
 - gabarito_cabecalho: 1
 
+### assistente_legislativo_audio_editoracao_assembleia_legislativa_to_cesgranrio_2005_prova_2
+- gabarito_cabecalho: 1
+
 ### assistente_legislativo_cinegrafia_assembleia_legislativa_to_cesgranrio_2005
 - assunto_provisorio: 25
 - duplicada_fingerprint: 21
 - fila_revisar: 8
 - sem_gabarito: 7
 - inserida: 4
+- gabarito_cabecalho: 1
+
+### assistente_legislativo_cinegrafia_assembleia_legislativa_to_cesgranrio_2005_prova_2
 - gabarito_cabecalho: 1
 
 ### assistente_legislativo_fotografia_assembleia_legislativa_to_cesgranrio_2005
@@ -954,12 +979,18 @@
 - inserida: 3
 - gabarito_cabecalho: 1
 
+### assistente_legislativo_fotografia_assembleia_legislativa_to_cesgranrio_2005_prova_2
+- gabarito_cabecalho: 1
+
 ### assistente_legislativo_manutencao_em_informatica_assembleia_legislativa_to_cesgranrio_2005
 - assunto_provisorio: 23
 - inserida: 16
 - fila_revisar: 10
 - sem_gabarito: 7
 - duplicada_fingerprint: 7
+- gabarito_cabecalho: 1
+
+### assistente_legislativo_manutencao_em_informatica_assembleia_legislativa_to_cesgranrio_2005_prova_2
 - gabarito_cabecalho: 1
 
 ### assistente_legislativo_operacao_de_computador_assembleia_legislativa_to_cesgranrio_2005
@@ -970,12 +1001,18 @@
 - duplicada_fingerprint: 7
 - gabarito_cabecalho: 1
 
+### assistente_legislativo_operacao_de_computador_assembleia_legislativa_to_cesgranrio_2005_prova_2
+- gabarito_cabecalho: 1
+
 ### assistente_legislativo_programacao_de_computadores_assembleia_legislativa_to_cesgranrio_2005
 - assunto_provisorio: 13
 - fila_revisar: 8
 - sem_gabarito: 7
-- inserida: 7
-- duplicada_fingerprint: 6
+- duplicada_fingerprint: 7
+- inserida: 6
+- gabarito_cabecalho: 1
+
+### assistente_legislativo_programacao_de_computadores_assembleia_legislativa_to_cesgranrio_2005_prova_2
 - gabarito_cabecalho: 1
 
 ### assistente_legislativo_seguranca_do_trabalho_assembleia_legislativa_to_cesgranrio_2005
@@ -986,6 +1023,9 @@
 - duplicada_fingerprint: 6
 - gabarito_cabecalho: 1
 
+### assistente_legislativo_seguranca_do_trabalho_assembleia_legislativa_to_cesgranrio_2005_prova_2
+- gabarito_cabecalho: 1
+
 ### assistente_legislativo_tecnico_em_audio_assembleia_legislativa_to_cesgranrio_2005
 - assunto_provisorio: 23
 - inserida: 16
@@ -994,12 +1034,18 @@
 - duplicada_fingerprint: 7
 - gabarito_cabecalho: 1
 
+### assistente_legislativo_tecnico_em_audio_assembleia_legislativa_to_cesgranrio_2005_prova_2
+- gabarito_cabecalho: 1
+
 ### assistente_legislativo_tecnico_em_telefonia_e_locucao_assembleia_legislativa_to_cesgranrio_2005
 - assunto_provisorio: 12
 - inserida: 9
 - sem_gabarito: 7
 - fila_revisar: 5
 - duplicada_fingerprint: 4
+- gabarito_cabecalho: 1
+
+### assistente_legislativo_tecnico_em_telefonia_e_locucao_assembleia_legislativa_to_cesgranrio_2005_prova_2
 - gabarito_cabecalho: 1
 
 ### assistente_social_casa_da_moeda_cesgranrio_2009
@@ -1034,6 +1080,13 @@
 - fila_revisar: 7
 - gabarito_sem_candidatos: 1
 
+### assistente_social_junior_petrobras_cesgranrio_2010_prova_2
+- assunto_provisorio: 43
+- inserida: 43
+- sem_gabarito: 16
+- fila_revisar: 11
+- gabarito_cabecalho: 1
+
 ### assistente_social_junior_petrobras_cesgranrio_2011
 - assunto_provisorio: 35
 - inserida: 35
@@ -1043,8 +1096,8 @@
 
 ### assistente_social_junior_transpetro_cesgranrio_2006
 - assunto_provisorio: 26
-- inserida: 26
-- duplicada_fingerprint: 8
+- inserida: 24
+- duplicada_fingerprint: 10
 - fila_revisar: 5
 - gabarito_cabecalho: 1
 - sem_gabarito: 1
@@ -1078,10 +1131,10 @@
 
 ### assistente_tecnico_administrativo_apoio_administrativo_casa_da_moeda_cesgranrio_2012
 - assunto_provisorio: 23
-- inserida: 23
+- inserida: 22
 - fila_revisar: 5
+- duplicada_fingerprint: 2
 - gabarito_cabecalho: 1
-- duplicada_fingerprint: 1
 - incompleta_ignorada: 1
 
 ### assistente_tecnico_administrativo_programador_de_comutador_casa_da_moeda_cesgranrio_2012
@@ -1108,9 +1161,9 @@
 
 ### assistente_tecnico_de_suprimento_transpetro_cesgranrio_2006
 - assunto_provisorio: 16
-- inserida: 16
+- inserida: 15
+- duplicada_fingerprint: 12
 - fila_revisar: 12
-- duplicada_fingerprint: 11
 - gabarito_legado_validado: 1
 - incompleta_ignorada: 1
 
@@ -1130,6 +1183,11 @@
 - gabarito_cabecalho: 1
 
 ### assistente_tecnico_detran_ac_cesgranrio_2009
+- gabarito_sem_pdf: 1
+
+### assistente_tecnico_detran_ac_cesgranrio_2009_prova_2
+- sem_gabarito: 39
+- fila_revisar: 11
 - gabarito_sem_pdf: 1
 
 ### assistente_tecnico_e_assistente_administrativo_sead_am_cesgranrio_2005
@@ -1184,9 +1242,9 @@
 
 ### auxiliar_censitario_administrativo_ibge_cesgranrio_2006
 - assunto_provisorio: 27
-- inserida: 22
+- inserida: 20
 - fila_revisar: 16
-- duplicada_fingerprint: 12
+- duplicada_fingerprint: 14
 - gabarito_cabecalho: 1
 
 ### auxiliar_de_higiene_dental_sead_am_cesgranrio_2005
@@ -1209,8 +1267,8 @@
 
 ### auxiliar_de_manutencao_e_conservacao_assembleia_legislativa_to_cesgranrio_2005
 - assunto_provisorio: 19
-- inserida: 19
-- duplicada_fingerprint: 12
+- inserida: 18
+- duplicada_fingerprint: 13
 - fila_revisar: 8
 - gabarito_consenso: 1
 - sem_gabarito: 1
@@ -1316,8 +1374,8 @@
 
 ### auxiliar_de_reprografia_assembleia_legislativa_to_cesgranrio_2005
 - assunto_provisorio: 23
-- inserida: 23
-- duplicada_fingerprint: 10
+- inserida: 21
+- duplicada_fingerprint: 12
 - fila_revisar: 5
 - sem_gabarito: 2
 - gabarito_consenso: 1
@@ -1347,8 +1405,8 @@
 
 ### auxiliar_de_seguranca_interna_petrobras_cesgranrio_2006
 - assunto_provisorio: 26
-- inserida: 23
-- duplicada_fingerprint: 17
+- inserida: 20
+- duplicada_fingerprint: 20
 - fila_revisar: 10
 - gabarito_legado_validado: 1
 
@@ -1379,6 +1437,9 @@
 - gabarito_consenso: 1
 - sem_gabarito: 1
 
+### auxiliar_legislativo_manutencao_e_conservacao_assembleia_legislativa_to_cesgranrio_2005_prova_2
+- gabarito_cabecalho: 1
+
 ### auxiliar_legislativo_op_maquinas_de_reprografia_e_motorista_assembleia_legislativa_to_cesgranrio_2005
 - duplicada_fingerprint: 32
 - assunto_provisorio: 23
@@ -1386,6 +1447,9 @@
 - sem_gabarito: 2
 - gabarito_consenso: 1
 - inserida: 1
+
+### auxiliar_legislativo_op_maquinas_de_reprografia_e_motorista_assembleia_legislativa_to_cesgranrio_2005_prova_2
+- gabarito_cabecalho: 1
 
 ### auxiliar_operacional_comissario_de_menores_tj_ro_cesgranrio_2008
 - assunto_provisorio: 27
@@ -1427,12 +1491,27 @@
 ### biblioteconomista_bndes_cesgranrio_2008
 - gabarito_compartilhado_sem_resolucao: 1
 
+### biblioteconomista_bndes_cesgranrio_2008_prova_2
+- sem_gabarito: 58
+- fila_revisar: 10
+- incompleta_ignorada: 2
+- gabarito_compartilhado_sem_resolucao: 1
+
+### biblioteconomista_bndes_cesgranrio_2008_prova_3
+- gabarito_compartilhado_sem_resolucao: 1
+
 ### biblioteconomista_bndes_cesgranrio_2009
 - sem_gabarito: 55
 - fila_revisar: 13
 - gabarito_consenso: 1
 - metadados_pendentes: 1
 - incompleta_ignorada: 1
+
+### biblioteconomista_bndes_cesgranrio_2009_prova_2
+- gabarito_consenso: 1
+
+### biblioteconomista_bndes_cesgranrio_2009_prova_3
+- gabarito_consenso: 1
 
 ### biblioteconomista_ibge_cesgranrio_2010
 - sem_gabarito: 41
@@ -1443,9 +1522,9 @@
 
 ### biomedico_secad_to_cesgranrio_2009
 - assunto_provisorio: 28
-- inserida: 28
+- inserida: 26
 - fila_revisar: 14
-- duplicada_fingerprint: 7
+- duplicada_fingerprint: 9
 - gabarito_cabecalho: 1
 
 ### bloco_1_infraestrutura_exatas_e_engenharia_manha_cnu_cesgranrio_2024
@@ -1662,6 +1741,15 @@
 - incompleta_ignorada: 5
 - gabarito_consenso: 1
 
+### dentista_junior_petrobras_cesgranrio_2010_prova_2
+- assunto_provisorio: 43
+- inserida: 43
+- fila_revisar: 7
+- gabarito_cabecalho: 1
+
+### dentista_junior_petrobras_cesgranrio_2010_prova_3
+- gabarito_cabecalho: 1
+
 ### dentista_junior_petrobras_cesgranrio_2011
 - assunto_provisorio: 32
 - sem_gabarito: 23
@@ -1673,8 +1761,8 @@
 
 ### dentista_pleno_petrobras_cesgranrio_2006
 - assunto_provisorio: 33
-- inserida: 33
-- duplicada_fingerprint: 20
+- inserida: 32
+- duplicada_fingerprint: 21
 - fila_revisar: 7
 - gabarito_legado_validado: 1
 
@@ -1709,6 +1797,13 @@
 - ja_existente: 1
 - incompleta_ignorada: 1
 
+### diretor_de_escola_see_sp_cesgranrio_2007_prova_2
+- fila_revisar: 6
+- sem_gabarito: 6
+- gabarito_consenso: 1
+- assunto_provisorio: 1
+- atualizacao: 1
+
 ### diretor_de_escola_see_sp_cesgranrio_2009
 - sem_gabarito: 35
 - fila_revisar: 14
@@ -1725,8 +1820,8 @@
 
 ### economia_de_energia_epe_cesgranrio_2006
 - assunto_provisorio: 27
-- inserida: 27
-- duplicada_fingerprint: 13
+- inserida: 24
+- duplicada_fingerprint: 16
 - fila_revisar: 9
 - gabarito_legado_validado: 1
 - incompleta_ignorada: 1
@@ -1824,8 +1919,8 @@
 
 ### encarregado_de_manutencao_mecanica_textil_citepe_cesgranrio_2010
 - assunto_provisorio: 22
-- inserida: 22
-- duplicada_fingerprint: 10
+- inserida: 21
+- duplicada_fingerprint: 11
 - fila_revisar: 10
 - incompleta_ignorada: 2
 - gabarito_legado_validado: 1
@@ -1942,8 +2037,8 @@
 
 ### epidemiologista_sead_am_cesgranrio_2005
 - assunto_provisorio: 25
-- inserida: 25
-- duplicada_fingerprint: 10
+- inserida: 24
+- duplicada_fingerprint: 11
 - fila_revisar: 5
 - gabarito_legado_validado: 1
 
@@ -1975,9 +2070,9 @@
 
 ### escriturario_banco_do_brasil_cesgranrio_2010
 - assunto_provisorio: 43
-- inserida: 43
+- inserida: 42
 - fila_revisar: 15
-- duplicada_fingerprint: 12
+- duplicada_fingerprint: 13
 - gabarito_legado_validado: 1
 
 ### escriturario_banco_do_brasil_s_a_cesgranrio_2015_47
@@ -2057,8 +2152,8 @@
 
 ### especialista_em_recursos_minerais_geografia_dnpm_cesgranrio_2006
 - assunto_provisorio: 28
-- duplicada_fingerprint: 21
-- inserida: 17
+- duplicada_fingerprint: 24
+- inserida: 14
 - fila_revisar: 11
 - gabarito_legado_validado: 1
 - incompleta_ignorada: 1
@@ -2078,9 +2173,9 @@
 - gabarito_legado_validado: 1
 
 ### especialista_em_recursos_minerais_paleontologia_dnpm_cesgranrio_2006
-- duplicada_fingerprint: 29
+- duplicada_fingerprint: 30
 - assunto_provisorio: 24
-- inserida: 14
+- inserida: 13
 - fila_revisar: 7
 - gabarito_legado_validado: 1
 
@@ -2094,16 +2189,16 @@
 
 ### especialista_em_recursos_minerais_tecnologia_ambiental_dnpm_cesgranrio_2006
 - assunto_provisorio: 28
-- duplicada_fingerprint: 23
-- inserida: 18
+- duplicada_fingerprint: 24
+- inserida: 17
 - fila_revisar: 8
 - gabarito_legado_validado: 1
 - incompleta_ignorada: 1
 
 ### especialista_em_recursos_minerais_tecnologia_da_informacao_mineral_dnpm_cesgranrio_2006
+- duplicada_fingerprint: 27
 - assunto_provisorio: 27
-- duplicada_fingerprint: 26
-- inserida: 16
+- inserida: 15
 - fila_revisar: 7
 - gabarito_legado_validado: 1
 - incompleta_ignorada: 1
@@ -2134,11 +2229,11 @@
 - incompleta_ignorada: 1
 
 ### especialista_em_regulacao_engenharia_2_anp_cesgranrio_2008
+- duplicada_fingerprint: 27
 - sem_gabarito: 27
-- duplicada_fingerprint: 26
 - fila_revisar: 11
 - assunto_provisorio: 8
-- inserida: 6
+- inserida: 5
 - gabarito_legado_validado: 1
 
 ### especialista_em_regulacao_geociencias_anp_cesgranrio_2008
@@ -2207,17 +2302,22 @@
 ### examinador_de_transito_detran_ac_cesgranrio_2009
 - gabarito_sem_pdf: 1
 
+### examinador_de_transito_detran_ac_cesgranrio_2009_prova_2
+- sem_gabarito: 21
+- fila_revisar: 4
+- gabarito_sem_pdf: 1
+
 ### executivo_em_saude_secad_to_cesgranrio_2009
 - assunto_provisorio: 36
-- inserida: 20
-- duplicada_fingerprint: 19
+- duplicada_fingerprint: 21
+- inserida: 18
 - fila_revisar: 11
 - gabarito_cabecalho: 1
 
 ### faixa_de_dutos_transpetro_cesgranrio_2023
 - assunto_provisorio: 34
-- inserida: 24
-- duplicada_fingerprint: 21
+- inserida: 23
+- duplicada_fingerprint: 22
 - fila_revisar: 14
 - gabarito_legado_validado: 1
 - incompleta_ignorada: 1
@@ -2242,9 +2342,9 @@
 - incompleta_ignorada: 1
 
 ### gas_e_bioenergia_epe_cesgranrio_2006
-- duplicada_fingerprint: 20
+- duplicada_fingerprint: 21
 - assunto_provisorio: 19
-- inserida: 19
+- inserida: 18
 - fila_revisar: 9
 - incompleta_ignorada: 2
 - gabarito_legado_validado: 1
@@ -2291,6 +2391,12 @@
 - fila_revisar: 7
 - gabarito_sem_candidatos: 1
 
+### geofisico_junior_fisica_petrobras_cesgranrio_2010_prova_2
+- fila_revisar: 25
+- sem_gabarito: 14
+- incompleta_ignorada: 6
+- gabarito_compartilhado_sem_resolucao: 1
+
 ### geofisico_junior_fisica_petrobras_cesgranrio_2012
 - sem_gabarito: 32
 - fila_revisar: 22
@@ -2303,6 +2409,9 @@
 - sem_gabarito: 43
 - fila_revisar: 7
 - gabarito_sem_candidatos: 1
+
+### geofisico_junior_geologia_petrobras_cesgranrio_2010_prova_2
+- gabarito_compartilhado_sem_resolucao: 1
 
 ### geofisico_junior_geologia_petrobras_cesgranrio_2011
 - assunto_provisorio: 34
@@ -2371,9 +2480,9 @@
 
 ### gestor_em_saude_secad_to_cesgranrio_2009
 - assunto_provisorio: 32
-- duplicada_fingerprint: 23
-- inserida: 14
+- duplicada_fingerprint: 25
 - fila_revisar: 13
+- inserida: 12
 - gabarito_cabecalho: 1
 
 ### gravador_de_valores_casa_da_moeda_cesgranrio_2005
@@ -2401,6 +2510,11 @@
 ### grupo_a_todas_as_categorias_prominp_cesgranrio_2009
 - gabarito_sem_pdf: 1
 
+### grupo_a_todas_as_categorias_prominp_cesgranrio_2009_prova_2
+- sem_gabarito: 34
+- fila_revisar: 6
+- gabarito_sem_pdf: 1
+
 ### grupo_b_nivel_basico_ii_aluno_publicos_prominp_cesgranrio_2006
 - sem_gabarito: 37
 - fila_revisar: 13
@@ -2408,6 +2522,12 @@
 
 ### grupo_b_todas_as_categorias_prominp_cesgranrio_2009
 - gabarito_sem_pdf: 1
+
+### grupo_b_todas_as_categorias_prominp_cesgranrio_2009_prova_2
+- sem_gabarito: 39
+- fila_revisar: 10
+- gabarito_sem_pdf: 1
+- incompleta_ignorada: 1
 
 ### grupo_c_alunos_publicos_prominp_cesgranrio_2006
 - assunto_provisorio: 14
@@ -2417,6 +2537,11 @@
 - gabarito_primeiro_validado: 1
 
 ### grupo_c_prominp_cesgranrio_2009
+- gabarito_sem_pdf: 1
+
+### grupo_c_prominp_cesgranrio_2009_prova_2
+- sem_gabarito: 35
+- fila_revisar: 8
 - gabarito_sem_pdf: 1
 
 ### grupo_d_tecnico_alunos_publicos_prominp_cesgranrio_2006
@@ -2433,31 +2558,86 @@
 ### grupo_e_tecnico_prominp_cesgranrio_2009
 - gabarito_sem_pdf: 1
 
+### grupo_e_tecnico_prominp_cesgranrio_2009_prova_2
+- sem_gabarito: 37
+- fila_revisar: 6
+- gabarito_sem_pdf: 1
+
 ### grupo_f_ambiental_prominp_cesgranrio_2009
+- gabarito_sem_pdf: 1
+
+### grupo_f_ambiental_prominp_cesgranrio_2009_prova_2
+- sem_gabarito: 25
+- fila_revisar: 11
 - gabarito_sem_pdf: 1
 
 ### grupo_f_arquitetura_e_engenharia_civil_prominp_cesgranrio_2009
 - gabarito_sem_pdf: 1
 
+### grupo_f_arquitetura_e_engenharia_civil_prominp_cesgranrio_2009_prova_2
+- sem_gabarito: 39
+- fila_revisar: 9
+- incompleta_ignorada: 2
+- gabarito_sem_pdf: 1
+
 ### grupo_f_eletrica_prominp_cesgranrio_2009
+- gabarito_sem_pdf: 1
+
+### grupo_f_eletrica_prominp_cesgranrio_2009_prova_2
+- sem_gabarito: 24
+- fila_revisar: 12
 - gabarito_sem_pdf: 1
 
 ### grupo_f_informatica_prominp_cesgranrio_2009
 - gabarito_sem_pdf: 1
 
+### grupo_f_informatica_prominp_cesgranrio_2009_prova_2
+- sem_gabarito: 38
+- fila_revisar: 10
+- incompleta_ignorada: 2
+- gabarito_sem_pdf: 1
+
 ### grupo_f_logistica_prominp_cesgranrio_2009
+- gabarito_sem_pdf: 1
+
+### grupo_f_logistica_prominp_cesgranrio_2009_prova_2
+- sem_gabarito: 36
+- fila_revisar: 14
 - gabarito_sem_pdf: 1
 
 ### grupo_f_mecanica_prominp_cesgranrio_2009
 - gabarito_sem_pdf: 1
 
+### grupo_f_mecanica_prominp_cesgranrio_2009_prova_2
+- sem_gabarito: 36
+- fila_revisar: 12
+- incompleta_ignorada: 2
+- gabarito_sem_pdf: 1
+
 ### grupo_f_qualidade_prominp_cesgranrio_2009
+- gabarito_sem_pdf: 1
+
+### grupo_f_qualidade_prominp_cesgranrio_2009_prova_2
+- sem_gabarito: 38
+- fila_revisar: 12
 - gabarito_sem_pdf: 1
 
 ### grupo_g_gerenciamento_prominp_cesgranrio_2009
 - gabarito_sem_pdf: 1
 
+### grupo_g_gerenciamento_prominp_cesgranrio_2009_prova_2
+- sem_gabarito: 36
+- fila_revisar: 11
+- incompleta_ignorada: 3
+- gabarito_sem_pdf: 1
+
 ### grupos_d_eng_projetista_pdms_e_eng_desenhista_projetista_de_tubulacao_prominp_cesgranrio_2009
+- gabarito_sem_pdf: 1
+
+### grupos_d_eng_projetista_pdms_e_eng_desenhista_projetista_de_tubulacao_prominp_cesgranrio_2009_prova_2
+- sem_gabarito: 15
+- fila_revisar: 3
+- incompleta_ignorada: 2
 - gabarito_sem_pdf: 1
 
 ### historiador_ibge_cesgranrio_2010
@@ -2496,9 +2676,20 @@
 
 ### inspetor_de_seguranca_interna_junior_petrobras_cesgranrio_2010
 - assunto_provisorio: 31
-- inserida: 31
-- duplicada_fingerprint: 12
+- inserida: 30
+- duplicada_fingerprint: 13
 - fila_revisar: 7
+- gabarito_cabecalho: 1
+
+### inspetor_de_seguranca_interna_junior_petrobras_cesgranrio_2010_prova_2
+- sem_gabarito: 18
+- assunto_provisorio: 9
+- atualizacao: 5
+- fila_revisar: 4
+- inserida: 4
+- gabarito_cabecalho: 1
+
+### inspetor_de_seguranca_interna_junior_petrobras_cesgranrio_2010_prova_3
 - gabarito_cabecalho: 1
 
 ### inspetor_de_seguranca_interna_junior_petrobras_cesgranrio_2011
@@ -2531,9 +2722,9 @@
 
 ### instrumentista_pleno_petroquimicasuape_cesgranrio_2011
 - assunto_provisorio: 33
-- inserida: 18
+- inserida: 17
+- duplicada_fingerprint: 16
 - fila_revisar: 16
-- duplicada_fingerprint: 15
 - gabarito_cabecalho: 1
 - incompleta_ignorada: 1
 
@@ -2579,9 +2770,9 @@
 ### mantenedor_industrial_eletricista_casa_da_moeda_cesgranrio_2009
 - fila_revisar: 13
 - assunto_provisorio: 6
-- inserida: 6
 - sem_gabarito: 6
-- duplicada_fingerprint: 3
+- inserida: 5
+- duplicada_fingerprint: 4
 - incompleta_ignorada: 2
 - gabarito_cabecalho: 1
 
@@ -2807,9 +2998,10 @@
 ### nivel_medio_i_prominp_rj_cesgranrio_2012
 - sem_gabarito: 26
 - assunto_provisorio: 15
-- inserida: 15
+- inserida: 14
 - fila_revisar: 9
 - gabarito_cabecalho: 1
+- duplicada_fingerprint: 1
 
 ### nivel_medio_ii_prominp_cesgranrio_2010
 - sem_gabarito: 37
@@ -2903,8 +3095,8 @@
 
 ### oficial_de_justica_tj_ro_cesgranrio_2008
 - assunto_provisorio: 34
-- inserida: 22
-- duplicada_fingerprint: 21
+- duplicada_fingerprint: 25
+- inserida: 18
 - fila_revisar: 7
 - gabarito_cabecalho: 1
 
@@ -2940,8 +3132,8 @@
 ### oficial_de_manutencao_i_eletrica_liquigas_cesgranrio_2013
 - assunto_provisorio: 23
 - fila_revisar: 16
-- inserida: 13
-- duplicada_fingerprint: 10
+- inserida: 12
+- duplicada_fingerprint: 11
 - gabarito_cabecalho: 1
 - incompleta_ignorada: 1
 
@@ -2970,9 +3162,9 @@
 
 ### oficial_de_manutencao_i_liquigas_cesgranrio_2012
 - assunto_provisorio: 24
-- inserida: 24
+- inserida: 23
 - fila_revisar: 12
-- duplicada_fingerprint: 2
+- duplicada_fingerprint: 3
 - incompleta_ignorada: 2
 - gabarito_cabecalho: 1
 
@@ -3096,10 +3288,10 @@
 - gabarito_consenso: 1
 
 ### operador_i_termoacu_cesgranrio_2008
-- duplicada_fingerprint: 20
+- duplicada_fingerprint: 21
 - fila_revisar: 18
 - assunto_provisorio: 16
-- inserida: 8
+- inserida: 7
 - incompleta_ignorada: 4
 - gabarito_legado_validado: 1
 
@@ -3182,6 +3374,12 @@
 ### pedagogo_detran_ac_cesgranrio_2009
 - gabarito_sem_pdf: 1
 
+### pedagogo_detran_ac_cesgranrio_2009_prova_2
+- sem_gabarito: 32
+- fila_revisar: 16
+- incompleta_ignorada: 2
+- gabarito_sem_pdf: 1
+
 ### pedagogo_eletronuclear_cesgranrio_2022
 - sem_gabarito: 47
 - fila_revisar: 13
@@ -3259,6 +3457,10 @@
 - gabarito_cabecalho: 1
 - incompleta_ignorada: 1
 
+### profissional_basico_administracao_bndes_cesgranrio_2011_prova_2
+- gabarito_compartilhado_sem_resolucao: 1
+- fila_revisar: 1
+
 ### profissional_basico_analise_de_sistemas_e_suporte_bndes_cesgranrio_2010
 - assunto_provisorio: 33
 - inserida: 33
@@ -3266,6 +3468,9 @@
 - fila_revisar: 10
 - gabarito_cabecalho: 1
 - incompleta_ignorada: 1
+
+### profissional_basico_analise_de_sistemas_e_suporte_bndes_cesgranrio_2010_prova_2
+- gabarito_cabecalho: 1
 
 ### profissional_basico_analise_de_sistemas_suporte_bndes_cesgranrio_2010
 - assunto_provisorio: 33
@@ -3276,6 +3481,9 @@
 - gabarito_cabecalho: 1
 - incompleta_ignorada: 1
 
+### profissional_basico_analise_de_sistemas_suporte_bndes_cesgranrio_2010_prova_2
+- gabarito_cabecalho: 1
+
 ### profissional_basico_analise_desenvolvimento_de_sistemas_bndes_cesgranrio_2011
 - assunto_provisorio: 46
 - inserida: 32
@@ -3285,6 +3493,10 @@
 - gabarito_cabecalho: 1
 - incompleta_ignorada: 1
 
+### profissional_basico_analise_desenvolvimento_de_sistemas_bndes_cesgranrio_2011_prova_2
+- gabarito_cabecalho: 1
+- fila_revisar: 1
+
 ### profissional_basico_arquitetura_bndes_cesgranrio_2010
 - assunto_provisorio: 30
 - inserida: 30
@@ -3293,11 +3505,17 @@
 - gabarito_cabecalho: 1
 - incompleta_ignorada: 1
 
+### profissional_basico_arquitetura_bndes_cesgranrio_2010_prova_2
+- gabarito_cabecalho: 1
+
 ### profissional_basico_arquivologia_bndes_cesgranrio_2006
 - metadados_pendentes: 41
 - fila_revisar: 15
 - sem_gabarito: 9
 - incompleta_ignorada: 5
+- gabarito_cabecalho: 1
+
+### profissional_basico_arquivologia_bndes_cesgranrio_2006_prova_2
 - gabarito_cabecalho: 1
 
 ### profissional_basico_arquivologia_bndes_cesgranrio_2010
@@ -3307,15 +3525,27 @@
 - fila_revisar: 9
 - gabarito_cabecalho: 1
 
+### profissional_basico_arquivologia_bndes_cesgranrio_2010_prova_2
+- gabarito_cabecalho: 1
+
 ### profissional_basico_biblioteconomia_bndes_cesgranrio_2006
 - metadados_pendentes: 23
 - sem_gabarito: 9
 - fila_revisar: 6
 - gabarito_cabecalho: 1
 
+### profissional_basico_biblioteconomia_bndes_cesgranrio_2006_prova_2
+- gabarito_cabecalho: 1
+
 ### profissional_basico_comunicacao_social_bndes_cesgranrio_2011
 - gabarito_cabecalho: 1
 - fila_revisar: 1
+
+### profissional_basico_comunicacao_social_bndes_cesgranrio_2011_prova_2
+- metadados_pendentes: 50
+- fila_revisar: 11
+- sem_gabarito: 9
+- gabarito_cabecalho: 1
 
 ### profissional_basico_contabilidade_bndes_cesgranrio_2011
 - assunto_provisorio: 40
@@ -3324,6 +3554,10 @@
 - sem_gabarito: 17
 - fila_revisar: 13
 - gabarito_cabecalho: 1
+
+### profissional_basico_contabilidade_bndes_cesgranrio_2011_prova_2
+- gabarito_compartilhado_sem_resolucao: 1
+- fila_revisar: 1
 
 ### profissional_basico_direito_bndes_cesgranrio_2006
 - metadados_pendentes: 45
@@ -3335,6 +3569,12 @@
 ### profissional_basico_economia_bndes_cesgranrio_2011
 - gabarito_cabecalho: 1
 - fila_revisar: 1
+
+### profissional_basico_economia_bndes_cesgranrio_2011_prova_2
+- metadados_pendentes: 42
+- fila_revisar: 11
+- sem_gabarito: 9
+- gabarito_cabecalho: 1
 
 ### profissional_de_atendimento_integrado_assistente_social_seplag_prefeitura_salvador_ba_cesgranrio_2011
 - assunto_provisorio: 30
@@ -3637,8 +3877,8 @@
 
 ### profissional_de_comunicacao_social_junior_jornalismo_petrobras_cesgranrio_2008
 - assunto_provisorio: 62
-- inserida: 43
-- duplicada_fingerprint: 19
+- inserida: 42
+- duplicada_fingerprint: 20
 - fila_revisar: 8
 - gabarito_cabecalho: 1
 
@@ -3646,6 +3886,14 @@
 - sem_gabarito: 43
 - fila_revisar: 7
 - gabarito_sem_candidatos: 1
+
+### profissional_de_comunicacao_social_junior_relacoes_publicas_petrobras_cesgranrio_2010_prova_2
+- assunto_provisorio: 38
+- inserida: 38
+- sem_gabarito: 16
+- fila_revisar: 13
+- incompleta_ignorada: 3
+- gabarito_cabecalho: 1
 
 ### profissional_de_comunicacao_social_junior_relacoes_publicas_petrobras_cesgranrio_2014
 - assunto_provisorio: 30
@@ -3956,9 +4204,9 @@
 
 ### profissional_junior_direito_petrobras_distribuidora_cesgranrio_2010
 - assunto_provisorio: 38
-- inserida: 38
+- inserida: 35
+- duplicada_fingerprint: 18
 - fila_revisar: 16
-- duplicada_fingerprint: 15
 - gabarito_legado_validado: 1
 - incompleta_ignorada: 1
 
@@ -4172,9 +4420,9 @@
 
 ### profissional_junior_odontologia_br_distribuidora_cesgranrio_2008
 - assunto_provisorio: 31
-- inserida: 30
+- inserida: 29
 - sem_gabarito: 18
-- duplicada_fingerprint: 12
+- duplicada_fingerprint: 13
 - fila_revisar: 10
 - gabarito_legado_validado: 1
 
@@ -4303,9 +4551,9 @@
 
 ### projetos_construcoes_e_montagem_i_eletronica_petrobras_cesgranrio_2006
 - assunto_provisorio: 20
-- duplicada_fingerprint: 18
+- duplicada_fingerprint: 19
 - fila_revisar: 15
-- inserida: 11
+- inserida: 10
 - incompleta_ignorada: 6
 - gabarito_primeiro_validado: 1
 
@@ -4331,9 +4579,9 @@
 
 ### prova_controlador_de_trafego_aereo_decea_cesgranrio_2012_93
 - assunto_provisorio: 25
-- inserida: 25
+- inserida: 24
 - fila_revisar: 18
-- duplicada_fingerprint: 17
+- duplicada_fingerprint: 18
 - gabarito_legado_validado: 1
 
 ### prova_inspetor_de_seguranca_interna_junior_petrobras_cesgranrio_2011_87
@@ -4352,11 +4600,17 @@
 - gabarito_cabecalho: 1
 - incompleta_ignorada: 1
 
+### prova_profissional_basico_arquitetura_bndes_cesgranrio_2010_99_prova_2
+- gabarito_cabecalho: 1
+
 ### prova_profissional_basico_arquivologia_bndes_cesgranrio_2010_34
 - assunto_provisorio: 61
 - duplicada_fingerprint: 53
 - fila_revisar: 9
 - inserida: 8
+- gabarito_cabecalho: 1
+
+### prova_profissional_basico_arquivologia_bndes_cesgranrio_2010_34_prova_2
 - gabarito_cabecalho: 1
 
 ### prova_profissional_basico_direito_bndes_cesgranrio_2006_32
@@ -4367,6 +4621,10 @@
 - gabarito_cabecalho: 1
 - incompleta_ignorada: 1
 
+### prova_profissional_basico_direito_bndes_cesgranrio_2006_32_prova_2
+- fila_revisar: 2
+- gabarito_cabecalho: 1
+
 ### prova_profissional_basico_direito_bndes_cesgranrio_2010_22
 - assunto_provisorio: 54
 - inserida: 30
@@ -4374,6 +4632,9 @@
 - fila_revisar: 15
 - gabarito_cabecalho: 1
 - incompleta_ignorada: 1
+
+### prova_profissional_basico_direito_bndes_cesgranrio_2010_22_prova_2
+- gabarito_cabecalho: 1
 
 ### prova_tecnico_administrativo_bndes_cesgranrio_2010_67
 - sem_gabarito: 13
@@ -4389,6 +4650,14 @@
 - fila_revisar: 14
 - incompleta_ignorada: 2
 - gabarito_consenso: 1
+
+### prova_tecnico_em_administracao_e_controle_junior_petrobras_cesgranrio_2010_97_prova_2
+- sem_gabarito: 30
+- fila_revisar: 6
+- gabarito_compartilhado_sem_resolucao: 1
+
+### prova_tecnico_em_administracao_e_controle_junior_petrobras_cesgranrio_2010_97_prova_3
+- gabarito_cabecalho: 1
 
 ### prova_tecnico_em_administracao_e_controle_junior_petrobras_cesgranrio_2011_82
 - assunto_provisorio: 31
@@ -4406,6 +4675,14 @@
 - fila_revisar: 14
 - gabarito_consenso: 1
 
+### prova_tecnico_em_contabilidade_junior_petrobras_cesgranrio_2010_97_prova_2
+- sem_gabarito: 30
+- fila_revisar: 6
+- gabarito_compartilhado_sem_resolucao: 1
+
+### prova_tecnico_em_contabilidade_junior_petrobras_cesgranrio_2010_97_prova_3
+- gabarito_cabecalho: 1
+
 ### prova_tecnico_em_contabilidade_junior_petrobras_cesgranrio_2011_52
 - sem_gabarito: 25
 - assunto_provisorio: 14
@@ -4420,6 +4697,17 @@
 - duplicada_fingerprint: 9
 - incompleta_ignorada: 2
 - gabarito_legado_validado: 1
+
+### prova_tecnico_em_exploracao_de_petroleo_junior_geodesia_petrobras_cesgranrio_2010_53_prova_2
+- sem_gabarito: 17
+- assunto_provisorio: 13
+- atualizacao: 10
+- fila_revisar: 6
+- inserida: 3
+- gabarito_cabecalho: 1
+
+### prova_tecnico_em_exploracao_de_petroleo_junior_geodesia_petrobras_cesgranrio_2010_53_prova_3
+- gabarito_cabecalho: 1
 
 ### prova_tecnico_em_exploracao_de_petroleo_junior_geodesia_petrobras_cesgranrio_2011_79
 - assunto_provisorio: 34
@@ -4443,11 +4731,35 @@
 - gabarito_cabecalho: 1
 - incompleta_ignorada: 1
 
+### prova_tecnico_em_informatica_junior_petrobras_cesgranrio_2010_43_prova_2
+- sem_gabarito: 17
+- assunto_provisorio: 13
+- atualizacao: 10
+- fila_revisar: 6
+- inserida: 3
+- gabarito_cabecalho: 1
+
+### prova_tecnico_em_informatica_junior_petrobras_cesgranrio_2010_43_prova_3
+- gabarito_cabecalho: 1
+
 ### prova_tecnico_em_inspecao_de_equipamentos_e_instalacoes_junior_petrobras_cesgranrio_2010_36
 - assunto_provisorio: 16
-- inserida: 16
+- inserida: 15
 - fila_revisar: 7
 - incompleta_ignorada: 2
+- gabarito_cabecalho: 1
+- duplicada_fingerprint: 1
+
+### prova_tecnico_em_inspecao_de_equipamentos_e_instalacoes_junior_petrobras_cesgranrio_2010_36_prova_2
+- sem_gabarito: 17
+- assunto_provisorio: 13
+- inserida: 7
+- fila_revisar: 6
+- duplicada_fingerprint: 5
+- gabarito_cabecalho: 1
+- atualizacao: 1
+
+### prova_tecnico_em_inspecao_de_equipamentos_e_instalacoes_junior_petrobras_cesgranrio_2010_36_prova_3
 - gabarito_cabecalho: 1
 
 ### prova_tecnico_em_inspecao_de_equipamentos_e_instalacoes_junior_petrobras_cesgranrio_2011_80
@@ -4463,6 +4775,14 @@
 - fila_revisar: 13
 - gabarito_consenso: 1
 
+### prova_tecnico_em_logistica_de_transporte_junior_operacao_petrobras_cesgranrio_2010_75_prova_2
+- sem_gabarito: 30
+- fila_revisar: 6
+- gabarito_compartilhado_sem_resolucao: 1
+
+### prova_tecnico_em_logistica_de_transporte_junior_operacao_petrobras_cesgranrio_2010_75_prova_3
+- gabarito_cabecalho: 1
+
 ### prova_tecnico_em_manutencao_junior_eletrica_petrobras_cesgranrio_2011_46
 - sem_gabarito: 30
 - fila_revisar: 15
@@ -4476,6 +4796,17 @@
 - inserida: 19
 - fila_revisar: 12
 - incompleta_ignorada: 3
+- gabarito_cabecalho: 1
+
+### prova_tecnico_em_manutencao_junior_eletronica_petrobras_cesgranrio_2010_69_prova_2
+- sem_gabarito: 17
+- assunto_provisorio: 13
+- atualizacao: 7
+- fila_revisar: 6
+- duplicada_fingerprint: 6
+- gabarito_cabecalho: 1
+
+### prova_tecnico_em_manutencao_junior_eletronica_petrobras_cesgranrio_2010_69_prova_3
 - gabarito_cabecalho: 1
 
 ### prova_tecnico_em_manutencao_junior_eletronica_petrobras_cesgranrio_2011_29
@@ -4494,6 +4825,17 @@
 - gabarito_cabecalho: 1
 - duplicada_fingerprint: 1
 
+### prova_tecnico_em_manutencao_junior_instrumentacao_petrobras_cesgranrio_2010_36_prova_2
+- sem_gabarito: 17
+- assunto_provisorio: 13
+- atualizacao: 7
+- fila_revisar: 6
+- duplicada_fingerprint: 6
+- gabarito_cabecalho: 1
+
+### prova_tecnico_em_manutencao_junior_instrumentacao_petrobras_cesgranrio_2010_36_prova_3
+- gabarito_cabecalho: 1
+
 ### prova_tecnico_em_manutencao_junior_instrumentacao_petrobras_cesgranrio_2011_52
 - sem_gabarito: 13
 - assunto_provisorio: 11
@@ -4507,6 +4849,16 @@
 - fila_revisar: 17
 - gabarito_consenso: 1
 
+### prova_tecnico_em_operacao_junior_petrobras_cesgranrio_2010_96_prova_2
+- sem_gabarito: 17
+- assunto_provisorio: 13
+- duplicada_fingerprint: 13
+- fila_revisar: 6
+- gabarito_cabecalho: 1
+
+### prova_tecnico_em_operacao_junior_petrobras_cesgranrio_2010_96_prova_3
+- gabarito_cabecalho: 1
+
 ### prova_tecnico_em_operacao_junior_petrobras_cesgranrio_2011_32
 - sem_gabarito: 31
 - assunto_provisorio: 16
@@ -4517,10 +4869,21 @@
 
 ### prova_tecnico_em_projetos_construcao_e_montagem_junior_edificacoes_petrobras_cesgranrio_2010_28
 - assunto_provisorio: 29
-- inserida: 29
+- inserida: 27
 - fila_revisar: 16
-- duplicada_fingerprint: 3
+- duplicada_fingerprint: 5
 - incompleta_ignorada: 2
+- gabarito_cabecalho: 1
+
+### prova_tecnico_em_projetos_construcao_e_montagem_junior_edificacoes_petrobras_cesgranrio_2010_28_prova_2
+- sem_gabarito: 17
+- assunto_provisorio: 13
+- atualizacao: 7
+- fila_revisar: 6
+- duplicada_fingerprint: 6
+- gabarito_cabecalho: 1
+
+### prova_tecnico_em_projetos_construcao_e_montagem_junior_edificacoes_petrobras_cesgranrio_2010_28_prova_3
 - gabarito_cabecalho: 1
 
 ### prova_tecnico_em_projetos_construcao_e_montagem_junior_eletrica_petrobras_cesgranrio_2010_86
@@ -4528,6 +4891,16 @@
 - fila_revisar: 15
 - incompleta_ignorada: 10
 - gabarito_consenso: 1
+
+### prova_tecnico_em_projetos_construcao_e_montagem_junior_eletrica_petrobras_cesgranrio_2010_86_prova_2
+- sem_gabarito: 17
+- assunto_provisorio: 13
+- duplicada_fingerprint: 13
+- fila_revisar: 6
+- gabarito_cabecalho: 1
+
+### prova_tecnico_em_projetos_construcao_e_montagem_junior_eletrica_petrobras_cesgranrio_2010_86_prova_3
+- gabarito_cabecalho: 1
 
 ### prova_tecnico_em_projetos_construcao_e_montagem_junior_eletrica_petrobras_cesgranrio_2011_95
 - assunto_provisorio: 29
@@ -4540,10 +4913,21 @@
 
 ### prova_tecnico_em_projetos_construcao_e_montagem_junior_estruturas_navais_petrobras_cesgranrio_2010_93
 - assunto_provisorio: 21
-- inserida: 21
-- duplicada_fingerprint: 13
+- inserida: 19
+- duplicada_fingerprint: 15
 - fila_revisar: 6
 - gabarito_legado_validado: 1
+
+### prova_tecnico_em_projetos_construcao_e_montagem_junior_estruturas_navais_petrobras_cesgranrio_2010_93_prova_2
+- sem_gabarito: 17
+- assunto_provisorio: 13
+- duplicada_fingerprint: 8
+- fila_revisar: 6
+- atualizacao: 5
+- gabarito_cabecalho: 1
+
+### prova_tecnico_em_projetos_construcao_e_montagem_junior_estruturas_navais_petrobras_cesgranrio_2010_93_prova_3
+- gabarito_cabecalho: 1
 
 ### prova_tecnico_em_projetos_construcao_e_montagem_junior_estruturas_navais_petrobras_cesgranrio_2011_75
 - assunto_provisorio: 33
@@ -4555,10 +4939,21 @@
 
 ### prova_tecnico_em_projetos_construcao_e_montagem_junior_instrumentacao_petrobras_cesgranrio_2010_27
 - assunto_provisorio: 26
-- duplicada_fingerprint: 17
+- duplicada_fingerprint: 19
 - fila_revisar: 16
-- inserida: 10
+- inserida: 8
 - incompleta_ignorada: 2
+- gabarito_cabecalho: 1
+
+### prova_tecnico_em_projetos_construcao_e_montagem_junior_instrumentacao_petrobras_cesgranrio_2010_27_prova_2
+- sem_gabarito: 17
+- assunto_provisorio: 13
+- duplicada_fingerprint: 11
+- fila_revisar: 6
+- atualizacao: 2
+- gabarito_cabecalho: 1
+
+### prova_tecnico_em_projetos_construcao_e_montagem_junior_instrumentacao_petrobras_cesgranrio_2010_27_prova_3
 - gabarito_cabecalho: 1
 
 ### prova_tecnico_em_projetos_construcao_e_montagem_junior_mecanica_petrobras_cesgranrio_2010_82
@@ -4568,6 +4963,17 @@
 - incompleta_ignorada: 2
 - gabarito_cabecalho: 1
 - duplicada_fingerprint: 1
+
+### prova_tecnico_em_projetos_construcao_e_montagem_junior_mecanica_petrobras_cesgranrio_2010_82_prova_2
+- sem_gabarito: 17
+- assunto_provisorio: 13
+- atualizacao: 7
+- fila_revisar: 6
+- duplicada_fingerprint: 6
+- gabarito_cabecalho: 1
+
+### prova_tecnico_em_projetos_construcao_e_montagem_junior_mecanica_petrobras_cesgranrio_2010_82_prova_3
+- gabarito_cabecalho: 1
 
 ### prova_tecnico_em_projetos_construcao_e_montagem_junior_mecanica_petrobras_cesgranrio_2011_20
 - assunto_provisorio: 30
@@ -4580,18 +4986,41 @@
 
 ### prova_tecnico_em_telecomunicacoes_junior_petrobras_cesgranrio_2010_69
 - assunto_provisorio: 18
-- inserida: 18
+- inserida: 17
 - fila_revisar: 7
 - incompleta_ignorada: 2
+- gabarito_cabecalho: 1
+- duplicada_fingerprint: 1
+
+### prova_tecnico_em_telecomunicacoes_junior_petrobras_cesgranrio_2010_69_prova_2
+- sem_gabarito: 17
+- assunto_provisorio: 13
+- duplicada_fingerprint: 9
+- fila_revisar: 6
+- atualizacao: 4
+- gabarito_cabecalho: 1
+
+### prova_tecnico_em_telecomunicacoes_junior_petrobras_cesgranrio_2010_69_prova_3
 - gabarito_cabecalho: 1
 
 ### prova_tecnico_quimico_de_petroleo_junior_petrobras_cesgranrio_2010_75
 - assunto_provisorio: 32
-- inserida: 32
+- inserida: 31
 - fila_revisar: 16
+- duplicada_fingerprint: 2
 - gabarito_cabecalho: 1
-- duplicada_fingerprint: 1
 - incompleta_ignorada: 1
+
+### prova_tecnico_quimico_de_petroleo_junior_petrobras_cesgranrio_2010_75_prova_2
+- sem_gabarito: 17
+- assunto_provisorio: 13
+- atualizacao: 8
+- fila_revisar: 6
+- duplicada_fingerprint: 5
+- gabarito_cabecalho: 1
+
+### prova_tecnico_quimico_de_petroleo_junior_petrobras_cesgranrio_2010_75_prova_3
+- gabarito_cabecalho: 1
 
 ### prova_tecnico_quimico_de_petroleo_junior_petrobras_cesgranrio_2011_61
 - assunto_provisorio: 27
@@ -4620,10 +5049,10 @@
 - incompleta_ignorada: 1
 
 ### recenseador_ibge_cesgranrio_2009
-- duplicada_fingerprint: 27
+- duplicada_fingerprint: 29
 - assunto_provisorio: 11
-- inserida: 11
 - fila_revisar: 10
+- inserida: 9
 - sem_gabarito: 2
 - gabarito_legado_validado: 1
 
@@ -4743,9 +5172,9 @@
 
 ### supervisor_de_pesquisas_estatistica_ibge_cesgranrio_2014
 - assunto_provisorio: 41
-- inserida: 36
+- inserida: 34
 - fila_revisar: 14
-- duplicada_fingerprint: 10
+- duplicada_fingerprint: 12
 - gabarito_primeiro_validado: 1
 
 ### supervisor_de_pesquisas_geral_ibge_cesgranrio_2014
@@ -4957,8 +5386,8 @@
 
 ### tecnico_administratico_apoio_administrativo_dnpm_cesgranrio_2006
 - assunto_provisorio: 23
-- inserida: 23
-- duplicada_fingerprint: 10
+- inserida: 22
+- duplicada_fingerprint: 11
 - fila_revisar: 9
 - sem_gabarito: 7
 - gabarito_legado_validado: 1
@@ -4986,24 +5415,34 @@
 ### tecnico_administrativo_bndes_cesgranrio_2008
 - gabarito_compartilhado_sem_resolucao: 1
 
+### tecnico_administrativo_bndes_cesgranrio_2008_prova_2
+- sem_gabarito: 18
+- fila_revisar: 4
+- gabarito_compartilhado_sem_resolucao: 1
+
 ### tecnico_administrativo_bndes_cesgranrio_2010
 - assunto_provisorio: 26
-- inserida: 22
-- duplicada_fingerprint: 16
+- inserida: 21
+- duplicada_fingerprint: 17
 - fila_revisar: 10
 - incompleta_ignorada: 2
 - gabarito_legado_validado: 1
 
 ### tecnico_administrativo_contabilidade_dnpm_cesgranrio_2006
-- duplicada_fingerprint: 18
+- duplicada_fingerprint: 19
 - assunto_provisorio: 17
-- inserida: 12
+- inserida: 11
 - fila_revisar: 11
 - sem_gabarito: 7
 - incompleta_ignorada: 2
 - gabarito_cabecalho: 1
 
 ### tecnico_administrativo_detran_ac_cesgranrio_2009
+- gabarito_sem_pdf: 1
+
+### tecnico_administrativo_detran_ac_cesgranrio_2009_prova_2
+- sem_gabarito: 40
+- fila_revisar: 10
 - gabarito_sem_pdf: 1
 
 ### tecnico_administrativo_ibge_cesgranrio_2006
@@ -5054,6 +5493,14 @@
 - sem_gabarito: 34
 - fila_revisar: 7
 - gabarito_sem_candidatos: 1
+
+### tecnico_ambiental_junior_petrobras_cesgranrio_2010_prova_2
+- assunto_provisorio: 32
+- inserida: 32
+- fila_revisar: 9
+- sem_gabarito: 8
+- gabarito_cabecalho: 1
+- incompleta_ignorada: 1
 
 ### tecnico_ambiental_junior_petrobras_cesgranrio_2012
 - sem_gabarito: 31
@@ -5224,8 +5671,8 @@
 
 ### tecnico_de_administracao_e_controle_junior_petrobras_cesgranrio_2009
 - assunto_provisorio: 26
-- inserida: 26
-- duplicada_fingerprint: 12
+- inserida: 25
+- duplicada_fingerprint: 13
 - fila_revisar: 11
 - gabarito_legado_validado: 1
 - incompleta_ignorada: 1
@@ -5260,10 +5707,10 @@
 
 ### tecnico_de_administracao_e_controle_junior_petrobras_distribuidora_cesgranrio_2011
 - assunto_provisorio: 24
-- inserida: 24
+- inserida: 22
 - fila_revisar: 12
 - sem_gabarito: 10
-- duplicada_fingerprint: 3
+- duplicada_fingerprint: 5
 - gabarito_cabecalho: 1
 - incompleta_ignorada: 1
 
@@ -5292,11 +5739,11 @@
 - inserida: 1
 
 ### tecnico_de_automacao_i_transpetro_cesgranrio_2006
-- duplicada_fingerprint: 9
+- duplicada_fingerprint: 11
 - assunto_provisorio: 8
 - sem_gabarito: 7
 - fila_revisar: 5
-- inserida: 5
+- inserida: 3
 - gabarito_cabecalho: 1
 
 ### tecnico_de_comercializacao_e_logistica_junior_petrobras_cesgranrio_2012
@@ -5355,10 +5802,10 @@
 
 ### tecnico_de_contabilidade_junior_petrobras_distribuidora_cesgranrio_2011
 - assunto_provisorio: 20
-- inserida: 18
+- inserida: 17
 - fila_revisar: 11
 - sem_gabarito: 10
-- duplicada_fingerprint: 9
+- duplicada_fingerprint: 10
 - incompleta_ignorada: 2
 - gabarito_cabecalho: 1
 
@@ -5422,47 +5869,174 @@
 ### tecnico_de_defesa_e_controle_de_trafego_aereo_administracao_de_empresas_decea_cesgranrio_2009
 - gabarito_cabecalho: 1
 
+### tecnico_de_defesa_e_controle_de_trafego_aereo_administracao_de_empresas_decea_cesgranrio_2009_prova_2
+- sem_gabarito: 21
+- assunto_provisorio: 11
+- inserida: 11
+- duplicada_fingerprint: 10
+- fila_revisar: 8
+- gabarito_candidato_unico: 1
+
 ### tecnico_de_defesa_e_controle_de_trafego_aereo_analise_de_sistemas_decea_cesgranrio_2009
 - gabarito_cabecalho: 1
+
+### tecnico_de_defesa_e_controle_de_trafego_aereo_analise_de_sistemas_decea_cesgranrio_2009_prova_2
+- duplicada_fingerprint: 16
+- assunto_provisorio: 13
+- fila_revisar: 5
+- inserida: 5
+- sem_gabarito: 5
+- gabarito_candidato_unico: 1
 
 ### tecnico_de_defesa_e_controle_de_trafego_aereo_ciencias_contabeis_decea_cesgranrio_2009
 - gabarito_cabecalho: 1
 
+### tecnico_de_defesa_e_controle_de_trafego_aereo_ciencias_contabeis_decea_cesgranrio_2009_prova_2
+- sem_gabarito: 22
+- duplicada_fingerprint: 17
+- assunto_provisorio: 12
+- fila_revisar: 7
+- inserida: 4
+- gabarito_candidato_unico: 1
+
 ### tecnico_de_defesa_e_controle_de_trafego_aereo_ciencias_economicas_decea_cesgranrio_2009
 - gabarito_cabecalho: 1
+
+### tecnico_de_defesa_e_controle_de_trafego_aereo_ciencias_economicas_decea_cesgranrio_2009_prova_2
+- sem_gabarito: 22
+- duplicada_fingerprint: 17
+- assunto_provisorio: 11
+- fila_revisar: 8
+- inserida: 3
+- gabarito_candidato_unico: 1
 
 ### tecnico_de_defesa_e_controle_de_trafego_aereo_engenharia_cartografica_decea_cesgranrio_2009
 - gabarito_cabecalho: 1
 
+### tecnico_de_defesa_e_controle_de_trafego_aereo_engenharia_cartografica_decea_cesgranrio_2009_prova_2
+- duplicada_fingerprint: 16
+- assunto_provisorio: 12
+- sem_gabarito: 7
+- inserida: 5
+- fila_revisar: 5
+- gabarito_candidato_unico: 1
+
 ### tecnico_de_defesa_e_controle_de_trafego_aereo_engenharia_civil_decea_cesgranrio_2009
 - gabarito_cabecalho: 1
+
+### tecnico_de_defesa_e_controle_de_trafego_aereo_engenharia_civil_decea_cesgranrio_2009_prova_2
+- duplicada_fingerprint: 17
+- sem_gabarito: 16
+- assunto_provisorio: 12
+- fila_revisar: 7
+- incompleta_ignorada: 6
+- inserida: 4
+- gabarito_candidato_unico: 1
 
 ### tecnico_de_defesa_e_controle_de_trafego_aereo_engenharia_de_computacao_decea_cesgranrio_2009
 - gabarito_cabecalho: 1
 
+### tecnico_de_defesa_e_controle_de_trafego_aereo_engenharia_de_computacao_decea_cesgranrio_2009_prova_2
+- duplicada_fingerprint: 19
+- assunto_provisorio: 11
+- fila_revisar: 10
+- sem_gabarito: 8
+- inserida: 2
+- gabarito_legado_validado: 1
+- incompleta_ignorada: 1
+
 ### tecnico_de_defesa_e_controle_de_trafego_aereo_engenharia_de_producao_decea_cesgranrio_2009
 - gabarito_cabecalho: 1
+
+### tecnico_de_defesa_e_controle_de_trafego_aereo_engenharia_de_producao_decea_cesgranrio_2009_prova_2
+- duplicada_fingerprint: 19
+- sem_gabarito: 19
+- assunto_provisorio: 11
+- fila_revisar: 10
+- inserida: 2
+- gabarito_legado_validado: 1
 
 ### tecnico_de_defesa_e_controle_de_trafego_aereo_engenharia_de_telecomunicacoes_decea_cesgranrio_2009
 - gabarito_cabecalho: 1
 
+### tecnico_de_defesa_e_controle_de_trafego_aereo_engenharia_de_telecomunicacoes_decea_cesgranrio_2009_prova_2
+- duplicada_fingerprint: 19
+- assunto_provisorio: 11
+- fila_revisar: 11
+- sem_gabarito: 7
+- inserida: 2
+- incompleta_ignorada: 2
+- gabarito_candidato_unico: 1
+
 ### tecnico_de_defesa_e_controle_de_trafego_aereo_engenharia_eletrica_decea_cesgranrio_2009
 - gabarito_cabecalho: 1
+
+### tecnico_de_defesa_e_controle_de_trafego_aereo_engenharia_eletrica_decea_cesgranrio_2009_prova_2
+- duplicada_fingerprint: 18
+- assunto_provisorio: 12
+- fila_revisar: 11
+- sem_gabarito: 8
+- inserida: 3
+- gabarito_candidato_unico: 1
 
 ### tecnico_de_defesa_e_controle_de_trafego_aereo_engenharia_eletronica_decea_cesgranrio_2009
 - gabarito_cabecalho: 1
 
+### tecnico_de_defesa_e_controle_de_trafego_aereo_engenharia_eletronica_decea_cesgranrio_2009_prova_2
+- duplicada_fingerprint: 17
+- fila_revisar: 16
+- assunto_provisorio: 12
+- sem_gabarito: 7
+- incompleta_ignorada: 6
+- inserida: 4
+- gabarito_candidato_unico: 1
+
 ### tecnico_de_defesa_e_controle_de_trafego_aereo_engenharia_mecanica_decea_cesgranrio_2009
 - gabarito_cabecalho: 1
+
+### tecnico_de_defesa_e_controle_de_trafego_aereo_engenharia_mecanica_decea_cesgranrio_2009_prova_2
+- duplicada_fingerprint: 20
+- fila_revisar: 14
+- sem_gabarito: 13
+- assunto_provisorio: 11
+- incompleta_ignorada: 2
+- gabarito_candidato_unico: 1
+- inserida: 1
 
 ### tecnico_de_defesa_e_controle_de_trafego_aereo_juridica_decea_cesgranrio_2009
 - gabarito_cabecalho: 1
 
+### tecnico_de_defesa_e_controle_de_trafego_aereo_juridica_decea_cesgranrio_2009_prova_2
+- sem_gabarito: 19
+- assunto_provisorio: 17
+- inserida: 14
+- duplicada_fingerprint: 9
+- fila_revisar: 8
+- gabarito_candidato_unico: 1
+
 ### tecnico_de_defesa_e_controle_de_trafego_aereo_licenca_de_pessoal_habilitacao_ingles_decea_cesgranrio_2009
 - gabarito_cabecalho: 1
 
+### tecnico_de_defesa_e_controle_de_trafego_aereo_licenca_de_pessoal_habilitacao_ingles_decea_cesgranrio_2009_prova_2
+- sem_gabarito: 17
+- assunto_provisorio: 14
+- duplicada_fingerprint: 12
+- fila_revisar: 12
+- inserida: 7
+- incompleta_ignorada: 2
+- gabarito_candidato_unico: 1
+
 ### tecnico_de_defesa_e_controle_de_trafego_aereo_tradutor_e_interprete_decea_cesgranrio_2009
 - gabarito_cabecalho: 1
+
+### tecnico_de_defesa_e_controle_de_trafego_aereo_tradutor_e_interprete_decea_cesgranrio_2009_prova_2
+- sem_gabarito: 19
+- duplicada_fingerprint: 13
+- fila_revisar: 13
+- assunto_provisorio: 12
+- inserida: 4
+- gabarito_candidato_unico: 1
+- incompleta_ignorada: 1
 
 ### tecnico_de_edificacoes_cefet_rj_cesgranrio_2014
 - metadados_pendentes: 29
@@ -5664,10 +6238,18 @@
 
 ### tecnico_de_logistica_de_transporte_junior_controle_petrobras_cesgranrio_2010
 - assunto_provisorio: 28
-- inserida: 28
+- inserida: 26
+- duplicada_fingerprint: 13
 - fila_revisar: 11
-- duplicada_fingerprint: 11
 - gabarito_legado_validado: 1
+
+### tecnico_de_logistica_de_transporte_junior_controle_petrobras_cesgranrio_2010_prova_2
+- sem_gabarito: 30
+- fila_revisar: 6
+- gabarito_compartilhado_sem_resolucao: 1
+
+### tecnico_de_logistica_de_transporte_junior_controle_petrobras_cesgranrio_2010_prova_3
+- gabarito_cabecalho: 1
 
 ### tecnico_de_logistica_de_transporte_junior_controle_petrobras_cesgranrio_2012
 - sem_gabarito: 32
@@ -6397,10 +6979,10 @@
 
 ### tecnico_em_abastecimento_junior_petrobras_distribuidora_cesgranrio_2010
 - assunto_provisorio: 26
-- inserida: 26
+- inserida: 24
 - fila_revisar: 12
 - sem_gabarito: 8
-- duplicada_fingerprint: 4
+- duplicada_fingerprint: 6
 - gabarito_cabecalho: 1
 
 ### tecnico_em_administracao_controle_junior_petrobras_distribuidora_cesgranrio_2010
@@ -6423,8 +7005,8 @@
 
 ### tecnico_em_administracao_e_controle_junior_petrobras_cesgranrio_2008
 - assunto_provisorio: 17
-- inserida: 16
-- duplicada_fingerprint: 10
+- duplicada_fingerprint: 14
+- inserida: 12
 - fila_revisar: 7
 - gabarito_legado_validado: 1
 - incompleta_ignorada: 1
@@ -6433,6 +7015,14 @@
 - sem_gabarito: 34
 - fila_revisar: 7
 - gabarito_sem_candidatos: 1
+
+### tecnico_em_administracao_e_controle_junior_petrobras_cesgranrio_2010_prova_2
+- assunto_provisorio: 31
+- inserida: 31
+- fila_revisar: 12
+- sem_gabarito: 6
+- gabarito_cabecalho: 1
+- incompleta_ignorada: 1
 
 ### tecnico_em_administracao_e_controle_junior_petrobras_cesgranrio_2011
 - assunto_provisorio: 35
@@ -6475,8 +7065,8 @@
 
 ### tecnico_em_arquivo_eletronuclear_cesgranrio_2010
 - assunto_provisorio: 17
-- inserida: 17
-- duplicada_fingerprint: 4
+- inserida: 13
+- duplicada_fingerprint: 8
 - fila_revisar: 3
 - gabarito_candidato_unico: 1
 - incompleta_ignorada: 1
@@ -6562,6 +7152,13 @@
 - fila_revisar: 7
 - gabarito_sem_candidatos: 1
 
+### tecnico_em_comercializacao_e_logistica_junior_petrobras_cesgranrio_2010_prova_2
+- assunto_provisorio: 37
+- inserida: 37
+- fila_revisar: 11
+- incompleta_ignorada: 2
+- gabarito_cabecalho: 1
+
 ### tecnico_em_comercializacao_e_logistica_junior_petrobras_cesgranrio_2011
 - assunto_provisorio: 35
 - inserida: 19
@@ -6607,20 +7204,20 @@
 
 ### tecnico_em_contabilidade_junior_br_distribuidora_cesgranrio_2008
 - assunto_provisorio: 17
-- inserida: 15
+- inserida: 12
 - sem_gabarito: 8
+- duplicada_fingerprint: 7
 - fila_revisar: 7
-- duplicada_fingerprint: 4
 - incompleta_ignorada: 2
 - gabarito_cabecalho: 1
 
 ### tecnico_em_contabilidade_junior_fafen_energia_rj_cesgranrio_2009
 - sem_gabarito: 18
-- duplicada_fingerprint: 15
+- duplicada_fingerprint: 16
 - assunto_provisorio: 13
 - fila_revisar: 9
-- inserida: 4
 - incompleta_ignorada: 4
+- inserida: 3
 - gabarito_consenso: 1
 
 ### tecnico_em_contabilidade_junior_petrobras_biocombustivel_cesgranrio_2010
@@ -6642,10 +7239,17 @@
 - fila_revisar: 7
 - gabarito_sem_candidatos: 1
 
+### tecnico_em_contabilidade_junior_petrobras_cesgranrio_2010_prova_2
+- assunto_provisorio: 29
+- inserida: 29
+- fila_revisar: 16
+- sem_gabarito: 5
+- gabarito_cabecalho: 1
+
 ### tecnico_em_contabilidade_junior_sfe_rj_cesgranrio_2009
 - assunto_provisorio: 29
-- duplicada_fingerprint: 21
-- inserida: 16
+- duplicada_fingerprint: 22
+- inserida: 15
 - fila_revisar: 9
 - incompleta_ignorada: 4
 - gabarito_cabecalho: 1
@@ -6691,10 +7295,10 @@
 
 ### tecnico_em_controle_externo_ciencias_contabeis_tce_ro_cesgranrio_2007
 - sem_gabarito: 40
-- duplicada_fingerprint: 24
+- duplicada_fingerprint: 25
 - assunto_provisorio: 18
 - fila_revisar: 11
-- inserida: 4
+- inserida: 3
 - gabarito_cabecalho: 1
 - incompleta_ignorada: 1
 
@@ -6758,9 +7362,9 @@
 
 ### tecnico_em_eletronica_e_telecomunicacao_decea_cesgranrio_2006
 - assunto_provisorio: 20
-- inserida: 20
+- inserida: 19
 - fila_revisar: 15
-- duplicada_fingerprint: 10
+- duplicada_fingerprint: 11
 - sem_gabarito: 4
 - gabarito_legado_validado: 1
 - incompleta_ignorada: 1
@@ -6768,11 +7372,19 @@
 ### tecnico_em_eletronica_e_telecomunicacao_decea_cesgranrio_2009
 - gabarito_cabecalho: 1
 
-### tecnico_em_eletronica_e_telecomunicacoes_ministerio_da_defesa_cesgranrio_2006
-- assunto_provisorio: 20
-- duplicada_fingerprint: 19
-- fila_revisar: 16
+### tecnico_em_eletronica_e_telecomunicacao_decea_cesgranrio_2009_prova_2
+- assunto_provisorio: 12
 - inserida: 10
+- fila_revisar: 10
+- duplicada_fingerprint: 9
+- sem_gabarito: 4
+- gabarito_candidato_unico: 1
+
+### tecnico_em_eletronica_e_telecomunicacoes_ministerio_da_defesa_cesgranrio_2006
+- duplicada_fingerprint: 20
+- assunto_provisorio: 20
+- fila_revisar: 16
+- inserida: 9
 - sem_gabarito: 4
 - gabarito_cabecalho: 1
 - incompleta_ignorada: 1
@@ -6861,14 +7473,23 @@
 
 ### tecnico_em_informacoes_aeronauticas_decea_cesgranrio_2006
 - assunto_provisorio: 21
-- inserida: 17
-- duplicada_fingerprint: 16
+- duplicada_fingerprint: 18
+- inserida: 15
 - fila_revisar: 8
 - sem_gabarito: 4
 - gabarito_candidato_unico: 1
 
 ### tecnico_em_informacoes_aeronauticas_decea_cesgranrio_2009
 - gabarito_consenso: 1
+
+### tecnico_em_informacoes_aeronauticas_decea_cesgranrio_2009_prova_2
+- sem_gabarito: 16
+- duplicada_fingerprint: 14
+- fila_revisar: 11
+- assunto_provisorio: 10
+- inserida: 8
+- gabarito_candidato_unico: 1
+- incompleta_ignorada: 1
 
 ### tecnico_em_informacoes_aeronauticas_ministerio_da_defesa_cesgranrio_2006
 - duplicada_fingerprint: 31
@@ -6895,9 +7516,9 @@
 - incompleta_ignorada: 1
 
 ### tecnico_em_informatica_tce_ro_cesgranrio_2007
+- duplicada_fingerprint: 27
 - assunto_provisorio: 23
-- inserida: 23
-- duplicada_fingerprint: 19
+- inserida: 15
 - fila_revisar: 8
 - gabarito_cabecalho: 1
 
@@ -6911,8 +7532,8 @@
 
 ### tecnico_em_inspecao_de_equipamentos_e_instalacoes_junior_br_distribuidora_cesgranrio_2008
 - assunto_provisorio: 26
-- inserida: 22
-- duplicada_fingerprint: 18
+- inserida: 21
+- duplicada_fingerprint: 19
 - fila_revisar: 9
 - gabarito_legado_validado: 1
 - incompleta_ignorada: 1
@@ -7000,8 +7621,8 @@
 
 ### tecnico_em_laboratorio_secad_to_cesgranrio_2009
 - assunto_provisorio: 15
-- inserida: 13
-- duplicada_fingerprint: 10
+- inserida: 12
+- duplicada_fingerprint: 11
 - fila_revisar: 9
 - gabarito_legado_validado: 1
 
@@ -7120,6 +7741,12 @@
 - fila_revisar: 7
 - gabarito_sem_candidatos: 1
 
+### tecnico_em_manutencao_junior_eletronica_petrobras_cesgranrio_2010_prova_2
+- sem_gabarito: 12
+- fila_revisar: 5
+- gabarito_cabecalho: 1
+- incompleta_ignorada: 1
+
 ### tecnico_em_manutencao_junior_eletronica_petrobras_cesgranrio_2011
 - sem_gabarito: 17
 - fila_revisar: 14
@@ -7138,6 +7765,14 @@
 - sem_gabarito: 34
 - fila_revisar: 7
 - gabarito_sem_candidatos: 1
+
+### tecnico_em_manutencao_junior_instrumentacao_petrobras_cesgranrio_2010_prova_2
+- assunto_provisorio: 13
+- inserida: 13
+- fila_revisar: 6
+- sem_gabarito: 3
+- gabarito_cabecalho: 1
+- incompleta_ignorada: 1
 
 ### tecnico_em_manutencao_junior_instrumentacao_petrobras_cesgranrio_2011
 - sem_gabarito: 34
@@ -7166,6 +7801,16 @@
 - fila_revisar: 7
 - incompleta_ignorada: 2
 - gabarito_consenso: 1
+
+### tecnico_em_manutencao_junior_mecanica_petrobras_cesgranrio_2010_prova_2
+- sem_gabarito: 17
+- assunto_provisorio: 13
+- duplicada_fingerprint: 13
+- fila_revisar: 6
+- gabarito_cabecalho: 1
+
+### tecnico_em_manutencao_junior_mecanica_petrobras_cesgranrio_2010_prova_3
+- gabarito_cabecalho: 1
 
 ### tecnico_em_manutencao_junior_mecanica_petrobras_cesgranrio_2011
 - sem_gabarito: 35
@@ -7268,9 +7913,9 @@
 
 ### tecnico_em_operacao_junior_fafen_energia_rj_cesgranrio_2009
 - assunto_provisorio: 21
-- duplicada_fingerprint: 18
-- inserida: 11
+- duplicada_fingerprint: 19
 - fila_revisar: 10
+- inserida: 10
 - sem_gabarito: 9
 - incompleta_ignorada: 2
 - gabarito_cabecalho: 1
@@ -7303,6 +7948,14 @@
 - fila_revisar: 7
 - gabarito_sem_candidatos: 1
 
+### tecnico_em_operacao_junior_petrobras_cesgranrio_2010_prova_2
+- sem_gabarito: 18
+- fila_revisar: 16
+- assunto_provisorio: 12
+- inserida: 12
+- incompleta_ignorada: 4
+- gabarito_cabecalho: 1
+
 ### tecnico_em_operacao_junior_petrobras_cesgranrio_2011
 - sem_gabarito: 29
 - fila_revisar: 19
@@ -7313,10 +7966,10 @@
 ### tecnico_em_operacao_junior_petrobras_distribuidora_cesgranrio_2010
 - sem_gabarito: 10
 - assunto_provisorio: 7
-- inserida: 7
+- inserida: 6
 - fila_revisar: 5
+- duplicada_fingerprint: 2
 - gabarito_cabecalho: 1
-- duplicada_fingerprint: 1
 
 ### tecnico_em_operacao_junior_termoceara_cesgranrio_2009
 - duplicada_fingerprint: 30
@@ -7341,9 +7994,9 @@
 
 ### tecnico_em_operacao_junior_transpetro_cesgranrio_2008
 - assunto_provisorio: 20
-- inserida: 18
+- inserida: 17
 - fila_revisar: 12
-- duplicada_fingerprint: 10
+- duplicada_fingerprint: 11
 - gabarito_cabecalho: 1
 
 ### tecnico_em_operacao_junior_transpetro_cesgranrio_2011
@@ -7365,15 +8018,20 @@
 
 ### tecnico_em_perfuracao_e_pocos_junior_petrobras_cesgranrio_2010
 - assunto_provisorio: 19
-- inserida: 19
-- duplicada_fingerprint: 9
+- inserida: 18
+- duplicada_fingerprint: 10
 - fila_revisar: 7
 - gabarito_cabecalho: 1
 
+### tecnico_em_perfuracao_e_pocos_junior_petrobras_cesgranrio_2010_prova_2
+- sem_gabarito: 17
+- fila_revisar: 15
+- gabarito_compartilhado_sem_resolucao: 1
+
 ### tecnico_em_programacao_operacional_de_defesa_aerea_e_controle_de_trafego_aereo_decea_cesgranrio_2006
+- duplicada_fingerprint: 25
 - assunto_provisorio: 22
-- duplicada_fingerprint: 21
-- inserida: 17
+- inserida: 13
 - fila_revisar: 8
 - sem_gabarito: 4
 - gabarito_cabecalho: 1
@@ -7381,11 +8039,19 @@
 ### tecnico_em_programacao_operacional_de_defesa_e_controle_de_trafego_aereo_decea_cesgranrio_2009
 - gabarito_consenso: 1
 
+### tecnico_em_programacao_operacional_de_defesa_e_controle_de_trafego_aereo_decea_cesgranrio_2009_prova_2
+- duplicada_fingerprint: 16
+- sem_gabarito: 15
+- assunto_provisorio: 11
+- fila_revisar: 9
+- inserida: 3
+- gabarito_candidato_unico: 1
+
 ### tecnico_em_programacao_operacional_ministerio_da_defesa_cesgranrio_2006
-- duplicada_fingerprint: 31
+- duplicada_fingerprint: 32
 - assunto_provisorio: 21
 - fila_revisar: 8
-- inserida: 7
+- inserida: 6
 - sem_gabarito: 4
 - gabarito_cabecalho: 1
 
@@ -7393,6 +8059,13 @@
 - sem_gabarito: 34
 - fila_revisar: 7
 - gabarito_sem_candidatos: 1
+
+### tecnico_em_projetos_construcao_e_montagem_junior_edificacoes_petrobras_cesgranrio_2010_prova_2
+- assunto_provisorio: 15
+- inserida: 15
+- sem_gabarito: 12
+- fila_revisar: 6
+- gabarito_cabecalho: 1
 
 ### tecnico_em_projetos_construcao_e_montagem_junior_edificacoes_petrobras_cesgranrio_2011
 - assunto_provisorio: 31
@@ -7406,6 +8079,14 @@
 - sem_gabarito: 34
 - fila_revisar: 7
 - gabarito_sem_candidatos: 1
+
+### tecnico_em_projetos_construcao_e_montagem_junior_eletrica_petrobras_cesgranrio_2010_prova_2
+- sem_gabarito: 12
+- fila_revisar: 9
+- incompleta_ignorada: 2
+- assunto_provisorio: 2
+- inserida: 2
+- gabarito_cabecalho: 1
 
 ### tecnico_em_projetos_construcao_e_montagem_junior_eletrica_petrobras_cesgranrio_2011
 - sem_gabarito: 29
@@ -7423,10 +8104,27 @@
 - inserida: 3
 - gabarito_cabecalho: 1
 
+### tecnico_em_projetos_construcao_e_montagem_junior_eletronica_petrobras_cesgranrio_2010_prova_2
+- sem_gabarito: 17
+- assunto_provisorio: 13
+- duplicada_fingerprint: 13
+- fila_revisar: 6
+- gabarito_cabecalho: 1
+
+### tecnico_em_projetos_construcao_e_montagem_junior_eletronica_petrobras_cesgranrio_2010_prova_3
+- gabarito_cabecalho: 1
+
 ### tecnico_em_projetos_construcao_e_montagem_junior_estruturas_navais_petrobras_cesgranrio_2010
 - sem_gabarito: 34
 - fila_revisar: 7
 - gabarito_sem_candidatos: 1
+
+### tecnico_em_projetos_construcao_e_montagem_junior_estruturas_navais_petrobras_cesgranrio_2010_prova_2
+- sem_gabarito: 24
+- assunto_provisorio: 17
+- inserida: 17
+- fila_revisar: 9
+- gabarito_cabecalho: 1
 
 ### tecnico_em_projetos_construcao_e_montagem_junior_estruturas_navais_petrobras_cesgranrio_2011
 - sem_gabarito: 32
@@ -7439,6 +8137,14 @@
 - sem_gabarito: 34
 - fila_revisar: 7
 - gabarito_sem_candidatos: 1
+
+### tecnico_em_projetos_construcao_e_montagem_junior_instrumentacao_petrobras_cesgranrio_2010_prova_2
+- assunto_provisorio: 12
+- inserida: 12
+- sem_gabarito: 7
+- fila_revisar: 6
+- incompleta_ignorada: 2
+- gabarito_cabecalho: 1
 
 ### tecnico_em_projetos_construcao_e_montagem_junior_instrumentacao_petrobras_cesgranrio_2011
 - assunto_provisorio: 31
@@ -7454,10 +8160,27 @@
 - gabarito_consenso: 1
 - incompleta_ignorada: 1
 
+### tecnico_em_projetos_construcao_e_montagem_junior_maquinas_navais_petrobras_cesgranrio_2010_prova_2
+- sem_gabarito: 17
+- assunto_provisorio: 13
+- duplicada_fingerprint: 13
+- fila_revisar: 6
+- gabarito_cabecalho: 1
+
+### tecnico_em_projetos_construcao_e_montagem_junior_maquinas_navais_petrobras_cesgranrio_2010_prova_3
+- gabarito_cabecalho: 1
+
 ### tecnico_em_projetos_construcao_e_montagem_junior_mecanica_petrobras_cesgranrio_2010
 - sem_gabarito: 34
 - fila_revisar: 7
 - gabarito_sem_candidatos: 1
+
+### tecnico_em_projetos_construcao_e_montagem_junior_mecanica_petrobras_cesgranrio_2010_prova_2
+- assunto_provisorio: 24
+- inserida: 24
+- sem_gabarito: 14
+- fila_revisar: 12
+- gabarito_cabecalho: 1
 
 ### tecnico_em_projetos_construcao_e_montagem_junior_mecanica_petrobras_cesgranrio_2011
 - sem_gabarito: 33
@@ -7471,8 +8194,8 @@
 ### tecnico_em_projetos_construcao_e_montagem_junior_transpetro_cesgranrio_2008
 - assunto_provisorio: 14
 - fila_revisar: 10
-- inserida: 10
-- duplicada_fingerprint: 7
+- duplicada_fingerprint: 9
+- inserida: 8
 - gabarito_cabecalho: 1
 
 ### tecnico_em_quimica_eletronuclear_cesgranrio_2022
@@ -7525,9 +8248,9 @@
 - gabarito_legado_validado: 1
 
 ### tecnico_em_recursos_minerais_mineracao_geologia_dnpm_cesgranrio_2006
+- duplicada_fingerprint: 26
 - assunto_provisorio: 26
-- inserida: 26
-- duplicada_fingerprint: 18
+- inserida: 18
 - fila_revisar: 6
 - gabarito_legado_validado: 1
 
@@ -7552,10 +8275,10 @@
 
 ### tecnico_em_regulacao_tecnico_em_contabilidade_anp_cesgranrio_2008
 - assunto_provisorio: 29
-- duplicada_fingerprint: 25
+- duplicada_fingerprint: 27
 - sem_gabarito: 19
 - fila_revisar: 14
-- inserida: 4
+- inserida: 2
 - gabarito_consenso: 1
 
 ### tecnico_em_regulacao_tecnico_em_instrumentacao_anp_cesgranrio_2008
@@ -7569,9 +8292,9 @@
 ### tecnico_em_regulacao_tecnico_em_mecanica_anp_cesgranrio_2008
 - assunto_provisorio: 29
 - sem_gabarito: 29
-- duplicada_fingerprint: 24
+- duplicada_fingerprint: 26
 - fila_revisar: 12
-- inserida: 5
+- inserida: 3
 - gabarito_consenso: 1
 
 ### tecnico_em_regulacao_tecnico_em_quimica_anp_cesgranrio_2008
@@ -7612,8 +8335,8 @@
 
 ### tecnico_em_seguranca_junior_br_distribuidora_cesgranrio_2008
 - assunto_provisorio: 29
-- duplicada_fingerprint: 22
-- inserida: 18
+- duplicada_fingerprint: 24
+- inserida: 16
 - fila_revisar: 9
 - gabarito_legado_validado: 1
 - incompleta_ignorada: 1
@@ -7635,16 +8358,27 @@
 - incompleta_ignorada: 1
 
 ### tecnico_em_seguranca_junior_petrobras_cesgranrio_2009
-- duplicada_fingerprint: 22
+- duplicada_fingerprint: 23
 - assunto_provisorio: 20
 - fila_revisar: 14
-- inserida: 14
+- inserida: 13
 - gabarito_legado_validado: 1
 
 ### tecnico_em_seguranca_junior_petrobras_cesgranrio_2010
 - sem_gabarito: 40
 - fila_revisar: 9
 - gabarito_consenso: 1
+
+### tecnico_em_seguranca_junior_petrobras_cesgranrio_2010_prova_2
+- sem_gabarito: 18
+- assunto_provisorio: 9
+- inserida: 5
+- fila_revisar: 4
+- duplicada_fingerprint: 4
+- gabarito_cabecalho: 1
+
+### tecnico_em_seguranca_junior_petrobras_cesgranrio_2010_prova_3
+- gabarito_cabecalho: 1
 
 ### tecnico_em_seguranca_junior_petrobras_cesgranrio_2011
 - sem_gabarito: 33
@@ -7749,11 +8483,11 @@
 - gabarito_consenso: 1
 
 ### tecnico_em_suporte_informatica_casa_da_moeda_cesgranrio_2009
-- duplicada_fingerprint: 14
+- duplicada_fingerprint: 15
 - assunto_provisorio: 8
 - sem_gabarito: 7
 - fila_revisar: 6
-- inserida: 3
+- inserida: 2
 - gabarito_cabecalho: 1
 
 ### tecnico_em_suporte_setor_de_pessoal_casa_da_moeda_cesgranrio_2009
@@ -7780,11 +8514,19 @@
 
 ### tecnico_em_suprimento_de_bens_e_servicos_junior_administracao_petrobras_cesgranrio_2010
 - assunto_provisorio: 22
-- inserida: 22
+- inserida: 20
+- duplicada_fingerprint: 15
 - fila_revisar: 14
-- duplicada_fingerprint: 13
 - gabarito_legado_validado: 1
 - incompleta_ignorada: 1
+
+### tecnico_em_suprimento_de_bens_e_servicos_junior_administracao_petrobras_cesgranrio_2010_prova_2
+- sem_gabarito: 30
+- fila_revisar: 6
+- gabarito_compartilhado_sem_resolucao: 1
+
+### tecnico_em_suprimento_de_bens_e_servicos_junior_administracao_petrobras_cesgranrio_2010_prova_3
+- gabarito_cabecalho: 1
 
 ### tecnico_em_suprimento_de_bens_e_servicos_junior_administracao_petrobras_cesgranrio_2011
 - assunto_provisorio: 30
@@ -7799,6 +8541,16 @@
 - fila_revisar: 17
 - incompleta_ignorada: 2
 - gabarito_consenso: 1
+
+### tecnico_em_suprimento_de_bens_e_servicos_junior_eletrica_petrobras_cesgranrio_2010_prova_2
+- sem_gabarito: 17
+- assunto_provisorio: 13
+- duplicada_fingerprint: 13
+- fila_revisar: 6
+- gabarito_cabecalho: 1
+
+### tecnico_em_suprimento_de_bens_e_servicos_junior_eletrica_petrobras_cesgranrio_2010_prova_3
+- gabarito_cabecalho: 1
 
 ### tecnico_em_suprimento_de_bens_e_servicos_junior_eletrica_petrobras_cesgranrio_2011
 - sem_gabarito: 33
@@ -7822,6 +8574,16 @@
 - fila_revisar: 10
 - incompleta_ignorada: 3
 - gabarito_consenso: 1
+
+### tecnico_em_suprimento_de_bens_e_servicos_junior_mecanica_petrobras_cesgranrio_2010_prova_2
+- sem_gabarito: 17
+- assunto_provisorio: 13
+- duplicada_fingerprint: 13
+- fila_revisar: 6
+- gabarito_cabecalho: 1
+
+### tecnico_em_suprimento_de_bens_e_servicos_junior_mecanica_petrobras_cesgranrio_2010_prova_3
+- gabarito_cabecalho: 1
 
 ### tecnico_em_suprimento_de_bens_e_servicos_junior_mecanica_petrobras_cesgranrio_2011
 - sem_gabarito: 33
@@ -7860,8 +8622,8 @@
 
 ### tecnico_em_suprimento_e_logistica_junior_br_distribuidora_cesgranrio_2008
 - assunto_provisorio: 29
-- inserida: 21
-- duplicada_fingerprint: 18
+- duplicada_fingerprint: 21
+- inserida: 18
 - fila_revisar: 10
 - gabarito_legado_validado: 1
 - incompleta_ignorada: 1
@@ -7894,15 +8656,39 @@
 - fila_revisar: 7
 - gabarito_sem_candidatos: 1
 
+### tecnico_em_suprimentos_de_bens_e_servicos_junior_administracao_petrobras_cesgranrio_2010_prova_2
+- assunto_provisorio: 30
+- inserida: 27
+- fila_revisar: 13
+- sem_gabarito: 7
+- duplicada_fingerprint: 3
+- gabarito_cabecalho: 1
+
 ### tecnico_em_suprimentos_de_bens_e_servicos_junior_eletrica_petrobras_cesgranrio_2010
 - sem_gabarito: 34
 - fila_revisar: 7
 - gabarito_sem_candidatos: 1
 
+### tecnico_em_suprimentos_de_bens_e_servicos_junior_eletrica_petrobras_cesgranrio_2010_prova_2
+- sem_gabarito: 18
+- assunto_provisorio: 14
+- inserida: 14
+- fila_revisar: 13
+- incompleta_ignorada: 2
+- gabarito_cabecalho: 1
+
 ### tecnico_em_suprimentos_de_bens_e_servicos_junior_mecanica_petrobras_cesgranrio_2010
 - sem_gabarito: 34
 - fila_revisar: 7
 - gabarito_sem_candidatos: 1
+
+### tecnico_em_suprimentos_de_bens_e_servicos_junior_mecanica_petrobras_cesgranrio_2010_prova_2
+- assunto_provisorio: 23
+- inserida: 17
+- fila_revisar: 14
+- sem_gabarito: 13
+- duplicada_fingerprint: 6
+- gabarito_cabecalho: 1
 
 ### tecnico_em_suprimentos_de_bens_e_servicos_junior_sfe_rj_cesgranrio_2009
 - duplicada_fingerprint: 37
@@ -7951,6 +8737,14 @@
 - fila_revisar: 7
 - gabarito_sem_candidatos: 1
 
+### tecnico_em_telecomunicacoes_junior_petrobras_cesgranrio_2010_prova_2
+- fila_revisar: 21
+- sem_gabarito: 17
+- assunto_provisorio: 9
+- inserida: 9
+- incompleta_ignorada: 2
+- gabarito_cabecalho: 1
+
 ### tecnico_em_telecomunicacoes_junior_petrobras_cesgranrio_2011
 - sem_gabarito: 21
 - fila_revisar: 14
@@ -7996,8 +8790,8 @@
 
 ### tecnico_industrial_eletronica_casa_da_moeda_cesgranrio_2012
 - assunto_provisorio: 20
-- inserida: 16
-- duplicada_fingerprint: 7
+- inserida: 15
+- duplicada_fingerprint: 8
 - fila_revisar: 7
 - gabarito_cabecalho: 1
 
@@ -8056,8 +8850,8 @@
 
 ### tecnico_judiciario_assistente_social_tj_ro_cesgranrio_2008
 - assunto_provisorio: 35
-- inserida: 24
-- duplicada_fingerprint: 20
+- inserida: 23
+- duplicada_fingerprint: 21
 - fila_revisar: 6
 - gabarito_cabecalho: 1
 
@@ -8078,8 +8872,8 @@
 
 ### tecnico_judiciario_psicologo_tj_ro_cesgranrio_2008
 - assunto_provisorio: 32
-- duplicada_fingerprint: 21
-- inserida: 21
+- duplicada_fingerprint: 22
+- inserida: 20
 - fila_revisar: 8
 - gabarito_legado_validado: 1
 
@@ -8126,6 +8920,14 @@
 - sem_gabarito: 34
 - fila_revisar: 7
 - gabarito_sem_candidatos: 1
+
+### tecnico_quimico_de_petroleo_junior_petrobras_cesgranrio_2010_prova_2
+- sem_gabarito: 19
+- fila_revisar: 17
+- assunto_provisorio: 11
+- inserida: 11
+- incompleta_ignorada: 3
+- gabarito_cabecalho: 1
 
 ### tecnico_quimico_de_petroleo_junior_petrobras_cesgranrio_2011
 - assunto_provisorio: 41

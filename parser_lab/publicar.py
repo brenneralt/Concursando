@@ -36,6 +36,7 @@ import hashlib
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -339,11 +340,34 @@ def metadados_oficiais(slug, q, legado_match, nivel_prova=None, cabecalho_numero
             disciplina, disciplina, True)
 
 
+def fingerprint_estrita(q) -> str:
+    """Fingerprint sem acentos/pontuação: pega a mesma questão com OCR
+    divergente (ex.: 'função' x 'funcao'), que a fingerprint do piloto
+    (sensível a acento) deixaria passar como nova."""
+    en = q.get("enunciado")
+    if isinstance(en, list):
+        en = " ".join(b.get("texto", "") for b in en)
+    alts = q.get("alternativas") or {}
+    if isinstance(alts, dict):
+        textos = [alts[k] for k in sorted(alts)]
+    else:
+        textos = [a.get("texto", "") for a in sorted(alts, key=lambda a: a.get("letra", ""))]
+
+    def norm(s: str) -> str:
+        s = unicodedata.normalize("NFKD", s or "")
+        s = "".join(c for c in s if not unicodedata.combining(c)).lower()
+        return " ".join(re.sub(r"[^a-z0-9]+", " ", s).split())
+
+    conteudo = norm(en or "") + "::" + "|".join(norm(t) for t in textos)
+    return hashlib.sha256(conteudo.encode()).hexdigest()[:16]
+
+
 # ------------------------------------------------------------------ montagem
 def montar_publicacao(slugs):
     oficial, idx_com_gab, melhor_meta = indice_legado()
     ids_oficial = {q["id"]: i for i, q in enumerate(oficial)}
     fps_oficial = {fingerprint_questao(q) for q in oficial}
+    fps_estritos_oficial = {fingerprint_estrita(q) for q in oficial}
 
     inseridas = []
     atualizacoes = {}  # id -> questão oficial nova
@@ -463,7 +487,8 @@ def montar_publicacao(slugs):
                     atualizacoes[q["id"]] = registro
                     cont["atualizacao"] += 1
                 continue
-            if fp in fps_oficial:
+            fp_estrita = fingerprint_estrita(registro)
+            if fp in fps_oficial or fp_estrita in fps_estritos_oficial:
                 fila.append({**entrada_fila, "motivo": "duplicada_fingerprint"})
                 cont["duplicada_fingerprint"] += 1
                 continue
@@ -476,6 +501,7 @@ def montar_publicacao(slugs):
 
             inseridas.append(registro)
             fps_oficial.add(fp)
+            fps_estritos_oficial.add(fp_estrita)
             ids_oficial[q["id"]] = -1  # marca como visto nesta rodada
             cont["inserida"] += 1
 
