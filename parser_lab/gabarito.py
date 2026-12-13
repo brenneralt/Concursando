@@ -1,0 +1,483 @@
+#!/usr/bin/env python3
+"""
+Parsing posicional de PDFs de gabarito (*_gabarito.pdf).
+
+Os gabaritos CESGRANRIO seguem o padrão "NUMERO - LETRA", mas o layout varia:
+
+- Vertical (por especialidade/cargo): colunas lado a lado, números descendo
+  (ex.: 31-50 numa banda X, 51-70 na banda vizinha, 7 especialidades = 7 pares).
+- Horizontal (seções compartilhadas): números correndo pela linha
+  (1-10 na 1ª linha, 11-20 na 2ª).
+- Alternativas duplicadas: Inglês e Espanhol repetem 21-30 (só uma vale,
+  conforme a língua da prova).
+
+Estratégia:
+1. Extrai células (número, letra) com coordenadas (pymupdf get_text("words")).
+2. Segmenta a página em blocos por gap vertical grande (cada seção).
+3. Em cada segmento, detecta leitura column-major (vertical) ou row-major
+   (horizontal) testando a sequência de números.
+4. Monta "pseudo-colunas" (mapas {num: letra}) e as encadeia por CONTIGUIDADE
+   de numeração (1-20 + 21-30 + 31-70). Cadeias com números sobrepostos são
+   ALTERNATIVAS (Inglês vs Espanhol, especialidade A vs B).
+5. Cada cadeia completa é um gabarito CANDIDATO. A escolha da cadeia correta
+   para uma prova é por VALIDAÇÃO contra o banco legado (taxa de acerto),
+   não por heurística de cabeçalho.
+
+Uso (CLI):
+    python3 -m parser_lab.gabarito data/raw_pdfs/xxx_gabarito.pdf
+    python3 -m parser_lab.gabarito --scan   # censo de todos os gabaritos
+"""
+
+import re
+import sys
+import glob
+import collections
+
+import pymupdf
+
+# ---------------------------------------------------------------- tokens
+RE_NUM_E_LETRA = re.compile(r"^(\d{1,3})[-–—.]\s*([A-Ea-e])[-–—.?:]?$")
+RE_NUM = re.compile(r"^(\d{1,3})[-–—]?$")
+RE_LETRA = re.compile(r"^[-–—]?([A-Ea-e])[-–—.?:]?$")
+NUM_MAX = 200
+
+GAP_SEGMENTO_Y = 16.0   # gap vertical que separa seções/blocos
+TOL_LINHA_Y = 2.5       # tolerância de Y para mesma linha
+
+
+class Celula:
+    __slots__ = ("pagina", "y", "x", "numero", "letra")
+
+    def __init__(self, pagina, y, x, numero, letra):
+        self.pagina = pagina
+        self.y = y
+        self.x = x
+        self.numero = numero
+        self.letra = letra
+
+    def __repr__(self):
+        return f"Celula(p{self.pagina} y={self.y:.0f} x={self.x:.0f} {self.numero}-{self.letra})"
+
+
+# ---------------------------------------------------------------- extração
+def _linhas(words):
+    """Agrupa palavras em linhas por proximidade de Y; retorna listas
+    de palavras (x0, y0, x1, y1, texto) ordenadas por X."""
+    ordenadas = sorted(words, key=lambda w: (round(w[1], 1), w[0]))
+    linhas, atual, y_ref = [], [], None
+    for w in ordenadas:
+        if y_ref is None or abs(w[1] - y_ref) <= TOL_LINHA_Y:
+            atual.append(w)
+            y_ref = w[1] if y_ref is None else min(y_ref, w[1])
+        else:
+            linhas.append(sorted(atual, key=lambda t: t[0]))
+            atual, y_ref = [w], w[1]
+    if atual:
+        linhas.append(sorted(atual, key=lambda t: t[0]))
+    return linhas
+
+
+def extrair_celulas(pdf_path):
+    """Extrai células (numero, letra) com posição de todas as páginas."""
+    doc = pymupdf.open(pdf_path)
+    celulas = []
+    for pno, page in enumerate(doc, 1):
+        words = page.get_text("words")
+        for linha in _linhas(words):
+            i = 0
+            while i < len(linha):
+                x0, y0, _x1, _y1, texto = linha[i][:5]
+                m = RE_NUM_E_LETRA.match(texto)
+                if m:
+                    num = int(m.group(1))
+                    if 1 <= num <= NUM_MAX:
+                        celulas.append(Celula(pno, y0, x0, num, m.group(2).upper()))
+                    i += 1
+                    continue
+                m = RE_NUM.match(texto)
+                if m:
+                    num = int(m.group(1))
+                    if 1 <= num <= NUM_MAX:
+                        j = i + 1
+                        if j < len(linha) and linha[j][4] in "-–—":
+                            j += 1
+                        if j < len(linha):
+                            ml = RE_LETRA.match(linha[j][4])
+                            if ml:
+                                celulas.append(
+                                    Celula(pno, y0, x0, num, ml.group(1).upper())
+                                )
+                                i = j + 1
+                                continue
+                            if re.fullmatch(r"[Aa]nul\w*\.?", linha[j][4]):
+                                celulas.append(Celula(pno, y0, x0, num, "ANUL"))
+                                i = j + 1
+                                continue
+                i += 1
+    doc.close()
+    return celulas
+
+
+# ---------------------------------------------------------------- segmentos
+def _segmentar_por_y(celulas):
+    """Divide células de uma página em segmentos por gap vertical."""
+    ordenadas = sorted(celulas, key=lambda c: (c.y, c.x))
+    segmentos, atual, y_antigo = [], [], None
+    for c in ordenadas:
+        if y_antigo is None or c.y - y_antigo <= GAP_SEGMENTO_Y:
+            atual.append(c)
+        else:
+            segmentos.append(atual)
+            atual = [c]
+        y_antigo = c.y
+    if atual:
+        segmentos.append(atual)
+    return segmentos
+
+
+def _montar_mapa(celulas):
+    """Mapa {num: letra} + lista de números em conflito."""
+    res, conflitos = {}, []
+    for c in celulas:
+        if c.numero in res and res[c.numero] != c.letra:
+            conflitos.append(c.numero)
+        res.setdefault(c.numero, c.letra)
+    return res, sorted(set(conflitos))
+
+
+def _pseudo_colunas_segmento(segmento):
+    """Detecta o layout do segmento e retorna pseudo-colunas.
+
+    Cada pseudo-coluna é um dict {num: letra} representando uma faixa
+    autocontida de respostas (seção horizontal OU coluna vertical).
+    """
+    # teste vertical: por banda X, números descendo em sequência
+    por_x = collections.defaultdict(list)
+    for c in segmento:
+        por_x[round(c.x)].append(c)
+    bandas = [por_x[x] for x in sorted(por_x)]
+    vertical = True
+    for banda in bandas:
+        nums = [c.numero for c in sorted(banda, key=lambda c: c.y)]
+        if nums != sorted(nums) or len(set(nums)) != len(nums):
+            vertical = False
+            break
+    # vertical exige que DENTRO de cada banda os números sejam distintos e
+    # ordenados; a validação real de continuidade vem no encadeamento
+    if vertical and len(bandas) > 0:
+        # heurística: horizontal tem várias células na mesma linha com
+        # números consecutivos crescentes; vertical tem 1 célula por
+        # linha por banda
+        multi_por_linha = collections.defaultdict(set)
+        for c in segmento:
+            multi_por_linha[round(c.y)].add(c.numero)
+        if any(len(v) > 1 for v in multi_por_linha.values()):
+            # há linhas com vários números -> pode ser horizontal OU tabela
+            # vertical com 2 bandas de numeração diferente na mesma linha
+            # (31 | 51): decide pela sequência na linha
+            linha_seq = []
+            for y in sorted(multi_por_linha):
+                linha_seq.extend(sorted(multi_por_linha[y]))
+            if linha_seq == sorted(linha_seq):
+                vertical = False
+
+    if not vertical:
+        res, conflitos = _montar_mapa(segmento)
+        return [res] if res and not conflitos else []
+
+    # vertical: encadeia bandas contíguas (31-50 + 51-70) e separa
+    # bandas com faixas sobrepostas (especialidades distintas)
+    infos = []
+    for banda in bandas:
+        res, conflitos = _montar_mapa(banda)
+        if conflitos:
+            return []  # banda ambígua: descarta o segmento inteiro
+        infos.append((min(res), max(res), res))
+    infos.sort(key=lambda t: (t[0], t[1]))
+
+    cadeias = []
+    for amin, amax, res in infos:
+        adicionada = False
+        for cadeia in cadeias:
+            if cadeia["max"] + 1 == amin:
+                cadeia["res"].update(res)
+                cadeia["max"] = amax
+                adicionada = True
+                break
+        if not adicionada:
+            cadeias.append({"min": amin, "max": amax, "res": dict(res)})
+    return [c["res"] for c in cadeias]
+
+
+def parsear_gabarito(pdf_path):
+    """Parseia um PDF de gabarito e encadeia pseudo-colunas por contiguidade.
+
+    Retorna dict:
+        candidatos: lista de {num: letra} (cada um um gabarito plausível)
+        n_celulas:  total de células extraídas
+        segmentos:  nº de pseudo-colunas brutas (diagnóstico)
+    """
+    celulas = extrair_celulas(pdf_path)
+    por_pagina = collections.defaultdict(list)
+    for c in celulas:
+        por_pagina[c.pagina].append(c)
+
+    # Cadeias POR PÁGINA: um PDF pode trazer um cargo por página (ex.: IBGE
+    # Censitário 2009, 4 páginas/cargos) ou um único cargo em várias páginas
+    # (continuação). Fundir páginas sobrepostas apaga cargos; por isso cada
+    # página gera seu esqueleto e páginas contíguas (sem sobreposição) são
+    # mescladas em uma cadeia só.
+    #
+    # Dentro de uma cadeia, enumerar combinações explode (5 alternativas x
+    # 16 faixas no Banrisul = 5^16): DP escolhe o esqueleto de faixas,
+    # candidatos enumerados são LIMITADOS e a escolha fina por legado é
+    # faixa a faixa (escolher_por_legado, problema separável).
+    pseudo_todas = []
+    cadeias_por_pagina = []
+    for pno in sorted(por_pagina):
+        pseudo = []
+        for seg in _segmentar_por_y(por_pagina[pno]):
+            pseudo.extend(_pseudo_colunas_segmento(seg))
+        pseudo_todas.extend(pseudo)
+        if not pseudo:
+            continue
+        grupos_p = collections.defaultdict(list)
+        for p in pseudo:
+            grupos_p[(min(p), max(p))].append(p)
+        cadeia_p = _esqueleto_cadeia(grupos_p)
+        if cadeia_p:
+            cadeias_por_pagina.append(
+                {"faixas": cadeia_p, "grupos": dict(grupos_p), "pagina": pno}
+            )
+
+    # mescla cadeias de páginas contíguas (continuação do mesmo cargo)
+    cadeias_por_pagina.sort(key=lambda c: c["faixas"][0][0])
+    cadeias = []
+    for cad in cadeias_por_pagina:
+        if cadeias and cad["faixas"][0][0] == cadeias[-1]["faixas"][-1][1] + 1:
+            cadeias[-1]["faixas"] = cadeias[-1]["faixas"] + cad["faixas"]
+            for faixa, opts in cad["grupos"].items():
+                cadeias[-1]["grupos"].setdefault(faixa, []).extend(opts)
+        else:
+            cadeias.append(cad)
+
+    candidatos = []
+    vistos = set()
+    for cad in cadeias:
+        novos = _montar_candidatos(cad["faixas"], cad["grupos"])
+        for cand in novos:
+            chave = frozenset(cand.items())
+            if chave not in vistos:
+                vistos.add(chave)
+                candidatos.append(cand)
+        if len(candidatos) >= MAX_CANDIDATOS_TOTAL:
+            break
+    candidatos = candidatos[:MAX_CANDIDATOS_TOTAL]
+
+    principal = max(cadeias, key=lambda c: c["faixas"][-1][1]) if cadeias else None
+    return {
+        "candidatos": candidatos,
+        "cadeias": cadeias,
+        "cadeia": principal["faixas"] if principal else [],
+        "grupos": principal["grupos"] if principal else {},
+        "n_celulas": len(celulas),
+        "n_pseudo": len(pseudo_todas),
+    }
+
+
+MAX_CANDIDATOS = 64
+MAX_CANDIDATOS_TOTAL = 128
+MAX_EXPANSOES = 20000
+
+
+def _montar_candidatos(faixas, grupos, limite=MAX_CANDIDATOS):
+    """Combinações (limitadas) das alternativas de cada faixa do esqueleto."""
+    candidatos = []
+    expansoes = [0]
+
+    def montar(idx, atual):
+        if len(candidatos) >= limite or expansoes[0] > MAX_EXPANSOES:
+            return
+        expansoes[0] += 1
+        if idx == len(faixas):
+            candidatos.append(dict(atual))
+            return
+        for p in grupos.get(faixas[idx], []):
+            inseridos = []
+            for n, l in p.items():
+                if n not in atual:
+                    atual[n] = l
+                    inseridos.append(n)
+            montar(idx + 1, atual)
+            for n in inseridos:
+                atual.pop(n, None)
+            if len(candidatos) >= limite:
+                return
+
+    if faixas:
+        montar(0, {})
+    return candidatos
+
+
+def _esqueleto_cadeia(grupos):
+    """DP: sequência de faixas (min,max) contíguas do menor min ao maior
+    max alcançável. Transição: max_anterior + 1 == min_próximo."""
+    if not grupos:
+        return []
+    por_min = collections.defaultdict(list)
+    for faixa in grupos:
+        por_min[faixa[0]].append(faixa)
+
+    # melhor caminho (em nº de faixas) terminando em cada faixa
+    melhor = {}
+    for faixa in sorted(grupos, key=lambda f: (f[0], f[1])):
+        amin, amax = faixa
+        if amin == min(por_min):
+            melhor[faixa] = (0, [faixa])
+            continue
+        prevs = [f for f in grupos if f[1] + 1 == amin and f in melhor]
+        if prevs:
+            prev = max(prevs, key=lambda f: melhor[f][0])
+            n, caminho = melhor[prev]
+            melhor[faixa] = (n + 1, caminho + [faixa])
+
+    if not melhor:
+        return []
+    # prioriza maior max final; desempata por nº de faixas, depois menor min
+    fim = max(melhor, key=lambda f: (f[1], melhor[f][0], -f[0]))
+    return melhor[fim][1]
+
+
+def _escolher_numa_cadeia(faixas, grupos, legado):
+    escolhido = {}
+    for faixa in faixas:
+        opcoes = grupos.get(faixa, [])
+        if not opcoes:
+            continue
+
+        def placar(p):
+            ac = sum(1 for n, g in legado.items() if p.get(n) == g and n in p)
+            comp = sum(1 for n in legado if n in p)
+            return (ac, comp)
+
+        melhor_p = max(opcoes, key=placar)
+        for n, l in melhor_p.items():
+            escolhido.setdefault(n, l)
+    acertos = sum(1 for n, g in legado.items() if escolhido.get(n) == g)
+    comparados = sum(1 for n in legado if n in escolhido)
+    return escolhido, acertos, comparados
+
+
+def escolher_por_legado(gab_info, legado):
+    """Escolhe, faixa a faixa, a pseudo-coluna de maior acerto contra o
+    legado — avaliando cada cadeia (página/cargo) e ficando com a melhor.
+
+    Retorna (respostas, acertos, comparados)."""
+    if not legado:
+        return None, 0, 0
+    cadeias = gab_info.get("cadeias") or []
+    if not cadeias and gab_info.get("cadeia"):
+        cadeias = [{"faixas": gab_info["cadeia"], "grupos": gab_info.get("grupos", {})}]
+    melhor, placar_m = None, (-1, -1)
+    for cad in cadeias:
+        res, ac, comp = _escolher_numa_cadeia(cad["faixas"], cad["grupos"], legado)
+        if (ac, comp) > placar_m:
+            melhor, placar_m = (res, ac, comp), (ac, comp)
+    if melhor is None:
+        return None, 0, 0
+    return melhor
+
+
+# ---------------------------------------------------------------- validação
+def _slug_para_legado(slug):
+    """slug do PDF (hífen) -> prefixo de id no banco legado (underline)."""
+    return slug.upper().replace("-", "_")
+
+
+def carregar_legado_prova(prefixo_id, caminho="data/questoes.json"):
+    """Mapa numero -> gabarito das questões legadas de uma prova."""
+    import json
+    try:
+        with open(caminho, encoding="utf-8") as f:
+            dados = json.load(f)
+    except FileNotFoundError:
+        return {}
+    saida = {}
+    for q in dados:
+        qid = q.get("id") or ""
+        if qid.startswith(prefixo_id + "_Q"):
+            suf = qid[len(prefixo_id) + 2:]
+            if suf.isdigit():
+                gab = (q.get("gabarito") or "").strip().upper()
+                if gab:
+                    saida[int(suf)] = gab
+    return saida
+
+
+def melhor_candidato(gab_info, legado):
+    """Escolhe o gabarito com maior acerto/cobertura contra o legado.
+
+    Tenta primeiro a escolha faixa a faixa (escolher_por_legado), que não
+    sofre explosão combinatória; compara com os candidatos enumerados
+    (limitados) e retorna o melhor. (respostas, acertos, comparados)."""
+    melhor, acertos_m, comps_m = None, 0, 0
+
+    res_escolhido, ac, comp = escolher_por_legado(gab_info, legado)
+    if res_escolhido:
+        melhor, acertos_m, comps_m = res_escolhido, ac, comp
+
+    for res in gab_info["candidatos"]:
+        acertos = sum(1 for n, g in legado.items() if res.get(n) == g)
+        comparados = sum(1 for n in legado if n in res)
+        if (acertos, comparados) > (acertos_m, comps_m):
+            melhor, acertos_m, comps_m = res, acertos, comparados
+    return melhor, acertos_m, comps_m
+
+
+def _cmd_um(pdf, legado_data="data/questoes.json"):
+    info = parsear_gabarito(pdf)
+    slug = pdf.split("/")[-1].replace("_gabarito.pdf", "")
+    print(
+        f"{slug}: {info['n_celulas']} células, {info['n_pseudo']} pseudo-colunas,"
+        f" {len(info['candidatos'])} candidatos"
+    )
+    legado = carregar_legado_prova(_slug_para_legado(slug), legado_data)
+    if legado:
+        res, ac, comps = melhor_candidato(info, legado)
+        if res and comps:
+            taxa = ac / comps * 100
+            print(f"  legado: {len(legado)} respostas | melhor candidato:"
+                  f" {ac}/{comps} acertos ({taxa:.0f}%)")
+    for cand in info["candidatos"][:8]:
+        print(f"  nums {min(cand)}–{max(cand)} ({len(cand)} respostas)")
+
+
+def _cmd_scan():
+    pdfs = sorted(glob.glob("data/raw_pdfs/*gabarito*.pdf"))
+    stats = collections.Counter()
+    for i, pdf in enumerate(pdfs, 1):
+        try:
+            info = parsear_gabarito(pdf)
+            if info["n_celulas"] == 0:
+                stats["sem_celulas"] += 1
+            elif not info["candidatos"]:
+                stats["sem_candidatos"] += 1
+            elif len(info["candidatos"]) == 1:
+                stats["candidato_unico"] += 1
+            else:
+                stats["multiplos_candidatos"] += 1
+        except Exception as e:
+            stats["erro"] += 1
+            print(f"  ERRO {pdf}: {e}", file=sys.stderr)
+        if i % 200 == 0:
+            print(f"  ...{i}/{len(pdfs)}", file=sys.stderr)
+    print(dict(stats))
+
+
+if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] == "--scan":
+        _cmd_scan()
+    elif len(sys.argv) > 1:
+        _cmd_um(sys.argv[1])
+    else:
+        print(__doc__)
